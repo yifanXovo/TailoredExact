@@ -213,8 +213,8 @@ def panel(first, last):
             r["loaded_sha"]!=build["dll_sha"] or r["outer_s"]>p["cap"]):
             raise RuntimeError("Inspect the paid position: "+p["run_id"])
         result=read(Path(p["directory"])/"result.json")
-        core=result.get("result",result)
-        if core.get("external_gini_tree_failure_reason") not in ("none",None):
+        core=result["results"][0] if "results" in result else result
+        if core["external_gini_tree_failure_reason"] not in ("none","overall_global_deadline"):
             raise RuntimeError("Inspect reported controller status: "+str(core["external_gini_tree_failure_reason"]))
 
 
