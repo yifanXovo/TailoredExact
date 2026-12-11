@@ -222,6 +222,8 @@ def audit(p,role,directory,build,seen_models):
     gmax=(role["V"]-1)/role["V"]
     calls=[]
     claims=[]
+    log_counts=collections.Counter(q["log"] for q in reqs)
+    log_cursor=collections.Counter()
     for q,r in zip(reqs,returns):
         cid=r["call"]
         assert cid==len(calls)+1
@@ -257,9 +259,17 @@ def audit(p,role,directory,build,seen_models):
         if bound is not None:
             claims.append((q["lo"],q["hi"],bound))
         call["supported_regional_floor"]=bound
-        native_log=(directory/"external/native_logs"/call["log"]).read_text(encoding="utf-8",errors="replace")
+        filename=call["log"]
+        log_file=(directory/"external/native_logs"/filename).read_text(encoding="utf-8",errors="replace")
+        # Gurobi appends later Optimize calls to a leaf's LP log after an epoch change.
+        sections=log_file.split("Gurobi Optimizer version ")[1:]
+        assert len(sections)==log_counts[filename], (directory,filename,len(sections),log_counts[filename])
+        native_log=sections[log_cursor[filename]]
+        log_cursor[filename]+=1
+        call["native_log_section"]=log_cursor[filename]
         call["native_fingerprints"]=list(dict.fromkeys(line.strip().split()[-1] for line in native_log.splitlines()
                                                        if "Model fingerprint:" in line))
+        assert len(call["native_fingerprints"])==1
         call["native_log_reuse_messages"]=[line.strip() for line in native_log.splitlines()
             if "MIP start from previous solve" in line or "Continuing optimization" in line]
         calls.append(call)
