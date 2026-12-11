@@ -619,3 +619,9 @@ results/unified_exact_round118/**/raw/** -text whitespace=cr-at-eol
 /results/unified_exact_round171/artifacts/** -text -diff -whitespace
 /results/benchmark_tables/GI_TBC_vs_P_GRB_All_Tested_Instances.csv -text whitespace=cr-at-eol
 /scripts/round171_audit.py -whitespace
+
+# Round174 frozen protocol, audit and recoverable evidence.
+/results/unified_exact_round174/** -text whitespace=cr-at-eol
+/results/unified_exact_round174/artifacts/** -text -diff -whitespace
+/results/unified_exact_round174/goal.md -whitespace
+/scripts/round174* -text whitespace=cr-at-eol

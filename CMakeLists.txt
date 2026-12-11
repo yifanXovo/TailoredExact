@@ -458,6 +458,10 @@ target_link_libraries(ExactEBRP PRIVATE round96_route_order)
 add_executable(ExactEBRPCompare src/compare_main.cpp)
 target_link_libraries(ExactEBRPCompare PRIVATE exact_ebrp_core)
 
+add_executable(Round174ControllerTests tests/round174_controller_tests.cpp)
+target_link_libraries(Round174ControllerTests PRIVATE exact_ebrp_core)
+add_test(NAME Round174ControllerTests COMMAND Round174ControllerTests)
+
 add_executable(ControllingLeafSchedulerTests tests/controlling_leaf_scheduler_tests.cpp)
 target_link_libraries(ControllingLeafSchedulerTests PRIVATE exact_ebrp_core)
 add_test(NAME ControllingLeafSchedulerTests COMMAND ControllingLeafSchedulerTests)

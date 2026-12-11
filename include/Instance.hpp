@@ -721,6 +721,7 @@ struct SolveOptions {
     bool compact_fallback_enabled = false;
     int inventory_probe_max_v = 7;
     double inventory_probe_seconds = -1.0;
+    std::string round174_am_parent = "off"; // off | b (observe frozen) | e | s
 };
 
 struct RunConfigSnapshot {
