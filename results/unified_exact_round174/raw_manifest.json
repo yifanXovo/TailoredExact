@@ -1,0 +1,116 @@
+{
+  "format": "Round174 block-local tar.xz with exact member reconstruction by payload",
+  "packs": [
+    {
+      "name": "block_01.tar.xz",
+      "bytes": 2187276,
+      "sha256": "ca668fad5a32932ac4d6daa1878c8cfebd588eece16fe1eae9372ac46aa357a7",
+      "unique_payloads": 35807,
+      "runs": [
+        "01_K-15-S_S0_B",
+        "02_K-15-S_S0_E",
+        "03_K-15-S_S0_S"
+      ]
+    },
+    {
+      "name": "block_02.tar.xz",
+      "bytes": 120460,
+      "sha256": "9ba72ef520fa0af86f8b89754edc346699afd0672ee8391e445d59061f90e0bb",
+      "unique_payloads": 293,
+      "runs": [
+        "04_UC-B20-B_S0_S",
+        "05_UC-B20-B_S0_B"
+      ]
+    },
+    {
+      "name": "block_03.tar.xz",
+      "bytes": 1041868,
+      "sha256": "99f6280bf64648cc1607ace1b95f540f07177782107625dfd5cf525a3bedd667",
+      "unique_payloads": 603,
+      "runs": [
+        "06_R171-C50-S-C_S0_E",
+        "07_R171-C50-S-C_S0_S",
+        "08_R171-C50-S-C_S0_B"
+      ]
+    },
+    {
+      "name": "block_04.tar.xz",
+      "bytes": 1837224,
+      "sha256": "2ec669e463576df66264327689deaa7a199a210c9d9a36121ff4b1af20efcf13",
+      "unique_payloads": 746,
+      "runs": [
+        "09_R171-X50-S-C_S0_S",
+        "10_R171-X50-S-C_S0_B",
+        "11_R171-X50-S-C_S0_E"
+      ]
+    },
+    {
+      "name": "block_05.tar.xz",
+      "bytes": 1915920,
+      "sha256": "e3f0198be14692b11d3109b48745d33c773a62a26282350d5d31e001150c376b",
+      "unique_payloads": 396,
+      "runs": [
+        "12_R171-C50-S-R_S0_B",
+        "13_R171-C50-S-R_S0_S"
+      ]
+    },
+    {
+      "name": "block_06.tar.xz",
+      "bytes": 890980,
+      "sha256": "833851f080bcd066588dcc0ef253e6443124e1e35a40a03d8a3b0750dd079519",
+      "unique_payloads": 453,
+      "runs": [
+        "14_R171-X50-S-R_S0_S",
+        "15_R171-X50-S-R_S0_B"
+      ]
+    },
+    {
+      "name": "block_07.tar.xz",
+      "bytes": 938088,
+      "sha256": "8b113d2715084551807194ff01c69d9a87d64dd5278e5b569f9ebdc30c9114c3",
+      "unique_payloads": 268,
+      "runs": [
+        "16_R171-B50-S-C_S0_B",
+        "17_R171-B50-S-C_S0_S"
+      ]
+    },
+    {
+      "name": "block_08.tar.xz",
+      "bytes": 2496232,
+      "sha256": "c21cd80f7bbbeabb52e82fe58653521ec34876b00b5562a2c6154b8a1c79c066",
+      "unique_payloads": 267,
+      "runs": [
+        "18_PB-C50-S_S0_S",
+        "19_PB-C50-S_S0_B"
+      ]
+    },
+    {
+      "name": "block_09.tar.xz",
+      "bytes": 1708672,
+      "sha256": "e94ca7bd53ad71388a84cb8fc7795034b31f7aa64e1c43deee74ca763b4ea16b",
+      "unique_payloads": 30491,
+      "runs": [
+        "20_K-15-S_S1_B",
+        "21_K-15-S_S1_S"
+      ]
+    },
+    {
+      "name": "block_10.tar.xz",
+      "bytes": 1026268,
+      "sha256": "b7add5a28b553cc1772da053abf0a0035b7e966811b8f3baa49887433c44cb39",
+      "unique_payloads": 410,
+      "runs": [
+        "22_R171-C50-S-C_S1_S",
+        "23_R171-C50-S-C_S1_B"
+      ]
+    }
+  ],
+  "index": "raw_members.csv.gz",
+  "index_sha256": "c41a54cefe328dbf2d1ad983eff9210eba7f30f18698673fe4bc6f585a36cf51",
+  "member_count": 77694,
+  "member_bytes": 623252793,
+  "unique_payloads": 69734,
+  "packed_bytes": 14162988,
+  "scope": "Only these 23 producer directories. Source, manifests and readers are separate Git files.",
+  "pack_s": 33.35817570053041
+}

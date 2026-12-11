@@ -270,6 +270,13 @@ def audit(p,role,directory,build,seen_models):
         call["native_fingerprints"]=list(dict.fromkeys(line.strip().split()[-1] for line in native_log.splitlines()
                                                        if "Model fingerprint:" in line))
         assert len(call["native_fingerprints"])==1
+        if q["kind"]=="LP" and r["status"]=="OPTIMAL":
+            paid=next(e for e in batch if e["kind"]=="bound" and e["local_available"] and not e["inconsistent"]
+                      and e["native_bound"]==r["lp_obj"] and e["local_bound"]==r["qualified_return"])
+            logged,=[float(line.split()[-1]) for line in native_log.splitlines() if line.startswith("Optimal objective")]
+            assert abs(logged-r["lp_obj"])<=1e-8 and paid["t"]<=r["process_s"]
+            call["optimal_lp_native_log_objective"]=logged
+            call["paid_local_journal_sequence"]=paid["sequence"]
         call["native_log_reuse_messages"]=[line.strip() for line in native_log.splitlines()
             if "MIP start from previous solve" in line or "Continuing optimization" in line]
         calls.append(call)
@@ -285,6 +292,7 @@ def audit(p,role,directory,build,seen_models):
             assert lp["valid"] and c["kind"]=="LP" and c["status"]=="OPTIMAL" and c["qualified_return_s"]<=e["process_s"]
             assert (c["leaf"],c["model_sha"],c["epoch"],c["lo"],c["hi"],c["cutoff"],c["lp_obj"],c["qualified_return"])==(
                 lp["leaf"],lp["sha"],lp["epoch"],lp["lo"],lp["hi"],lp["cutoff"],lp["raw"],lp["qualified"])
+            assert c["model_file"]==f"{lp['leaf']}_epoch_{lp['epoch']}_generation_{lp['generation']}.lp"
             assert lp["epoch"]==parent["epoch"] and lp["cutoff"]==parent["cutoff"]==e["U"]
         projected=max(e["before"],min(e["U"],l["qualified"],r["qualified"]))
         assert e["registered"]==(p["arm"]=="S")
@@ -418,6 +426,7 @@ def finish(p,role,directory,result,h,physical,events,witnesses,calls,claims,cred
             next_reused_native_model=after["reused_model"] if after else None,
             reentry_to_request_s=after["launch_s"]-current["qualified_return_s"] if after else None))
     gap=max(0.,U-reported_L)
+    pending_durations=[m["return_s"]-m["cross"]["process_s"] for m in marks if m["cross"] and m["cross"]["termination_requested"]]
     row=dict(position=p["position"],block=p["block"],role=p["role"],seed=p["seed"],arm=p["arm"],run=p["run_id"],
         cap=p["cap"],state="CERT" if cert else "OPEN",U=U,L=reported_L,signed_gap=U-reported_L,
         abs_gap=gap,rel_gap=gap/max(abs(U),1e-12),cert_s=completion["outer_s"] if cert else None,
@@ -436,8 +445,11 @@ def finish(p,role,directory,result,h,physical,events,witnesses,calls,claims,cred
         real_crossings=sum(bool(m["cross"]) and not m["launch"]["shadow"] for m in marks),
         shadow_crossings=sum(bool(m["cross"]) and m["launch"]["shadow"] for m in marks),
         target_unreached=sum(m["cross"] is None for m in marks),target_waiting_at_exit=points[-1]["target_termination_waiting_return"],
+        completed_child_termination_requests=len(pending_durations),max_request_to_qualified_return_s=max(pending_durations,default=None),
         child_requeues=sum(r["target_kind"]=="child_disjunction" and r["status"]=="target_reached_requeue" for r in targets),
-        next_requests=sum(r["target_kind"]=="next_leaf" for r in targets),source_qualified=True,
+        next_requests=sum(r["target_kind"]=="next_leaf" for r in targets),
+        next_unreached_deadline=sum(r["target_kind"]=="next_leaf" and r["status"]=="deadline_open" and
+            r["target_reached"]=="0" for r in targets),source_qualified=True,
         cpp_raw_status=result["status"],cpp_summary_preset=result["algorithm_preset"])
     return dict(row=row,H=h,physical_final=dict(F=U,G=physical["G"],P=physical["P"],max_duration=physical["maximum_duration"]),
         calls=calls,AM_finite=finite_am,accepted_splits=splits,retains=credits,markers=marks,stop_restart=changes,

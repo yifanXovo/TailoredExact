@@ -31,6 +31,8 @@ def recovery_paths(commit):
               "scripts/round174_run.py","scripts/round174_build.ps1","scripts/round174_delivery.py",
               "CMakeLists.txt","WORKSPACE_POLICY.md","include/ControllingLeafScheduler.hpp",
               "src/ControllingLeafScheduler.cpp","include/NativeEvidenceJournal.hpp","src/NativeEvidenceJournal.cpp",
+              "include/PaperExternalGiniTree.hpp","include/GurobiBaseline.hpp","include/IndependentObjectiveProof.hpp",
+              "tests/native_evidence_journal_tests.cpp",
               "include/Round127Research.hpp","tests/round133_terminal_tests.cpp","tests/round134_independent_zero_tests.cpp",
               "results/benchmark_tables/GI_TBC_vs_P_GRB_All_Tested_Instances.csv"):
         paths.add(f)
