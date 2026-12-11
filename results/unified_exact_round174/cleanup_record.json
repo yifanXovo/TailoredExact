@@ -1,0 +1,93 @@
+{
+  "science_commit": "40e990d2b8c711fe677003273ad8213628b75fe6",
+  "start_utc": "2026-12-11T23:32:20.3089254Z",
+  "end_utc": "2026-12-11T23:32:26.4350303Z",
+  "removed": [
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\restore\\round174-40e990d2b8c7\\raw",
+      "files": 77694,
+      "bytes": 623252793,
+      "reason": "Second expanded copy of every publicly reconstructed raw member"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round174\\initial_read",
+      "files": 11,
+      "bytes": 207417,
+      "reason": "Intermediate offline read superseded by complete science audits"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round174\\first_open_read",
+      "files": 7,
+      "bytes": 39385,
+      "reason": "Intermediate offline read superseded by complete science audits"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round174\\c50c_pair",
+      "files": 9,
+      "bytes": 108892,
+      "reason": "Intermediate offline read superseded by complete science audits"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round174\\x50c_pair",
+      "files": 9,
+      "bytes": 119032,
+      "reason": "Intermediate offline read superseded by complete science audits"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round174\\confirmation",
+      "files": 10,
+      "bytes": 142226,
+      "reason": "Intermediate offline read superseded by complete science audits"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round174\\controls",
+      "files": 10,
+      "bytes": 126927,
+      "reason": "Intermediate offline read superseded by complete science audits"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round174\\proof-fixtures\\native_evidence_journal_tests.exe",
+      "files": 1,
+      "bytes": 993604,
+      "reason": "Rebuildable fixture binary, retaining the test receipts and diagnostic directories"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round174\\proof-fixtures\\round133_terminal_tests.exe",
+      "files": 1,
+      "bytes": 7190157,
+      "reason": "Rebuildable fixture binary, retaining the test receipts and diagnostic directories"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round174\\proof-fixtures\\round134_independent_zero_tests.exe",
+      "files": 1,
+      "bytes": 575264,
+      "reason": "Rebuildable fixture binary, retaining the test receipts and diagnostic directories"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round174\\active.json",
+      "files": 1,
+      "bytes": 124,
+      "reason": "Completed supervisor status superseded by 23 receipts"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\build-cache\\round174\\CMakeFiles",
+      "pattern": "*.obj",
+      "files": 85,
+      "bytes": 17380569,
+      "reason": "Rebuildable compiler intermediates, public source and build log verified"
+    }
+  ],
+  "removed_bytes": 650136390,
+  "removed_files": 77839,
+  "volume_free_before": 140411834368,
+  "volume_free_after": 141094731776,
+  "observed_free_delta": 682897408,
+  "retained": [
+    "Original raw and all 23 producer receipts",
+    "Measured ExactEBRP.exe, build cache libraries, fixture and build logs",
+    "Installed third-party Gurobi DLL and license in their original locations",
+    "Publicly retrieved key source, carrier, master, recomputed audits and pair tables",
+    "Round174 worktree and all protected user worktrees"
+  ],
+  "production_pe_sha256": "9bb27174e508cd792111898fc2760bea82f4676481188c6e3ccf4f15ee261558"
+}
