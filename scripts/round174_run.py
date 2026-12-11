@@ -55,10 +55,10 @@ def utc():
     return datetime.now(timezone.utc).isoformat()
 
 
-def env():
+def env(scratch=None):
     result = os.environ.copy()
     result["PATH"] = "D:/msys64/ucrt64/bin;D:/gurobi1302/win64/bin;" + result["PATH"]
-    scratch = TEMP / "native_tmp"
+    scratch = scratch or TEMP / "native_tmp"
     scratch.mkdir(parents=True, exist_ok=True)
     result["TMP"] = result["TEMP"] = str(scratch)
     return result
@@ -154,18 +154,19 @@ def loaded_gurobi(handle):
     return None
 
 
-def launch(p, build, matrix_hash):
+def launch(p, build, matrix_hash, *, replay=False):
     directory = Path(p["directory"])
     directory.mkdir(parents=True, exist_ok=False)
-    write(directory/"invocation.json", dict(**p, source=SOURCE, pe_sha=build["pe_sha"], dll_sha=build["dll_sha"],
+    write(directory/"invocation.json", dict(**p, source=git("rev-parse","HEAD") if replay else SOURCE, pe_sha=build["pe_sha"], dll_sha=build["dll_sha"],
         matrix_sha=matrix_hash, independent_H=True, utc=utc(), effective_arguments=dict(zip(p["argv"][1::2],p["argv"][2::2]))))
     started = time.time()
     clock = time.perf_counter()
     cap = p["cap"]
     with (directory/"console.log").open("xb") as console:
-        proc = subprocess.Popen(p["argv"], cwd=ROOT, env=env(), stdout=console, stderr=subprocess.STDOUT)
+        proc = subprocess.Popen(p["argv"], cwd=ROOT, env=env(directory/"scratch" if replay else None),
+                                stdout=console, stderr=subprocess.STDOUT)
         mask = affinity(int(proc._handle))
-        write(TEMP/"active.json",dict(run=p["run_id"],pid=proc.pid,started=started,cap=cap,affinity=mask))
+        write((directory if replay else TEMP)/"active.json",dict(run=p["run_id"],pid=proc.pid,started=started,cap=cap,affinity=mask))
         loaded = None
         killed = False
         try:
@@ -218,14 +219,52 @@ def panel(first, last):
             raise RuntimeError("Inspect reported controller status: "+str(core["external_gini_tree_failure_reason"]))
 
 
+def replay_one(position, directory, exe):
+    """Repeat one published command in a new directory, independently of the measured campaign."""
+    m=read(OUT/"matrix_frozen.json")
+    p=dict(m["positions"][position-1])
+    assert p["position"]==position
+    if directory.exists():
+        raise ValueError("The reproduction directory must be new")
+    if not exe.is_file() or not DLL.is_file():
+        raise FileNotFoundError("Supply the rebuilt executable and the declared installed runtime")
+    src_delta=git("diff",SOURCE,"--","src","include","CMakeLists.txt")
+    if src_delta:
+        raise ValueError("The checked-out production sources differ from the measured source")
+    busy=subprocess.check_output(["tasklist","/FI","IMAGENAME eq ExactEBRP.exe","/FO","CSV","/NH"])
+    if b"ExactEBRP.exe" in busy:
+        raise RuntimeError("The local optimizer is occupied")
+    input_path=ROOT/m["inputs"][p["role"]]["input_path"]
+    assert sha(input_path)==p["input_sha256"]
+    old_dir=p["directory"]
+    p["directory"]=str(directory)
+    argv=[a.replace(old_dir,str(directory)) for a in p["argv"]]
+    argv[0]=str(exe)
+    argv[argv.index("--input")+1]=str(input_path)
+    p.update(argv=argv,run_type="independent_reproduction",measured_source=SOURCE)
+    build=read(OUT/"build_manifest.json")
+    assert sha(DLL)==build["dll_sha"]
+    receipt=launch(p,dict(build,pe_sha=sha(exe)),sha(OUT/"matrix_frozen.json"),replay=True)
+    if receipt["rc"] or receipt["wrapper_killed"] or receipt["mask_readback"]!=4 or receipt["loaded_sha"]!=build["dll_sha"]:
+        raise RuntimeError("Inspect the reproduction receipt")
+    print(json.dumps(receipt,indent=2))
+
+
 if __name__=="__main__":
     parser=argparse.ArgumentParser()
-    parser.add_argument("action",choices=["freeze","run"])
+    parser.add_argument("action",choices=["freeze","run","replay"])
+    parser.add_argument("--position",type=int,choices=range(1,24))
+    parser.add_argument("--directory",type=Path)
+    parser.add_argument("--exe",type=Path,default=PE)
     parser.add_argument("--first",type=int,default=1)
     parser.add_argument("--last",type=int,default=23)
     args=parser.parse_args()
     if args.action=="freeze":
         freeze()
+    elif args.action=="replay":
+        if args.position is None or args.directory is None:
+            parser.error("replay requires --position and a new --directory")
+        replay_one(args.position,args.directory.resolve(),args.exe.resolve())
     else:
         assert 1<=args.first<=args.last<=23
         panel(args.first,args.last)
