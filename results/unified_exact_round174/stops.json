@@ -1,0 +1,479 @@
+[
+  {
+    "run": "01_K-15-S_S0_B",
+    "events": [
+      {
+        "call": 4,
+        "shadow": 0,
+        "old_target": 0.16771837778369372,
+        "start_U": 0.6623605074511707,
+        "marker": {
+          "event": "crossing",
+          "call": 4,
+          "process_s": 0.6946136,
+          "native_s": 0.1992359,
+          "raw_bound": 0.16811703688669516,
+          "qualified_bound": 0.16811703688669516,
+          "Work": 0.4619158422960509,
+          "nodes": 0,
+          "solution_count": 1,
+          "native_U": 0.6623605074511708,
+          "physical_U": 0.6623605074511707,
+          "termination_requested": 1
+        },
+        "return_U": 0.6623605074511707,
+        "return_bound": 0.16811703688669516,
+        "return_status": "INTERRUPTED",
+        "return_s": 0.7011055,
+        "Work": 0.4619158422960509,
+        "later_verified_improvements": 0,
+        "next_call": 5,
+        "next_leaf": "L0",
+        "next_U": 0.6623605074511707,
+        "next_epoch": 0,
+        "next_model": "93886ec613f0de3c139abf26607ecb38a2fb2ed0baff50d2b84dffd119692fed",
+        "same_model_bytes": true,
+        "next_reused_native_model": 1,
+        "reentry_to_request_s": 0.0005309000000000008
+      }
+    ]
+  },
+  {
+    "run": "02_K-15-S_S0_E",
+    "events": [
+      {
+        "call": 4,
+        "shadow": 1,
+        "old_target": 0.16771837778369372,
+        "start_U": 0.6623605074511707,
+        "marker": {
+          "event": "crossing",
+          "call": 4,
+          "process_s": 0.6682017,
+          "native_s": 0.1999389,
+          "raw_bound": 0.16811703688669516,
+          "qualified_bound": 0.16811703688669516,
+          "Work": 0.4619158422960509,
+          "nodes": 0,
+          "solution_count": 1,
+          "native_U": 0.6623605074511708,
+          "physical_U": 0.6623605074511707,
+          "termination_requested": 0
+        },
+        "return_U": 0.5922648822560825,
+        "return_bound": 0.5922648792385111,
+        "return_status": "OPTIMAL",
+        "return_s": 113.2993413,
+        "Work": 159.97197056049717,
+        "later_verified_improvements": 7,
+        "next_call": null,
+        "next_leaf": null,
+        "next_U": null,
+        "next_epoch": null,
+        "next_model": null,
+        "same_model_bytes": null,
+        "next_reused_native_model": null,
+        "reentry_to_request_s": null
+      }
+    ]
+  },
+  {
+    "run": "03_K-15-S_S0_S",
+    "events": []
+  },
+  {
+    "run": "04_UC-B20-B_S0_S",
+    "events": []
+  },
+  {
+    "run": "05_UC-B20-B_S0_B",
+    "events": [
+      {
+        "call": 10,
+        "shadow": 0,
+        "old_target": 0.5269579311675191,
+        "start_U": 0.5773330699702928,
+        "marker": {
+          "event": "crossing",
+          "call": 10,
+          "process_s": 1.1163773,
+          "native_s": 0.0734286,
+          "raw_bound": 0.5504926192157112,
+          "qualified_bound": 0.5504926192157112,
+          "Work": 0.11285607095500098,
+          "nodes": 0,
+          "solution_count": 1,
+          "native_U": 0.5773330699702927,
+          "physical_U": 0.5773330699702928,
+          "termination_requested": 1
+        },
+        "return_U": 0.5773330699702928,
+        "return_bound": 0.5504926192157112,
+        "return_status": "INTERRUPTED",
+        "return_s": 1.1231677,
+        "Work": 0.11286251095500098,
+        "later_verified_improvements": 0,
+        "next_call": 11,
+        "next_leaf": "L0.0.1.0",
+        "next_U": 0.5773330699702928,
+        "next_epoch": 0,
+        "next_model": "4208c266b38fa680c2702bd7fbfe9745340174798ad2d9e79c7cbaf1c9162373",
+        "same_model_bytes": true,
+        "next_reused_native_model": 1,
+        "reentry_to_request_s": 0.0005516999999999328
+      }
+    ]
+  },
+  {
+    "run": "06_R171-C50-S-C_S0_E",
+    "events": [
+      {
+        "call": 4,
+        "shadow": 1,
+        "old_target": 0.22833222386301144,
+        "start_U": 0.5674181393420725,
+        "marker": {
+          "event": "crossing",
+          "call": 4,
+          "process_s": 35.0296582,
+          "native_s": 16.659831,
+          "raw_bound": 0.31083841634591886,
+          "qualified_bound": 0.31083841634591886,
+          "Work": 42.70195106956783,
+          "nodes": 0,
+          "solution_count": 1,
+          "native_U": 0.5674181393420725,
+          "physical_U": 0.5674181393420725,
+          "termination_requested": 0
+        },
+        "return_U": 0.536922587001196,
+        "return_bound": 0.35723396568382243,
+        "return_status": "TIME_LIMIT",
+        "return_s": 1194.043378,
+        "Work": 3335.9262056677626,
+        "later_verified_improvements": 15,
+        "next_call": null,
+        "next_leaf": null,
+        "next_U": null,
+        "next_epoch": null,
+        "next_model": null,
+        "same_model_bytes": null,
+        "next_reused_native_model": null,
+        "reentry_to_request_s": null
+      }
+    ]
+  },
+  {
+    "run": "07_R171-C50-S-C_S0_S",
+    "events": []
+  },
+  {
+    "run": "08_R171-C50-S-C_S0_B",
+    "events": [
+      {
+        "call": 4,
+        "shadow": 0,
+        "old_target": 0.22833222386301144,
+        "start_U": 0.5674181393420725,
+        "marker": {
+          "event": "crossing",
+          "call": 4,
+          "process_s": 34.9463759,
+          "native_s": 16.5979584,
+          "raw_bound": 0.31083841634591886,
+          "qualified_bound": 0.31083841634591886,
+          "Work": 42.70195106956783,
+          "nodes": 0,
+          "solution_count": 1,
+          "native_U": 0.5674181393420725,
+          "physical_U": 0.5674181393420725,
+          "termination_requested": 1
+        },
+        "return_U": 0.5674181393420725,
+        "return_bound": 0.31083841634591886,
+        "return_status": "INTERRUPTED",
+        "return_s": 34.9639358,
+        "Work": 42.70195106956783,
+        "later_verified_improvements": 0,
+        "next_call": 5,
+        "next_leaf": "L0",
+        "next_U": 0.5674181393420725,
+        "next_epoch": 0,
+        "next_model": "490505287f568e2d0efc705f29e8344627376b8c10147e426f6eb819d281c484",
+        "same_model_bytes": true,
+        "next_reused_native_model": 1,
+        "reentry_to_request_s": 0.004576600000000042
+      }
+    ]
+  },
+  {
+    "run": "09_R171-X50-S-C_S0_S",
+    "events": []
+  },
+  {
+    "run": "10_R171-X50-S-C_S0_B",
+    "events": [
+      {
+        "call": 4,
+        "shadow": 0,
+        "old_target": 0.16389184788475888,
+        "start_U": 0.7400719698862606,
+        "marker": {
+          "event": "crossing",
+          "call": 4,
+          "process_s": 43.2336634,
+          "native_s": 20.2979869,
+          "raw_bound": 0.2746989411224574,
+          "qualified_bound": 0.2746989411224574,
+          "Work": 49.059560267951355,
+          "nodes": 0,
+          "solution_count": 2,
+          "native_U": 0.7380534570166191,
+          "physical_U": 0.7380534570166208,
+          "termination_requested": 1
+        },
+        "return_U": 0.7380534570166208,
+        "return_bound": 0.2746989411224574,
+        "return_status": "INTERRUPTED",
+        "return_s": 43.2497508,
+        "Work": 49.059560267951355,
+        "later_verified_improvements": 0,
+        "next_call": 5,
+        "next_leaf": "L0",
+        "next_U": 0.7380534570166208,
+        "next_epoch": 1,
+        "next_model": "c9b7c15ca51ae10dce19fe8a125b24d8f8af786ae5b18677bad9799e548e0f1e",
+        "same_model_bytes": false,
+        "next_reused_native_model": 0,
+        "reentry_to_request_s": 0.835865499999997
+      }
+    ]
+  },
+  {
+    "run": "11_R171-X50-S-C_S0_E",
+    "events": [
+      {
+        "call": 4,
+        "shadow": 1,
+        "old_target": 0.16389184788475888,
+        "start_U": 0.7400719698862606,
+        "marker": {
+          "event": "crossing",
+          "call": 4,
+          "process_s": 43.3012205,
+          "native_s": 20.4439631,
+          "raw_bound": 0.2746989411224574,
+          "qualified_bound": 0.2746989411224574,
+          "Work": 49.059560267951355,
+          "nodes": 0,
+          "solution_count": 2,
+          "native_U": 0.7380534570166191,
+          "physical_U": 0.7380534570166208,
+          "termination_requested": 0
+        },
+        "return_U": 0.6459245670944662,
+        "return_bound": 0.43976393243704964,
+        "return_status": "TIME_LIMIT",
+        "return_s": 1194.0223153,
+        "Work": 2989.275856549826,
+        "later_verified_improvements": 15,
+        "next_call": null,
+        "next_leaf": null,
+        "next_U": null,
+        "next_epoch": null,
+        "next_model": null,
+        "same_model_bytes": null,
+        "next_reused_native_model": null,
+        "reentry_to_request_s": null
+      }
+    ]
+  },
+  {
+    "run": "12_R171-C50-S-R_S0_B",
+    "events": [
+      {
+        "call": 4,
+        "shadow": 0,
+        "old_target": 0.18843978559724636,
+        "start_U": 0.5651743435144083,
+        "marker": {
+          "event": "crossing",
+          "call": 4,
+          "process_s": 45.1632881,
+          "native_s": 19.9103761,
+          "raw_bound": 0.32479481066441485,
+          "qualified_bound": 0.32479481066441485,
+          "Work": 54.34652692377163,
+          "nodes": 0,
+          "solution_count": 4,
+          "native_U": 0.549494176211444,
+          "physical_U": 0.549494176211446,
+          "termination_requested": 1
+        },
+        "return_U": 0.549494176211446,
+        "return_bound": 0.32479481066441485,
+        "return_status": "INTERRUPTED",
+        "return_s": 45.1801276,
+        "Work": 54.34652692377163,
+        "later_verified_improvements": 0,
+        "next_call": 5,
+        "next_leaf": "L0",
+        "next_U": 0.549494176211446,
+        "next_epoch": 1,
+        "next_model": "fb82a5502594bbcb888266d8574ce78dac0354bc6b17694bc8ad7d9f69a33cf5",
+        "same_model_bytes": false,
+        "next_reused_native_model": 0,
+        "reentry_to_request_s": 0.8561812000000018
+      }
+    ]
+  },
+  {
+    "run": "13_R171-C50-S-R_S0_S",
+    "events": []
+  },
+  {
+    "run": "14_R171-X50-S-R_S0_S",
+    "events": []
+  },
+  {
+    "run": "15_R171-X50-S-R_S0_B",
+    "events": [
+      {
+        "call": 4,
+        "shadow": 0,
+        "old_target": 0.37922862241870764,
+        "start_U": 0.8725952337726539,
+        "marker": {
+          "event": "crossing",
+          "call": 4,
+          "process_s": 19.3580776,
+          "native_s": 3.4668073,
+          "raw_bound": 0.40113802441595914,
+          "qualified_bound": 0.40113802441595914,
+          "Work": 8.080664243730144,
+          "nodes": 0,
+          "solution_count": 1,
+          "native_U": 0.8725952337726541,
+          "physical_U": 0.8725952337726539,
+          "termination_requested": 1
+        },
+        "return_U": 0.8725952337726539,
+        "return_bound": 0.40113802441595914,
+        "return_status": "INTERRUPTED",
+        "return_s": 19.3729384,
+        "Work": 8.080709059730145,
+        "later_verified_improvements": 0,
+        "next_call": 5,
+        "next_leaf": "L0",
+        "next_U": 0.8725952337726539,
+        "next_epoch": 0,
+        "next_model": "55777e6591c5a1b2a54d5d8f4eb5eb329a7b0f54c673f1810470ea70a0e2d5be",
+        "same_model_bytes": true,
+        "next_reused_native_model": 1,
+        "reentry_to_request_s": 0.0016425000000026557
+      }
+    ]
+  },
+  {
+    "run": "16_R171-B50-S-C_S0_B",
+    "events": []
+  },
+  {
+    "run": "17_R171-B50-S-C_S0_S",
+    "events": []
+  },
+  {
+    "run": "18_PB-C50-S_S0_S",
+    "events": []
+  },
+  {
+    "run": "19_PB-C50-S_S0_B",
+    "events": []
+  },
+  {
+    "run": "20_K-15-S_S1_B",
+    "events": [
+      {
+        "call": 4,
+        "shadow": 0,
+        "old_target": 0.16771837778369378,
+        "start_U": 0.6623605074511707,
+        "marker": {
+          "event": "crossing",
+          "call": 4,
+          "process_s": 0.6449395,
+          "native_s": 0.1938014,
+          "raw_bound": 0.1681407099753608,
+          "qualified_bound": 0.1681407099753608,
+          "Work": 0.44163583109708593,
+          "nodes": 0,
+          "solution_count": 1,
+          "native_U": 0.6623605074511708,
+          "physical_U": 0.6623605074511707,
+          "termination_requested": 1
+        },
+        "return_U": 0.6623605074511707,
+        "return_bound": 0.1681407099753608,
+        "return_status": "INTERRUPTED",
+        "return_s": 0.6524595,
+        "Work": 0.44163583109708593,
+        "later_verified_improvements": 0,
+        "next_call": 5,
+        "next_leaf": "L0",
+        "next_U": 0.6623605074511707,
+        "next_epoch": 0,
+        "next_model": "93886ec613f0de3c139abf26607ecb38a2fb2ed0baff50d2b84dffd119692fed",
+        "same_model_bytes": true,
+        "next_reused_native_model": 1,
+        "reentry_to_request_s": 0.0005085000000000228
+      }
+    ]
+  },
+  {
+    "run": "21_K-15-S_S1_S",
+    "events": []
+  },
+  {
+    "run": "22_R171-C50-S-C_S1_S",
+    "events": []
+  },
+  {
+    "run": "23_R171-C50-S-C_S1_B",
+    "events": [
+      {
+        "call": 4,
+        "shadow": 0,
+        "old_target": 0.22833222386301244,
+        "start_U": 0.5674181393420725,
+        "marker": {
+          "event": "crossing",
+          "call": 4,
+          "process_s": 34.2588255,
+          "native_s": 15.5347168,
+          "raw_bound": 0.3110115775992648,
+          "qualified_bound": 0.3110115775992648,
+          "Work": 40.211984184978846,
+          "nodes": 0,
+          "solution_count": 1,
+          "native_U": 0.5674181393420725,
+          "physical_U": 0.5674181393420725,
+          "termination_requested": 1
+        },
+        "return_U": 0.5674181393420725,
+        "return_bound": 0.3110115775992648,
+        "return_status": "INTERRUPTED",
+        "return_s": 34.2768823,
+        "Work": 40.211984184978846,
+        "later_verified_improvements": 0,
+        "next_call": 5,
+        "next_leaf": "L0",
+        "next_U": 0.5674181393420725,
+        "next_epoch": 0,
+        "next_model": "490505287f568e2d0efc705f29e8344627376b8c10147e426f6eb819d281c484",
+        "same_model_bytes": true,
+        "next_reused_native_model": 1,
+        "reentry_to_request_s": 0.001871500000000026
+      }
+    ]
+  }
+]

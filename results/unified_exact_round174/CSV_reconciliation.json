@@ -1,0 +1,233 @@
+{
+  "base_sha": "0487ebaf90274f85a7cd94358215a701825f328c954a8de235fd5e58633989dc",
+  "base_records": 132,
+  "base_preserved": true,
+  "keys": "Physical input bytes and operations, T, lambda, native Seed, cap, method and repeat. Numeric collisions checked against source archives.",
+  "data_commit": "ca477dbe718ea5d87ac84d80b07b35dc7a193b3a",
+  "current_sha": "84b20fb687e30c4658ac9449ef84feae39990d4e341eb64f85e188e3b35c6b2d",
+  "records": 135,
+  "columns": 28,
+  "new_B": 3,
+  "new_BP": 0,
+  "new_P": 0,
+  "new_physical_inputs": 0,
+  "adjudications": [
+    {
+      "run": "01_K-15-S_S0_B",
+      "V": 15,
+      "M": 2,
+      "T": 3600,
+      "seed": 0,
+      "cap": 600,
+      "lambda_hex": "0x1.3333333333333p-3",
+      "Q": [
+        30,
+        30
+      ],
+      "input_sha": "fc50f41438436f7771197a40616e0557fb53865bb0d7117f304bd8e281af402f",
+      "matching_budget_numeric_lines": [
+        17,
+        20,
+        21,
+        26,
+        28,
+        32
+      ],
+      "matching_original_lines": [
+        17
+      ],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "05_UC-B20-B_S0_B",
+      "V": 20,
+      "M": 2,
+      "T": 7200,
+      "seed": 0,
+      "cap": 120,
+      "lambda_hex": "0x1.3333333333333p-3",
+      "Q": [
+        20,
+        40
+      ],
+      "input_sha": "be549149049a41aab0374aa0872ca7bc6f290f3b4ccc18b6f4aae75754d1217b",
+      "matching_budget_numeric_lines": [],
+      "matching_original_lines": [],
+      "decision": "qualified B, N/A-P",
+      "line": 134
+    },
+    {
+      "run": "08_R171-C50-S-C_S0_B",
+      "V": 50,
+      "M": 3,
+      "T": 7500,
+      "seed": 0,
+      "cap": 1200,
+      "lambda_hex": "0x1.53fd819473d14p-4",
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "input_sha": "bd4209dde4c8cfd9d60bdee29af9b1e9af257767a486bf3814afa2172a2f0ba1",
+      "matching_budget_numeric_lines": [
+        128
+      ],
+      "matching_original_lines": [
+        128
+      ],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "10_R171-X50-S-C_S0_B",
+      "V": 50,
+      "M": 3,
+      "T": 5100,
+      "seed": 0,
+      "cap": 1200,
+      "lambda_hex": "0x1.343a3ce650700p-3",
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "input_sha": "36db3e2c649d38312ee23c9281895a28bce0dc06afa38598e261afbd01d012f5",
+      "matching_budget_numeric_lines": [
+        132
+      ],
+      "matching_original_lines": [
+        132
+      ],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "12_R171-C50-S-R_S0_B",
+      "V": 50,
+      "M": 3,
+      "T": 7500,
+      "seed": 0,
+      "cap": 1200,
+      "lambda_hex": "0x1.8f7ced9091f98p-4",
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "input_sha": "1be92eb1af1f650aad5614852a6978b13f5d198707dc86dddd93a05341d8fd8a",
+      "matching_budget_numeric_lines": [
+        129
+      ],
+      "matching_original_lines": [
+        129
+      ],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "15_R171-X50-S-R_S0_B",
+      "V": 50,
+      "M": 3,
+      "T": 5700,
+      "seed": 0,
+      "cap": 1200,
+      "lambda_hex": "0x1.d15f35daa49b7p-5",
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "input_sha": "ffab4a9a4ced2c7205231fc299709fab5466a6c9f203f477025afa5cb3193ca8",
+      "matching_budget_numeric_lines": [
+        133
+      ],
+      "matching_original_lines": [
+        133
+      ],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "16_R171-B50-S-C_S0_B",
+      "V": 50,
+      "M": 3,
+      "T": 6900,
+      "seed": 0,
+      "cap": 1200,
+      "lambda_hex": "0x1.50d99512cb0a0p-5",
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "input_sha": "1bc1c0648b1b0c8a1839ae78c822178a366ce07cd0905ac9a26d52c735eed2b2",
+      "matching_budget_numeric_lines": [
+        130
+      ],
+      "matching_original_lines": [
+        130
+      ],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "19_PB-C50-S_S0_B",
+      "V": 50,
+      "M": 4,
+      "T": 10800,
+      "seed": 0,
+      "cap": 600,
+      "lambda_hex": "0x1.3333333333333p-3",
+      "Q": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "input_sha": "3e17bd07ae0abbfebfd8264540e6f5bd737a0d4506c4b6e96950936153db9992",
+      "matching_budget_numeric_lines": [],
+      "matching_original_lines": [],
+      "decision": "qualified B, N/A-P",
+      "line": 135
+    },
+    {
+      "run": "20_K-15-S_S1_B",
+      "V": 15,
+      "M": 2,
+      "T": 3600,
+      "seed": 1,
+      "cap": 600,
+      "lambda_hex": "0x1.3333333333333p-3",
+      "Q": [
+        30,
+        30
+      ],
+      "input_sha": "fc50f41438436f7771197a40616e0557fb53865bb0d7117f304bd8e281af402f",
+      "matching_budget_numeric_lines": [
+        18,
+        27,
+        29,
+        33
+      ],
+      "matching_original_lines": [
+        18
+      ],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "23_R171-C50-S-C_S1_B",
+      "V": 50,
+      "M": 3,
+      "T": 7500,
+      "seed": 1,
+      "cap": 1200,
+      "lambda_hex": "0x1.53fd819473d14p-4",
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "input_sha": "bd4209dde4c8cfd9d60bdee29af9b1e9af257767a486bf3814afa2172a2f0ba1",
+      "matching_budget_numeric_lines": [],
+      "matching_original_lines": [],
+      "decision": "qualified B, N/A-P",
+      "line": 136
+    }
+  ]
+}

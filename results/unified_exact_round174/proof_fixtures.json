@@ -1,0 +1,79 @@
+{
+  "core_SHA256": "e6f7f8f517f451f1312811ebd531a8b35d912ea6bd8ff383e737a0b8182e346b",
+  "new_controller": "controller_checks.csv",
+  "other_proof_and_source_tests": [
+    {
+      "test": "round133_terminal_tests",
+      "source": "tests/round133_terminal_tests.cpp",
+      "source_SHA256": "c24d9891a7e3780af52fbc51efc825831bb306405ad80fcb5762e9fdcb59c281",
+      "command": [
+        "D:\\msys64\\ucrt64\\bin\\g++.exe",
+        "-std=c++17",
+        "-O3",
+        "-DNDEBUG",
+        "-IE:\\codes\\ExactEBRP-work\\worktrees\\round174\\include",
+        "E:\\codes\\ExactEBRP-work\\worktrees\\round174\\tests\\round133_terminal_tests.cpp",
+        "E:\\codes\\ExactEBRP-work\\build-cache\\round174\\libexact_ebrp_core.a",
+        "E:\\codes\\ExactEBRP-work\\build-cache\\round174\\libround104_compression.a",
+        "D:\\gurobi1302\\win64\\lib\\gurobi130.lib",
+        "-o",
+        "E:\\codes\\ExactEBRP-work\\temp\\round174\\proof-fixtures\\round133_terminal_tests.exe"
+      ],
+      "compile_wall_s": 1.361693199723959,
+      "test_wall_s": 0.3229615995660424,
+      "stdout": "terminal, target, source rejection and normal proof checks pass; zero Optimize",
+      "stderr": "",
+      "rc": 0,
+      "Optimize": 0
+    },
+    {
+      "test": "round134_independent_zero_tests",
+      "source": "tests/round134_independent_zero_tests.cpp",
+      "source_SHA256": "638a4efe7924054d9dfa6e01199d55f9fdd25144a5205ded35659e6f7c43144d",
+      "command": [
+        "D:\\msys64\\ucrt64\\bin\\g++.exe",
+        "-std=c++17",
+        "-O3",
+        "-DNDEBUG",
+        "-IE:\\codes\\ExactEBRP-work\\worktrees\\round174\\include",
+        "E:\\codes\\ExactEBRP-work\\worktrees\\round174\\tests\\round134_independent_zero_tests.cpp",
+        "E:\\codes\\ExactEBRP-work\\build-cache\\round174\\libexact_ebrp_core.a",
+        "E:\\codes\\ExactEBRP-work\\build-cache\\round174\\libround104_compression.a",
+        "D:\\gurobi1302\\win64\\lib\\gurobi130.lib",
+        "-o",
+        "E:\\codes\\ExactEBRP-work\\temp\\round174\\proof-fixtures\\round134_independent_zero_tests.exe"
+      ],
+      "compile_wall_s": 2.346818399615586,
+      "test_wall_s": 0.08095049951225519,
+      "stdout": "independent zero, rejected source, complete fleet, near-zero and lambda premises PASS; Optimize=0",
+      "stderr": "",
+      "rc": 0,
+      "Optimize": 0
+    },
+    {
+      "test": "native_evidence_journal_tests",
+      "source": "tests/native_evidence_journal_tests.cpp",
+      "source_SHA256": "e14798e704c8e4cfb0139e7b8502e3a9cdf646dd8f095b9fb013a1edc5177924",
+      "command": [
+        "D:\\msys64\\ucrt64\\bin\\g++.exe",
+        "-std=c++17",
+        "-O3",
+        "-DNDEBUG",
+        "-IE:\\codes\\ExactEBRP-work\\worktrees\\round174\\include",
+        "E:\\codes\\ExactEBRP-work\\worktrees\\round174\\tests\\native_evidence_journal_tests.cpp",
+        "E:\\codes\\ExactEBRP-work\\build-cache\\round174\\libexact_ebrp_core.a",
+        "E:\\codes\\ExactEBRP-work\\build-cache\\round174\\libround104_compression.a",
+        "D:\\gurobi1302\\win64\\lib\\gurobi130.lib",
+        "-o",
+        "E:\\codes\\ExactEBRP-work\\temp\\round174\\proof-fixtures\\native_evidence_journal_tests.exe"
+      ],
+      "compile_wall_s": 1.9443415999412537,
+      "test_wall_s": 0.13185299932956696,
+      "stdout": "59 scope, coverage, physical contradiction and receipt checks passed; zero Optimize calls",
+      "stderr": "",
+      "rc": 0,
+      "Optimize": 0
+    }
+  ],
+  "Optimize": 0
+}

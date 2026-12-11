@@ -489,6 +489,9 @@ struct ProgressCallbackState {
     double last_record_time = -1.0;
     double last_incumbent = std::numeric_limits<double>::infinity();
     double last_bound = -std::numeric_limits<double>::infinity();
+    std::ofstream* target_trace = nullptr;
+    Clock::time_point process_start{};
+    bool shadow_target = false;
     bool bound_target_enabled = false;
     double bound_target = 0.0;
     double bound_target_tolerance = 1e-7;
@@ -1956,11 +1959,28 @@ int __stdcall progressAndBoundTargetCallback(
     if (state->bound_target_enabled && qualified_bound &&
         qualified_bound_value + state->bound_target_tolerance >=
             state->bound_target) {
+        const bool first_crossing = !state->bound_target_reached;
         state->bound_target_reached = true;
-        if (!state->bound_target_termination_requested && model &&
-            state->api->terminate) {
+        if (!state->shadow_target && !state->bound_target_termination_requested &&
+            model && state->api->terminate) {
             state->bound_target_termination_requested = true;
             state->api->terminate(model);
+        }
+        if (first_crossing && state->target_trace) {
+            auto& trace = *state->target_trace;
+            trace << "{\"event\":\"crossing\",\"call\":" << state->evidence_call
+                  << ",\"process_s\":" << std::chrono::duration<double>(Clock::now() - state->process_start).count()
+                  << ",\"native_s\":" << event.elapsed_runtime_seconds
+                  << ",\"raw_bound\":" << event.best_bound << ",\"qualified_bound\":" << qualified_bound_value
+                  << ",\"Work\":" << event.work << ",\"nodes\":" << event.processed_nodes
+                  << ",\"solution_count\":" << event.solution_count << ",\"native_U\":";
+            if (event.incumbent_available) trace << event.incumbent; else trace << "null";
+            trace << ",\"physical_U\":";
+            if (state->native_evidence && finiteNative(state->native_evidence->bestObjective()))
+                trace << state->native_evidence->bestObjective();
+            else trace << "null";
+            trace << ",\"termination_requested\":" << state->bound_target_termination_requested << "}\n";
+            trace.flush();
         }
     }
     return 0;
@@ -3354,6 +3374,8 @@ public:
             out.partial_bound_target_mip &&
             request.native_bound_target_enabled;
         callback.bound_target = request.native_bound_target;
+        callback.shadow_target = request.round174_shadow_target;
+        std::ofstream target_trace;
         callback.bound_target_tolerance =
             std::max(0.0, request.native_bound_target_tolerance);
         callback.round53_mipnode_path_active = round53_mipnode_active;
@@ -3492,6 +3514,27 @@ public:
                     "round89_native_ot_b1_deadline_readback_failed";
                 return out;
             }
+        }
+        if (request.round174_trace_target) {
+            double best_bound_stop = 0, best_obj_stop = 0, cutoff = 0, time_limit = 0;
+            const int rc = api_.getdblparam(model_env, "BestBdStop", &best_bound_stop) |
+                api_.getdblparam(model_env, "BestObjStop", &best_obj_stop) |
+                api_.getdblparam(model_env, "Cutoff", &cutoff) |
+                api_.getdblparam(model_env, "TimeLimit", &time_limit);
+            target_trace.open(request.native_log_path.string() + ".round174.jsonl");
+            target_trace << std::setprecision(17) << "{\"event\":\"target_launch\",\"call\":" << callback.evidence_call
+                         << ",\"process_s\":" << processElapsedSeconds(options_) << ",\"target\":" << request.native_bound_target
+                         << ",\"shadow\":" << callback.shadow_target << ",\"read_rc\":" << rc
+                         << ",\"BestBdStop\":" << best_bound_stop << ",\"BestObjStop\":" << best_obj_stop
+                         << ",\"Cutoff\":" << cutoff << ",\"TimeLimit\":" << time_limit << "}\n";
+            target_trace.flush();
+            if (!target_trace || rc || (callback.shadow_target &&
+                (best_bound_stop < GRB_INFINITY || best_obj_stop > -GRB_INFINITY || cutoff < GRB_INFINITY))) {
+                out.failure_reason = "round174_target_parameter_or_trace_failure";
+                return out;
+            }
+            callback.target_trace = &target_trace;
+            callback.process_start = options_.process_start_time;
         }
         if(round161().active || round162().active) {
             const double requested=round162().active?round162().development_node_limit:round161().development_node_limit;
@@ -3966,6 +4009,10 @@ public:
         out.native_bound_available = getDouble(
             GRB_DBL_ATTR_OBJBOUNDC, out.native_bound);
         out.native_bound_available=out.native_bound_available && finiteNative(out.native_bound);
+        if (options_.round174_am_parent != "off") {
+            out.round174_objbound_available = out.native_bound_available;
+            out.round174_objbound = out.native_bound;
+        }
         if (out.lp_relaxation && out.optimal) {
             double lp_objective = 0.0;
             if (getDouble(GRB_DBL_ATTR_OBJVAL, lp_objective) && finiteNative(lp_objective)) {

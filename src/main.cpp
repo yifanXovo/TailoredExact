@@ -97,6 +97,7 @@ void usage() {
         << "[--frontier-execution-mode scheduler|global-gini-tree|external-gini-tree] [--global-gini-tree-presolve on|off] "
         << "[--external-gini-split-after-attempts <N>] [--external-gini-scheduling legacy-quanta|paper-lp-event|cplex-algorithm-replica|round29-bound-gain-incremental|round30-dual-bound-target|round31-nonblocking-native-bound] "
         << "[--external-gini-interval-mip-policy <uniform-policy>] "
+        << "[--round174-am-parent off|b|e|s] "
         << "[--round166-breakpoint on|off] "
         << "[--round62-archive-mode off|passive-observe|passive-cert|outer|submit] "
         << "[--round102-service-cuts off|shell|shadow|submit] "
@@ -970,6 +971,7 @@ ebrp::SolveOptions parseArgs(int argc, char** argv) {
             ebrp::round137().am_threshold = std::stod(requireValue(i, argc, argv));
             ebrp::round137().am_threshold_explicit = true;
         }
+        else if (arg == "--round174-am-parent") opt.round174_am_parent = lowerAscii(requireValue(i, argc, argv));
         else if (arg == "--round127-mode") ebrp::round127().mode = lowerAscii(requireValue(i, argc, argv));
         else if (arg == "--round128-mode") {
             const auto mode=lowerAscii(requireValue(i, argc, argv));
@@ -3852,6 +3854,10 @@ ebrp::SolveOptions parseArgs(int argc, char** argv) {
         }
     }
     ebrp::round127Validate(opt);
+    if (opt.round174_am_parent != "off" &&
+        ((opt.round174_am_parent != "b" && opt.round174_am_parent != "e" && opt.round174_am_parent != "s") ||
+         ebrp::round127().mode != "ms2" || ebrp::round166Breakpoint() || opt.round169_primal_mode != "off"))
+        throw std::runtime_error("Round174 requires b, e or s on the frozen ms2 controller");
     ebrp::round135Validate();
     if (ebrp::round138().stock_rlt && !opt.out_path.empty()) {
         const auto path = std::filesystem::path(opt.out_path).parent_path() / "round138_parameters.json";

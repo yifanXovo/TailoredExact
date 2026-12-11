@@ -126,6 +126,8 @@ struct FixedIntervalMipRequest {
     // dual bound reaches this mathematical target. No time, Work, node,
     // solution, or attempt quantity participates in the target.
     bool native_bound_target_enabled = false;
+    bool round174_trace_target = false;
+    bool round174_shadow_target = false;
     double native_bound_target = 0.0;
     double native_bound_target_tolerance = 1e-7;
     bool capture_native_bound_events = false;
@@ -214,6 +216,8 @@ struct FixedIntervalLpConstraintEvidence {
 };
 
 struct FixedIntervalMipOutcome {
+    bool round174_objbound_available = false;
+    double round174_objbound = 0.0;
     long long native_evidence_call = 0;
     bool round119_termination_requested = false;
     bool round107_scoped = false, round107_unresolved_stop = false, round107_open_stop = false;

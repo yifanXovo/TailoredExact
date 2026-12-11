@@ -1,0 +1,590 @@
+{
+  "historical_source": "781c548b410a2749190e3f0c4b149c2ad885c054",
+  "current_source": "edd0163e24013eb173bd7a227741b3fe4d192541",
+  "historical_PE": "c6ddf0b62f1200d02a8c654fd3f278ced704130f1a8950fc1e6464b9cbb11e57",
+  "current_PE": "9bb27174e508cd792111898fc2760bea82f4676481188c6e3ccf4f15ee261558",
+  "same_historical_core_through_base": true,
+  "current_source_changes": [
+    "CMakeLists.txt",
+    "include/FixedIntervalMipBackend.hpp",
+    "include/Instance.hpp",
+    "include/Round174ParentCredit.hpp",
+    "src/GurobiBaseline.cpp",
+    "src/PaperExternalGiniTree.cpp",
+    "src/Round174Trace.hpp",
+    "src/main.cpp"
+  ],
+  "archived_source": {
+    "path": "results/unified_exact_round171/artifacts/round171_new_raw.zip",
+    "bytes": 25080941,
+    "SHA256": "80d75bf93832b1e4e515cc275bb0cb6294bb1dce1c0d4ddbf0e67ce919fca97f"
+  },
+  "effective_B_mode": "round127=ms2, pair-only, round166=off, round169=off",
+  "journal_preset": "research-round83-vds-equal-net-exchange",
+  "inherited_result_summary_label": "research-round99-ensc-discrete-structure-m-binary",
+  "bare_default": "ENS-C compatibility",
+  "round174_default": "off",
+  "real_R171_B_prefixes": [
+    {
+      "run": "08_R171-C50-S-C_S0_B",
+      "historical": "01_R171-C50-S-C_S0_B",
+      "input_sha": "bd4209dde4c8cfd9d60bdee29af9b1e9af257767a486bf3814afa2172a2f0ba1",
+      "same_input": true,
+      "H_equal": true,
+      "initial_solution_equal": true,
+      "model_and_LP_work_equal": true,
+      "actual_LP_fields": [
+        "leaf_id",
+        "solve_kind",
+        "native_status",
+        "work",
+        "nodes",
+        "model_sha256"
+      ],
+      "actual_LPs": [
+        [
+          "L0",
+          "LP",
+          "OPTIMAL",
+          "14.887468550246739",
+          "0",
+          "490505287f568e2d0efc705f29e8344627376b8c10147e426f6eb819d281c484"
+        ],
+        [
+          "L0.0",
+          "LP",
+          "OPTIMAL",
+          "22.156189766295206",
+          "0",
+          "f11f6612a2171add480c1d0e58fd36a62982ac3caab839bf5acde1786ec19461"
+        ],
+        [
+          "L0.1",
+          "LP",
+          "OPTIMAL",
+          "10.088993507566318",
+          "0",
+          "070f81e9119f2ff83d2a9941178fa3f0a912d08fa63894a958eb55a233aea03c"
+        ]
+      ],
+      "first_AM_equal": true,
+      "first_AM": {
+        "decision_sequence": "1",
+        "K0": "1",
+        "tau": "0.080000000000000002",
+        "interval_id": "L0",
+        "parent_id": "",
+        "depth": "0",
+        "gamma_L": "0",
+        "gamma_U": "0.56741813934207253",
+        "B_p": "0.21918305255559156",
+        "B_L": "0.22833222386301144",
+        "B_R": "0.40615399456714923",
+        "U": "0.56741813934207253",
+        "proof_gap": "0.34823508678648096",
+        "g_L_raw": "0.02627297378862245",
+        "g_R_raw": "0.53691011935910471",
+        "g_L": "0.02627297378862245",
+        "g_R": "0.53691011935910471",
+        "eta": "0.02627297378862245",
+        "mu": "0.28159154657386359",
+        "S_AM": "0.0073982473222327762",
+        "adaptive_rho_I": "0.2840994375483335",
+        "score_tolerance": "2.8716234023734012e-07",
+        "selected_action": "native-target",
+        "native_target": "0.22833222386301144",
+        "deterministic_reason": "adaptive_mass_score_below_tau_native_target",
+        "coverage_update": "parent_coverage_retained"
+      },
+      "target_equal": true,
+      "target_fields": [
+        "leaf_id",
+        "target_kind",
+        "current_bound",
+        "target_bound",
+        "verified_cutoff",
+        "status",
+        "native_status",
+        "native_bound",
+        "target_reached",
+        "requeued",
+        "work",
+        "nodes"
+      ],
+      "actual_target": [
+        [
+          "L0",
+          "child_disjunction",
+          "0.21918305255559156",
+          "0.22833222386301144",
+          "0.56741813934207253",
+          "target_reached_requeue",
+          "INTERRUPTED",
+          "0.31083841634591886",
+          "1",
+          "1",
+          "42.701951069567833",
+          "1"
+        ]
+      ],
+      "old_start_vector_equal": [
+        true
+      ]
+    },
+    {
+      "run": "10_R171-X50-S-C_S0_B",
+      "historical": "09_R171-X50-S-C_S0_B",
+      "input_sha": "36db3e2c649d38312ee23c9281895a28bce0dc06afa38598e261afbd01d012f5",
+      "same_input": true,
+      "H_equal": true,
+      "initial_solution_equal": true,
+      "model_and_LP_work_equal": true,
+      "actual_LP_fields": [
+        "leaf_id",
+        "solve_kind",
+        "native_status",
+        "work",
+        "nodes",
+        "model_sha256"
+      ],
+      "actual_LPs": [
+        [
+          "L0",
+          "LP",
+          "OPTIMAL",
+          "30.070590555683438",
+          "0",
+          "a73e10929ad81b3dfa072b823101d43f822865075b7666165118cbf09d22a681"
+        ],
+        [
+          "L0.0",
+          "LP",
+          "OPTIMAL",
+          "27.410746430000859",
+          "0",
+          "aedc082e56a838f247918fab93ef736d7854172c81e3ea32106391e7080c82fa"
+        ],
+        [
+          "L0.1",
+          "LP",
+          "OPTIMAL",
+          "20.58814698897389",
+          "0",
+          "9cb8b7da0644fe46fd9a9e18b37f0359eea7615628ed54f6b5bd852b43b3ba29"
+        ],
+        [
+          "L0",
+          "LP",
+          "OPTIMAL",
+          "24.576470776839152",
+          "0",
+          "c9b7c15ca51ae10dce19fe8a125b24d8f8af786ae5b18677bad9799e548e0f1e"
+        ],
+        [
+          "L0.0",
+          "LP",
+          "OPTIMAL",
+          "27.410746430000859",
+          "0",
+          "0778e41ee4c8b4d5bb1362a32343e1a0c1e034c109663a843ae04ffa29801a31"
+        ],
+        [
+          "L0.1",
+          "LP",
+          "OPTIMAL",
+          "21.114512826574156",
+          "0",
+          "9c2d80a3d39832d7743a11dfc6755abe276fe6c32e3deefa8eb419aad45d975f"
+        ]
+      ],
+      "first_AM_equal": true,
+      "first_AM": {
+        "decision_sequence": "1",
+        "K0": "1",
+        "tau": "0.080000000000000002",
+        "interval_id": "L0",
+        "parent_id": "",
+        "depth": "0",
+        "gamma_L": "0",
+        "gamma_U": "0.74007196988626056",
+        "B_p": "0.16214383653432615",
+        "B_L": "0.16389184788475888",
+        "B_R": "0.47571653226659527",
+        "U": "0.74007196988626056",
+        "proof_gap": "0.57792813335193438",
+        "g_L_raw": "0.003024617161816321",
+        "g_R_raw": "0.54258077715229736",
+        "g_L": "0.003024617161816321",
+        "g_R": "0.54258077715229736",
+        "eta": "0.003024617161816321",
+        "mu": "0.27280269715705685",
+        "S_AM": "0.00082512371961101464",
+        "adaptive_rho_I": "0.29325223259776911",
+        "score_tolerance": "1.7303190195368199e-07",
+        "selected_action": "native-target",
+        "native_target": "0.16389184788475888",
+        "deterministic_reason": "adaptive_mass_score_below_tau_native_target",
+        "coverage_update": "parent_coverage_retained"
+      },
+      "target_equal": true,
+      "target_fields": [
+        "leaf_id",
+        "target_kind",
+        "current_bound",
+        "target_bound",
+        "verified_cutoff",
+        "status",
+        "native_status",
+        "native_bound",
+        "target_reached",
+        "requeued",
+        "work",
+        "nodes"
+      ],
+      "actual_target": [
+        [
+          "L0",
+          "child_disjunction",
+          "0.16214383653432615",
+          "0.16389184788475888",
+          "0.73805345701662084",
+          "target_reached_requeue",
+          "INTERRUPTED",
+          "0.27469894112245741",
+          "1",
+          "1",
+          "49.059560267951355",
+          "1"
+        ]
+      ],
+      "old_start_vector_equal": [
+        true
+      ]
+    },
+    {
+      "run": "12_R171-C50-S-R_S0_B",
+      "historical": "04_R171-C50-S-R_S0_B",
+      "input_sha": "1be92eb1af1f650aad5614852a6978b13f5d198707dc86dddd93a05341d8fd8a",
+      "same_input": true,
+      "H_equal": true,
+      "initial_solution_equal": true,
+      "model_and_LP_work_equal": true,
+      "actual_LP_fields": [
+        "leaf_id",
+        "solve_kind",
+        "native_status",
+        "work",
+        "nodes",
+        "model_sha256"
+      ],
+      "actual_LPs": [
+        [
+          "L0",
+          "LP",
+          "OPTIMAL",
+          "36.424958928606642",
+          "0",
+          "15097c8452ec1f49b681c5540aea34216746e056d0daa1b4bba7e3241aa5c7f5"
+        ],
+        [
+          "L0.0",
+          "LP",
+          "OPTIMAL",
+          "26.325653140106056",
+          "0",
+          "ae372d6994ef5ddd5222a540c80b2e10c2a99effd64529b77ea0df126e229b11"
+        ],
+        [
+          "L0.1",
+          "LP",
+          "OPTIMAL",
+          "18.700818304270392",
+          "0",
+          "e336eac0cb540d87651c65cceb0e1f0e80d68a143bd1c6551398ab6c338abafe"
+        ],
+        [
+          "L0",
+          "LP",
+          "OPTIMAL",
+          "33.016111782681051",
+          "0",
+          "fb82a5502594bbcb888266d8574ce78dac0354bc6b17694bc8ad7d9f69a33cf5"
+        ],
+        [
+          "L0.0",
+          "LP",
+          "OPTIMAL",
+          "26.325596929306055",
+          "0",
+          "76011cb46b22cadcbcefa82f2e9940c95495774db4e88c53e87df2d6cfa8f5da"
+        ],
+        [
+          "L0.1",
+          "LP",
+          "OPTIMAL",
+          "18.079131600820094",
+          "0",
+          "2465809157ff6f5045cc95a289efe1593e53cfab5643af0b94e9274e0dcdab43"
+        ]
+      ],
+      "first_AM_equal": true,
+      "first_AM": {
+        "decision_sequence": "1",
+        "K0": "1",
+        "tau": "0.080000000000000002",
+        "interval_id": "L0",
+        "parent_id": "",
+        "depth": "0",
+        "gamma_L": "0",
+        "gamma_U": "0.56517434351440832",
+        "B_p": "0.18773657715847719",
+        "B_L": "0.18843978559724636",
+        "B_R": "0.39601350427105131",
+        "U": "0.56517434351440832",
+        "proof_gap": "0.37743776635593113",
+        "g_L_raw": "0.0018631109588170662",
+        "g_R_raw": "0.5518179304721853",
+        "g_L": "0.0018631109588170662",
+        "g_R": "0.5518179304721853",
+        "eta": "0.0018631109588170662",
+        "mu": "0.27684052071550119",
+        "S_AM": "0.00051578460798967329",
+        "adaptive_rho_I": "0.28897503802275049",
+        "score_tolerance": "2.6494434737501778e-07",
+        "selected_action": "native-target",
+        "native_target": "0.18843978559724636",
+        "deterministic_reason": "adaptive_mass_score_below_tau_native_target",
+        "coverage_update": "parent_coverage_retained"
+      },
+      "target_equal": true,
+      "target_fields": [
+        "leaf_id",
+        "target_kind",
+        "current_bound",
+        "target_bound",
+        "verified_cutoff",
+        "status",
+        "native_status",
+        "native_bound",
+        "target_reached",
+        "requeued",
+        "work",
+        "nodes"
+      ],
+      "actual_target": [
+        [
+          "L0",
+          "child_disjunction",
+          "0.18773657715847719",
+          "0.18843978559724636",
+          "0.54949417621144603",
+          "target_reached_requeue",
+          "INTERRUPTED",
+          "0.32479481066441485",
+          "1",
+          "1",
+          "54.346526923771627",
+          "1"
+        ]
+      ],
+      "old_start_vector_equal": [
+        true
+      ]
+    },
+    {
+      "run": "15_R171-X50-S-R_S0_B",
+      "historical": "12_R171-X50-S-R_S0_B",
+      "input_sha": "ffab4a9a4ced2c7205231fc299709fab5466a6c9f203f477025afa5cb3193ca8",
+      "same_input": true,
+      "H_equal": true,
+      "initial_solution_equal": true,
+      "model_and_LP_work_equal": true,
+      "actual_LP_fields": [
+        "leaf_id",
+        "solve_kind",
+        "native_status",
+        "work",
+        "nodes",
+        "model_sha256"
+      ],
+      "actual_LPs": [
+        [
+          "L0",
+          "LP",
+          "OPTIMAL",
+          "14.90553778618002",
+          "0",
+          "55777e6591c5a1b2a54d5d8f4eb5eb329a7b0f54c673f1810470ea70a0e2d5be"
+        ],
+        [
+          "L0.0",
+          "LP",
+          "OPTIMAL",
+          "15.437149731796993",
+          "0",
+          "e3389059ea848f88fa7382c2f2ffbdf8a9ab08e9d486dd4b74e2c44aef575f31"
+        ],
+        [
+          "L0.1",
+          "LP",
+          "OPTIMAL",
+          "7.3098797444230277",
+          "0",
+          "18c1f03e6807c3e73075d7392f534981571b56b0dbb482153b45f14aa280f511"
+        ]
+      ],
+      "first_AM_equal": true,
+      "first_AM": {
+        "decision_sequence": "1",
+        "K0": "1",
+        "tau": "0.080000000000000002",
+        "interval_id": "L0",
+        "parent_id": "",
+        "depth": "0",
+        "gamma_L": "0",
+        "gamma_U": "0.87259523377265391",
+        "B_p": "0.37613926257398445",
+        "B_L": "0.37922862241870764",
+        "B_R": "0.72622975501803932",
+        "U": "0.87259523377265391",
+        "proof_gap": "0.49645597119866947",
+        "g_L_raw": "0.0062228274488552952",
+        "g_R_raw": "0.70517933664646626",
+        "g_L": "0.0062228274488552952",
+        "g_R": "0.70517933664646626",
+        "eta": "0.0062228274488552952",
+        "mu": "0.35570108204766077",
+        "S_AM": "0.002213466456953713",
+        "adaptive_rho_I": "0.22490794669351249",
+        "score_tolerance": "2.0142773846809931e-07",
+        "selected_action": "native-target",
+        "native_target": "0.37922862241870764",
+        "deterministic_reason": "adaptive_mass_score_below_tau_native_target",
+        "coverage_update": "parent_coverage_retained"
+      },
+      "target_equal": true,
+      "target_fields": [
+        "leaf_id",
+        "target_kind",
+        "current_bound",
+        "target_bound",
+        "verified_cutoff",
+        "status",
+        "native_status",
+        "native_bound",
+        "target_reached",
+        "requeued",
+        "work",
+        "nodes"
+      ],
+      "actual_target": [
+        [
+          "L0",
+          "child_disjunction",
+          "0.37613926257398445",
+          "0.37922862241870764",
+          "0.87259523377265391",
+          "target_reached_requeue",
+          "INTERRUPTED",
+          "0.40113802441595914",
+          "1",
+          "1",
+          "8.080709059730145",
+          "1"
+        ]
+      ],
+      "old_start_vector_equal": [
+        true
+      ]
+    },
+    {
+      "run": "16_R171-B50-S-C_S0_B",
+      "historical": "05_R171-B50-S-C_S0_B",
+      "input_sha": "1bc1c0648b1b0c8a1839ae78c822178a366ce07cd0905ac9a26d52c735eed2b2",
+      "same_input": true,
+      "H_equal": true,
+      "initial_solution_equal": true,
+      "model_and_LP_work_equal": true,
+      "actual_LP_fields": [
+        "leaf_id",
+        "solve_kind",
+        "native_status",
+        "work",
+        "nodes",
+        "model_sha256"
+      ],
+      "actual_LPs": [
+        [
+          "L0",
+          "LP",
+          "OPTIMAL",
+          "46.060240728608647",
+          "0",
+          "19c362354faeb3ffa6aac16121ccf67789f3095ae742c78d791d279b74983996"
+        ],
+        [
+          "L0.0",
+          "LP",
+          "OPTIMAL",
+          "28.036316954639634",
+          "0",
+          "d7237b785c0b600a38ce01dbdc2f05883e882a81274a83165f9416a83a93b45c"
+        ],
+        [
+          "L0.1",
+          "LP",
+          "OPTIMAL",
+          "17.132558991394035",
+          "0",
+          "01c32216953c76941ac63767e2b2fb636c43b24aa7ef4fac42059be277851c94"
+        ]
+      ],
+      "first_AM_equal": true,
+      "first_AM": {
+        "decision_sequence": "1",
+        "K0": "1",
+        "tau": "0.080000000000000002",
+        "interval_id": "L0",
+        "parent_id": "",
+        "depth": "0",
+        "gamma_L": "0",
+        "gamma_U": "0.6718723675955891",
+        "B_p": "0.14298957827136713",
+        "B_L": "0.14298957827137129",
+        "B_R": "0.42674362193867044",
+        "U": "0.6718723675955891",
+        "proof_gap": "0.52888278932422195",
+        "g_L_raw": "7.8719452142960155e-15",
+        "g_R_raw": "0.53651593395555375",
+        "g_L": "7.8719452142960155e-15",
+        "g_R": "0.53651593395555375",
+        "eta": "7.8719452142960155e-15",
+        "mu": "0.26825796697778082",
+        "S_AM": "2.1117120193475203e-15",
+        "adaptive_rho_I": "0.29822040665292232",
+        "score_tolerance": "1.89077817952278e-07",
+        "selected_action": "exact-close",
+        "native_target": "",
+        "deterministic_reason": "adaptive_mass_no_strict_child_improvement",
+        "coverage_update": "parent_coverage_retained"
+      },
+      "target_equal": true,
+      "target_fields": [
+        "leaf_id",
+        "target_kind",
+        "current_bound",
+        "target_bound",
+        "verified_cutoff",
+        "status",
+        "native_status",
+        "native_bound",
+        "target_reached",
+        "requeued",
+        "work",
+        "nodes"
+      ],
+      "actual_target": [],
+      "old_start_vector_equal": []
+    }
+  ]
+}
