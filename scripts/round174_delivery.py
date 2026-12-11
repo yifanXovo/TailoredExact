@@ -1,6 +1,7 @@
 """Bind the measured frozen B and reconcile the authoritative 28-column table."""
 import argparse
 import csv
+from datetime import datetime, timezone
 import hashlib
 import io
 import json
@@ -141,14 +142,56 @@ def csv_reconciliation(commit):
         new_P=0,new_physical_inputs=0,adjudications=judgments))
 
 
+def cost_ledger(raw):
+    matrix=read(OUT/"matrix_frozen.json")
+    arms=csv_rows(OUT/"arms.csv")
+    assert len(matrix["positions"])==len(arms)==23
+    assert {p["run_id"] for p in matrix["positions"]}=={d.name for d in raw.iterdir() if d.is_dir()}
+    runs=[]
+    previous=None
+    for p,a in zip(matrix["positions"],arms):
+        assert p["run_id"]==a["run"]
+        receipt=read(raw/a["run"]/"completion.json")
+        audit=read(OUT/"audits"/f"{p['position']:02d}.json")
+        assert receipt["outer_s"]==float(a["process_s"])
+        start,end=receipt["started_epoch"],receipt["ended_epoch"]
+        assert previous is None or start>=previous
+        runs.append(dict(run=a["run"],arm=a["arm"],state=a["state"],seed=p["seed"],cap=p["cap"],
+            start_epoch=start,end_epoch=end,outer_s=receipt["outer_s"],cpp_exit_s=float(a["cpp_exit_s"]),
+            gap_before_s=start-previous if previous is not None else None,
+            LP=int(a["LP"]),MIP=int(a["MIP"]),LP_s=float(a["LP_s"]),MIP_s=float(a["MIP_s"]),
+            own_H_initialization_s=float(a["H_total_s"]),start_mapping_s=float(a["start_mapping_s"]),
+            model_build_s=float(a["model_build_s"]),model_read_s=float(a["model_read_s"]),
+            Work=float(a["Work"]),nodes=int(float(a["nodes"])),review_wall_s=audit["independent_read_s"]))
+        previous=end
+    aggregate=("cap","outer_s","LP","MIP","LP_s","MIP_s","own_H_initialization_s","start_mapping_s",
+               "model_build_s","model_read_s","Work","nodes","review_wall_s")
+    def totals(rows):
+        return dict(positions=len(rows),CERT=sum(r["state"]=="CERT" for r in rows),
+                    OPEN=sum(r["state"]=="OPEN" for r in rows),**{k:sum(r[k] for r in rows) for k in aggregate})
+    start=datetime.fromisoformat(read(OUT/"entry_and_protection.json")["science_window_start_utc"]).timestamp()
+    end=runs[-1]["end_epoch"]
+    save(OUT/"costs.json",dict(formal=totals(runs),by_arm={m:totals([r for r in runs if r["arm"]==m]) for m in "BES"},
+        by_native_seed={s:totals([r for r in runs if r["seed"]==s]) for s in (0,1)},
+        science_start_utc=datetime.fromtimestamp(start,timezone.utc).isoformat(),
+        formal_start_utc=datetime.fromtimestamp(runs[0]["start_epoch"],timezone.utc).isoformat(),
+        formal_end_utc=datetime.fromtimestamp(end,timezone.utc).isoformat(),before_first_arm_wall_s=runs[0]["start_epoch"]-start,
+        between_serial_processes_wall_s=sum(r["gap_before_s"] or 0 for r in runs),through_last_arm_gross_wall_s=end-start,
+        extra_qualifications_or_fault_reruns=[],extra_solver_starts=0,extra_solver_s=0,allowed_extra_starts=2,
+        allowed_extra_total_s=2400,science_cap_s=36000,runs=runs,
+        interpretation="Process wall seconds pay the complete producer. Internally timed phases can overlap. Work and nodes sum the distinct Optimize calls. Group totals describe cost across the listed positions. Reader seconds are offline and never move a certificate time."))
+
+
 if __name__=="__main__":
     a=argparse.ArgumentParser()
-    a.add_argument("action",choices=["baseline","master"])
+    a.add_argument("action",choices=["baseline","master","costs"])
     a.add_argument("--raw",type=Path,default=Path("E:/codes/ExactEBRP-work/raw/round174"))
     a.add_argument("--data-commit")
     args=a.parse_args()
     if args.action=="baseline":
         baseline(args.raw)
+    elif args.action=="costs":
+        cost_ledger(args.raw)
     else:
         assert args.data_commit and len(args.data_commit)==40
         csv_reconciliation(args.data_commit)
