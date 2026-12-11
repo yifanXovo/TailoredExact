@@ -9,7 +9,7 @@ from pathlib import Path
 import subprocess
 import zipfile
 
-from round174_read import OUT, ROOT, csv_rows, read, save, sha
+from round174_read import OUT, ROOT, csv_rows, read, save, sha, table
 
 BASE="2008ac321bf38bb6f221810f498af67648a6ba29"
 HIST="781c548b410a2749190e3f0c4b149c2ad885c054"
@@ -142,6 +142,25 @@ def csv_reconciliation(commit):
         new_P=0,new_physical_inputs=0,adjudications=judgments))
 
 
+def credit_trace_check(raw,output):
+    rows=csv_rows(OUT/"events.csv")
+    checked=[]
+    for p in read(OUT/"matrix_frozen.json")["positions"]:
+        credits=[e for e in rows if e["run"]==p["run_id"] and int(e["registered"])]
+        legacy=[r for r in csv_rows(raw/p["run_id"]/"external/global_bound_trace.csv") if r["event_type"]=="paid_child_cover"]
+        assert len(credits)==len(legacy)
+        for e,r in zip(credits,legacy):
+            assert r["active_leaf"]==e["leaf"] and float(r["process_elapsed_seconds"])>=float(e["process_s"])
+            assert float(r["valid_global_lower_bound"])==float(e["full_cover_L"])
+            assert float(r["verified_global_upper_bound"])==float(e["U"])
+            raw_other=r["other_open_leaf_min_valid_lower_bound"]
+            checked.append(dict(run=p["run_id"],leaf=e["leaf"],registered_s=e["process_s"],legacy_row_s=r["process_elapsed_seconds"],
+                active_floor=e["floor"],qualified_global_L=e["full_cover_L"],raw_legacy_other=raw_other,
+                other_schedulable=e["other_schedulable"],other_lower_min=e["other_lower_min"],
+                legacy_other_matches=(float(raw_other) if raw_other else None)==(float(e["other_lower_min"]) if e["other_lower_min"] else None)))
+    table(output,checked)
+
+
 def cost_ledger(raw):
     matrix=read(OUT/"matrix_frozen.json")
     arms=csv_rows(OUT/"arms.csv")
@@ -184,14 +203,17 @@ def cost_ledger(raw):
 
 if __name__=="__main__":
     a=argparse.ArgumentParser()
-    a.add_argument("action",choices=["baseline","master","costs"])
+    a.add_argument("action",choices=["baseline","master","costs","competition"])
     a.add_argument("--raw",type=Path,default=Path("E:/codes/ExactEBRP-work/raw/round174"))
     a.add_argument("--data-commit")
+    a.add_argument("--competition-out",type=Path,default=OUT/"credit_trace_reconciliation.csv")
     args=a.parse_args()
     if args.action=="baseline":
         baseline(args.raw)
     elif args.action=="costs":
         cost_ledger(args.raw)
+    elif args.action=="competition":
+        credit_trace_check(args.raw,args.competition_out)
     else:
         assert args.data_commit and len(args.data_commit)==40
         csv_reconciliation(args.data_commit)

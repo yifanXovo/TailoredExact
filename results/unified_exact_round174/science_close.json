@@ -1,0 +1,27 @@
+{
+  "science_start_utc": "2026-12-11T17:45:40+00:00",
+  "review_and_report_signoff_utc": "2026-12-11T23:24:14.455378+00:00",
+  "formal_end_utc": "2026-12-11T23:07:54.285476+00:00",
+  "science_gross_upper_through_signoff_s": 20314.455377817154,
+  "science_cap_s": 36000,
+  "definition": "Conservative elapsed wall time from entry through completed scientific reviews and report. Includes local preparation, Git operations interleaved with science, the serial panel and all overlapping offline checks. Public transfer and its subsequent replays are accounted in the delivery receipt.",
+  "before_first_arm_s": 831.4328491687775,
+  "between_processes_wall_s": 30.248419284820557,
+  "serial_producer_s": 18472.599938000552,
+  "post_producer_through_science_signoff_s": 980.1699018478394,
+  "corpus_pack_s": 33.35817570053041,
+  "first_complete_endpoint_and_pair_reconstruction_s": 45.55430170055479,
+  "prepaid_controller_fixtures": 14,
+  "extra_paid_solves": 0,
+  "extra_paid_s": 0,
+  "source_commit": "edd0163e24013eb173bd7a227741b3fe4d192541",
+  "preregistration_commit": "0775ba6c85a176945ca32e8e68e6a09771e511f5",
+  "complete_raw_and_endpoint_commit": "ca477dbe718ea5d87ac84d80b07b35dc7a193b3a",
+  "supplied_goal_sha256": "fad2747dc94eae26450f779916a0aa5d4d55e40abada297aca7237ac955f3cca",
+  "complete_formal_positions": 23,
+  "independent_review_files": [
+    "review_proof.md",
+    "review_pairs.md"
+  ],
+  "quality": "All 23 qualified. No failed or superseded solves. The eight legacy competitor labels are reconciled from contemporaneous leaf snapshots. LP optimality uses the frozen numerical contract."
+}

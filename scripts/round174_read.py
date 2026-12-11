@@ -540,8 +540,13 @@ def summarize(audits,dest):
             pairs.extend(compare(b,x) for x in positions if x["row"]["block"]==b["row"]["block"] and x is not b)
     table(dest/"pairs.csv",pairs)
     table(dest/"checkpoints.csv",[dict(run=a["row"]["run"],**pt) for a in positions for pt in a["checkpoints"]])
-    table(dest/"events.csv",[dict(run=a["row"]["run"],**{k:v for k,v in e.items() if k!="event"})
-                             for a in positions for e in a["retains"]])
+    event_rows=[]
+    for a in positions:
+        for e in a["retains"]:
+            others=[dict(leaf=x["id"],lower=x["b"]) for x in e["leaves"] if x["id"]!=e["leaf"] and schedulable(x)]
+            event_rows.append(dict(run=a["row"]["run"],**{k:v for k,v in e.items() if k!="event"},
+                other_schedulable=others,other_lower_min=min((x["lower"] for x in others),default=None)))
+    table(dest/"events.csv",event_rows)
     table(dest/"native_calls.csv",[dict(run=a["row"]["run"],**{k:v for k,v in c.items() if k not in ("event","leaves","settings","model")})
                                   for a in positions for c in a["calls"]])
     save(dest/"stops.json",[{ "run":a["row"]["run"],"events":a["stop_restart"]} for a in positions])
