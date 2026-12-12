@@ -37,7 +37,10 @@ int main() {
          "switch to J with nearer competitor");
     test(q.tightenVerifiedCutoff(.35) && std::isinf(observeFrontier(q,"J",.35,true).next) &&
          std::isinf(observeFrontier(q,"I",.35,false).higher),"tighter cutoff excludes K and preserves spent bit");
-    test(q.setStatus("I",ControllingLeafStatus::Fathomed,"synthetic_proof") &&
+    test(!q.setStatus("I",ControllingLeafStatus::Fathomed,"unearned"),
+         "fathom rejected before reaching cutoff");
+    test(q.mergeValidLowerBound("I",.35,"synthetic_cutoff_reached") &&
+         q.setStatus("I",ControllingLeafStatus::Fathomed,"synthetic_proof") &&
          std::isinf(observeFrontier(q,"J",.35,false).other),"pruned sibling excluded");
     std::ostringstream log;
     writeFrontier(log,observeFrontier(q,"J",.35,false));
