@@ -1,0 +1,132 @@
+{
+  "Optimize": 0,
+  "statistics": {
+    "fleets": 982,
+    "nonzero_return": 650,
+    "alternating": 266,
+    "multiple_sources": 59,
+    "unvisited": 633,
+    "at_T": 306,
+    "at_Q": 1169,
+    "positive_G": 978,
+    "zero_stock": 4,
+    "pickups_above_Q": 187,
+    "empty_supply": 401,
+    "h_zero": 59,
+    "hole": 982
+  },
+  "checked": {
+    "G1": 3928,
+    "Q1": 7856,
+    "J2": 11784
+  },
+  "scenarios": [
+    [
+      [
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      4,
+      0
+    ],
+    [
+      [
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      6,
+      2
+    ],
+    [
+      [
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      8,
+      2
+    ],
+    [
+      [
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      12,
+      2
+    ],
+    [
+      [
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      14,
+      2
+    ],
+    [
+      [
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      20,
+      2
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      14,
+      2
+    ]
+  ],
+  "capacity": [
+    0,
+    3,
+    3,
+    3,
+    3
+  ],
+  "target": [
+    0,
+    1,
+    2,
+    2,
+    1
+  ],
+  "Q": [
+    1,
+    2
+  ],
+  "loc": [
+    0,
+    -1,
+    2,
+    1,
+    -2
+  ],
+  "cases": "Integer line metric. Every distinct feasible vehicle order and operation per scenario, including idle.",
+  "hand_checks": {
+    "identical_distributions_G1_H_min": 1.0,
+    "J2_joint_shortfall": 1
+  }
+}
