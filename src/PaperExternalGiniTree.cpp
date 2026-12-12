@@ -8,6 +8,7 @@
 #include "ConnectivityFlow.hpp"
 #include "ControllingLeafScheduler.hpp"
 #include "Round174Trace.hpp"
+#include "Round175Frontier.hpp"
 #include "Evaluator.hpp"
 #include "FileSha256.hpp"
 #include "GiniFrontierGeometry.hpp"
@@ -3441,14 +3442,7 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
     };
 
     auto isSchedulableRelevant = [&scheduler](const ControllingLeaf& leaf) {
-        return leaf.status != ControllingLeafStatus::Replaced &&
-            leaf.status != ControllingLeafStatus::Coalesced &&
-            !leaf.parent_replaced &&
-            leaf.gamma_L < leaf.cutoff - scheduler.certificateTolerance() &&
-            (leaf.status == ControllingLeafStatus::Open ||
-             leaf.status == ControllingLeafStatus::Invalid) &&
-            leaf.lower_bound <
-                leaf.cutoff - scheduler.certificateTolerance();
+        return liveCompetitor(leaf, scheduler.certificateTolerance());
     };
     auto writeSiblingCoverage = [&] (
             const std::string& pair_key,
@@ -3542,6 +3536,23 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
         }
         return bounds;
     };
+    auto traceChoice = [&](const char* event, const ControllingLeaf& selected,
+                            const PaperLeafRuntime& state) {
+        if (!observe_parent) return;
+        parent_trace << "{\"event\":" << std::quoted(event)
+                     << ",\"process_s\":" << processElapsedSeconds(options)
+                     << ",\"leaf\":" << std::quoted(selected.id) << ",\"epoch\":" << incumbent_epoch
+                     << ",\"generation\":" << state.artifact_generation << ",\"U\":" << verified_ub
+                     << ",\"cutoff\":" << selected.cutoff << ",\"depth\":" << selected.split_depth
+                     << ",\"next_used\":" << state.c6_frontier_milestone_reached
+                     << ",\"lp_ready\":" << state.lp_complete
+                     << ",\"lp_epoch\":" << state.lp_incumbent_epoch
+                     << ",\"retained_generation\":" << state.retained_am_generation;
+        writeFrontier(parent_trace, observeFrontier(scheduler, selected.id, verified_ub,
+                                                   state.c6_frontier_milestone_reached));
+        writeRound174Cover(parent_trace, scheduler);
+        parent_trace << "}\n" << std::flush;
+    };
     auto writeGlobalTrace = [&](double process_seconds,
                                 double exact_seconds,
                                 const std::string& event_type,
@@ -3556,7 +3567,9 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
             process_seconds=processElapsedSeconds(options);
             exact_seconds=elapsedTelemetry();
         }
-        double global_bound = std::min(active_bound, other_bound);
+        double global_bound = event_type == "paid_child_cover"
+            ? observeFrontier(scheduler, active_leaf, verified_ub, true).complete
+            : std::min(active_bound, other_bound);
         if (!std::isfinite(global_bound)) {
             global_bound = scheduler.globalLowerBound();
         }
@@ -3843,6 +3856,8 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
                          << ",\"model_file\":" << std::quoted(request.canonical_model_path.filename().string())
                          << ",\"log\":" << std::quoted(request.native_log_path.filename().string())
                          << ",\"next_used\":" << runtime.at(request.leaf_id).c6_frontier_milestone_reached;
+            writeFrontier(parent_trace, observeFrontier(scheduler, request.leaf_id, verified_ub,
+                runtime.at(request.leaf_id).c6_frontier_milestone_reached));
             writeRound174Cover(parent_trace, scheduler);
             parent_trace << "}\n" << std::flush;
         }
@@ -4743,8 +4758,9 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
         request.retain_model_after_solve = true;
         request.native_bound_target_enabled = true;
         request.native_bound_target = target;
-        request.round174_trace_target = observe_parent && target_kind == "child_disjunction";
-        request.round174_shadow_target = request.round174_trace_target && options.round174_am_parent == "e" &&
+        request.round174_trace_target = observe_parent;
+        request.round174_shadow_target = observe_parent && target_kind == "child_disjunction" &&
+            options.round174_am_parent == "e" &&
             isSchedulableRelevant(bounded) && otherRelevantBounds(bounded.id).empty();
         request.native_bound_target_tolerance =
             scheduler.certificateTolerance();
@@ -5169,6 +5185,7 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
         }
         const ControllingLeaf selected = *selected_ptr;
         PaperLeafRuntime& selected_state = runtime[selected.id];
+        traceChoice("select", selected, selected_state);
         if (!solveLp(selected, selected_state)) {
             if (!global_deadline_stop) hard_failure = true;
             break;
@@ -6937,6 +6954,7 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
             bounded.id == round37_pilot_selection.leaf_id;
         if (!round127Md() && !(options.round65_budget && selected_state.round65_core_due) && !options.round59_single_mip && c6_nonblocking && !round43_active && !round44_active &&
             !round37_force_prefinement) {
+            traceChoice("frontier", bounded, selected_state);
             const C6FrontierDecision frontier =
                 evaluateC6FrontierDecision(
                     bounded.lower_bound,
@@ -8384,11 +8402,13 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
                     writePaidIntervalLp(parent_trace, selected_state.paid_lp);
                     parent_trace << ",\"left\":"; writePaidIntervalLp(parent_trace, left.paid_lp);
                     parent_trace << ",\"right\":"; writePaidIntervalLp(parent_trace, right.paid_lp);
+                    writeFrontier(parent_trace, observeFrontier(scheduler, bounded.id, verified_ub,
+                        selected_state.c6_frontier_milestone_reached));
                     writeRound174Cover(parent_trace, scheduler);
                     parent_trace << "}\n" << std::flush;
                     if (register_credit) {
                         writeGlobalTrace(processElapsedSeconds(options), elapsedTelemetry(), "paid_child_cover",
-                                         bounded.id, scheduler.globalLowerBound(), scheduler.globalLowerBound(),
+                                         bounded.id, scheduler.findLeaf(bounded.id)->lower_bound, otherRelevantMinimum(bounded.id),
                                          "qualified_complete_child_cover_outer_registration");
                         continue; // Original scheduler: prune/reselect, then NEXT before any fresh lookahead.
                     }

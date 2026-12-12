@@ -1,4 +1,5 @@
 #include "GurobiBaseline.hpp"
+#include "Round175Frontier.hpp"
 #include "IndependentObjectiveProof.hpp"
 #include "Round127Research.hpp"
 
@@ -1956,9 +1957,8 @@ int __stdcall progressAndBoundTargetCallback(
             }
         } catch (...) { state->round62_external_stop={}; }
     }
-    if (state->bound_target_enabled && qualified_bound &&
-        qualified_bound_value + state->bound_target_tolerance >=
-            state->bound_target) {
+    if (qualifiedCrossing(state->bound_target_enabled, qualified_bound, qualified_bound_value,
+                          state->bound_target_tolerance, state->bound_target)) {
         const bool first_crossing = !state->bound_target_reached;
         state->bound_target_reached = true;
         if (!state->shadow_target && !state->bound_target_termination_requested &&
