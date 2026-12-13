@@ -16,6 +16,7 @@
 #include "Round98StateService.hpp"
 #include "Round166Research.hpp"
 #include "Round175Cuts.hpp"
+#include "Round175Schedule.hpp"
 #include "Round64SharedResource.hpp"
 #include "Branching.hpp"
 #include "Bounds.hpp"
@@ -99,6 +100,7 @@ void usage() {
         << "[--external-gini-split-after-attempts <N>] [--external-gini-scheduling legacy-quanta|paper-lp-event|cplex-algorithm-replica|round29-bound-gain-incremental|round30-dual-bound-target|round31-nonblocking-native-bound] "
         << "[--external-gini-interval-mip-policy <uniform-policy>] "
         << "[--round174-am-parent off|b|e|s] "
+        << "[--round175-schedule off|root|flat|n|a|d|r] [--round175-epoch-reuse off|on] "
         << "[--round175-g1 off|on] [--round175-q1 off|on] [--round175-j2 off|on] [--round175-trim off|on] "
         << "[--round166-breakpoint on|off] "
         << "[--round62-archive-mode off|passive-observe|passive-cert|outer|submit] "
@@ -973,6 +975,10 @@ ebrp::SolveOptions parseArgs(int argc, char** argv) {
             ebrp::round137().am_threshold = std::stod(requireValue(i, argc, argv));
             ebrp::round137().am_threshold_explicit = true;
         }
+        else if (arg == "--round175-schedule")
+            ebrp::r175::research().mode = ebrp::r175::schedule(lowerAscii(requireValue(i, argc, argv)));
+        else if (arg == "--round175-epoch-reuse")
+            ebrp::r175::research().epoch_reuse = ebrp::r175::toggle(requireValue(i, argc, argv));
         else if (arg == "--round175-g1") ebrp::r175::cuts().g1 = ebrp::r175::toggle(requireValue(i, argc, argv));
         else if (arg == "--round175-q1") ebrp::r175::cuts().q1 = ebrp::r175::toggle(requireValue(i, argc, argv));
         else if (arg == "--round175-j2") ebrp::r175::cuts().j2 = ebrp::r175::toggle(requireValue(i, argc, argv));
@@ -3868,6 +3874,16 @@ ebrp::SolveOptions parseArgs(int argc, char** argv) {
         !ebrp::round127EmitCG() || !ebrp::round127EmitCR() || ebrp::round137().delete_ab ||
         (ebrp::r175::cuts().g1 && ebrp::r175::cuts().trim)))
         throw std::runtime_error("Round175 static changes require S and all original families. G1 with trim is excluded");
+    const auto& r175 = ebrp::r175::research();
+    if (r175.mode != ebrp::r175::Schedule::original || r175.epoch_reuse) {
+        const bool root = r175.mode == ebrp::r175::Schedule::root;
+        if (ebrp::r175::cuts().active() || !ebrp::round127EmitCG() || !ebrp::round127EmitCR() ||
+            ebrp::round137().delete_ab || ebrp::round166Breakpoint() || opt.round169_primal_mode != "off" ||
+            (r175.epoch_reuse && r175.mode != ebrp::r175::Schedule::original) ||
+            ebrp::round127().mode != (root ? "s2-root" : "ms2") ||
+            opt.round174_am_parent != (root ? "off" : r175.epoch_reuse ? "b" : "s"))
+            throw std::runtime_error("Round175 requires an isolated root, S schedule or B epoch probe");
+    }
     ebrp::round135Validate();
     if (ebrp::round138().stock_rlt && !opt.out_path.empty()) {
         const auto path = std::filesystem::path(opt.out_path).parent_path() / "round138_parameters.json";

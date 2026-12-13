@@ -1,5 +1,7 @@
 #include "GurobiBaseline.hpp"
 #include "Round175Frontier.hpp"
+#include "Round175Schedule.hpp"
+#include "Round175Epoch.hpp"
 #include "IndependentObjectiveProof.hpp"
 #include "Round127Research.hpp"
 
@@ -4009,7 +4011,7 @@ public:
         out.native_bound_available = getDouble(
             GRB_DBL_ATTR_OBJBOUNDC, out.native_bound);
         out.native_bound_available=out.native_bound_available && finiteNative(out.native_bound);
-        if (options_.round174_am_parent != "off") {
+        if (options_.round174_am_parent != "off" || r175::research().mode==r175::Schedule::root) {
             out.round174_objbound_available = out.native_bound_available;
             out.round174_objbound = out.native_bound;
         }
@@ -4036,6 +4038,21 @@ public:
                 saved<<std::setprecision(17)<<"{\"model_SHA\":"<<std::quoted(state141.root_selector_sha)<<",\"extra_Optimize\":0,\"selectors\":{";
                 bool first=true;for(const auto& term:state141.root_selector){if(!first)saved<<',';first=false;saved<<std::quoted(term.first)<<':'<<term.second;}saved<<"}}\n";saved.close();
                 round141_detail::require(bool(saved),"root_selector_formal_persistence");
+            }
+            if (r175::research().epoch_reuse && out.lp_objective_value_available) {
+                int n=0;
+                if (api_.getintattr(model,GRB_INT_ATTR_NUMVARS,&n)==0 && n>0) {
+                    std::vector<double> values(n);
+                    if (api_.getdblattrarray(model,GRB_DBL_ATTR_X,0,n,values.data())==0) {
+                        std::ofstream f(r175::vectorPath(request.canonical_model_path));
+                        f<<"name,value\n"<<std::setprecision(17);
+                        for (int j=0;j<n && f;++j) {
+                            char* name=nullptr;
+                            if (api_.getstrattrelement(model,GRB_STR_ATTR_VARNAME,j,&name) || !name) break;
+                            f<<name<<','<<values[j]<<'\n';
+                        }
+                    }
+                }
             }
             // Save the actual first root LP point under one uniform E1 rule.
             // This is observational: no extra Optimize, Start or bound enters
