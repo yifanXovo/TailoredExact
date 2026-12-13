@@ -94,7 +94,7 @@ def launch(p,build,matrix_sha):
     directory=Path(p['directory'])
     directory.mkdir(parents=True,exist_ok=False)
     write(directory/'invocation.json',dict(**p,source=build['source'],pe_sha=build['pe_sha'],dll_sha=build['dll_sha'],
-         matrix_sha=matrix_sha,independent_H=p['arm']!='P',utc=utc(),effective_arguments=flags(p['argv'])))
+         matrix_sha=matrix_sha,independent_H=p['arm'] not in ('P','LP'),utc=utc(),effective_arguments=flags(p['argv'])))
     child_env=env()
     started=time.time()
     clock=time.perf_counter()
