@@ -15,5 +15,5 @@ $ninja = Join-Path $CMakeTools 'Ninja\ninja.exe'
 $env:PATH = "$Toolchain;$Native\bin;$env:PATH"
 & $cmake -S $root -B $Build -G Ninja "-DCMAKE_MAKE_PROGRAM=$ninja" "-DCMAKE_CXX_COMPILER=$Toolchain\g++.exe" '-DCMAKE_BUILD_TYPE=Release' '-DEXACT_EBRP_ENABLE_GUROBI=ON' "-DGUROBI_ROOT=$Native"
 if ($LASTEXITCODE -ne 0) {exit $LASTEXITCODE}
-& $cmake --build $Build --target ExactEBRP Round174ControllerTests Round175ControllerTests Round175Reference NativeEvidenceJournalTests --parallel $Jobs
+& $cmake --build $Build --target ExactEBRP Round174ControllerTests Round175ControllerTests Round175Reference Round175Diagnostics NativeEvidenceJournalTests --parallel $Jobs
 exit $LASTEXITCODE

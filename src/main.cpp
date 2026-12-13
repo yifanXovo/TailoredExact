@@ -15,6 +15,7 @@
 #include "Round162PhysicalCompletion.hpp"
 #include "Round98StateService.hpp"
 #include "Round166Research.hpp"
+#include "Round175Cuts.hpp"
 #include "Round64SharedResource.hpp"
 #include "Branching.hpp"
 #include "Bounds.hpp"
@@ -98,6 +99,7 @@ void usage() {
         << "[--external-gini-split-after-attempts <N>] [--external-gini-scheduling legacy-quanta|paper-lp-event|cplex-algorithm-replica|round29-bound-gain-incremental|round30-dual-bound-target|round31-nonblocking-native-bound] "
         << "[--external-gini-interval-mip-policy <uniform-policy>] "
         << "[--round174-am-parent off|b|e|s] "
+        << "[--round175-g1 off|on] [--round175-q1 off|on] [--round175-j2 off|on] [--round175-trim off|on] "
         << "[--round166-breakpoint on|off] "
         << "[--round62-archive-mode off|passive-observe|passive-cert|outer|submit] "
         << "[--round102-service-cuts off|shell|shadow|submit] "
@@ -971,6 +973,10 @@ ebrp::SolveOptions parseArgs(int argc, char** argv) {
             ebrp::round137().am_threshold = std::stod(requireValue(i, argc, argv));
             ebrp::round137().am_threshold_explicit = true;
         }
+        else if (arg == "--round175-g1") ebrp::r175::cuts().g1 = ebrp::r175::toggle(requireValue(i, argc, argv));
+        else if (arg == "--round175-q1") ebrp::r175::cuts().q1 = ebrp::r175::toggle(requireValue(i, argc, argv));
+        else if (arg == "--round175-j2") ebrp::r175::cuts().j2 = ebrp::r175::toggle(requireValue(i, argc, argv));
+        else if (arg == "--round175-trim") ebrp::r175::cuts().trim = ebrp::r175::toggle(requireValue(i, argc, argv));
         else if (arg == "--round174-am-parent") opt.round174_am_parent = lowerAscii(requireValue(i, argc, argv));
         else if (arg == "--round127-mode") ebrp::round127().mode = lowerAscii(requireValue(i, argc, argv));
         else if (arg == "--round128-mode") {
@@ -3858,6 +3864,10 @@ ebrp::SolveOptions parseArgs(int argc, char** argv) {
         ((opt.round174_am_parent != "b" && opt.round174_am_parent != "e" && opt.round174_am_parent != "s") ||
          ebrp::round127().mode != "ms2" || ebrp::round166Breakpoint() || opt.round169_primal_mode != "off"))
         throw std::runtime_error("Round174 requires b, e or s on the frozen ms2 controller");
+    if (ebrp::r175::cuts().active() && (opt.round174_am_parent != "s" ||
+        !ebrp::round127EmitCG() || !ebrp::round127EmitCR() || ebrp::round137().delete_ab ||
+        (ebrp::r175::cuts().g1 && ebrp::r175::cuts().trim)))
+        throw std::runtime_error("Round175 static changes require S and all original families. G1 with trim is excluded");
     ebrp::round135Validate();
     if (ebrp::round138().stock_rlt && !opt.out_path.empty()) {
         const auto path = std::filesystem::path(opt.out_path).parent_path() / "round138_parameters.json";
