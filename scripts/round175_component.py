@@ -168,7 +168,15 @@ def analyze(version,raw,out,target):
     target.mkdir(exist_ok=True,parents=True)
     table(target/'factors.csv',pairs)
     table(target/'prices.csv',prices)
-    if models:table(target/'row_audit.csv',models)
+    if models:
+        table(target/'row_audit.csv',models)
+        # This panel has factor contrasts only. Populate the generic index too.
+        if m['stage']=='III' and (target/'costs.json').is_file():
+            table(target/'pairs.csv',pairs)
+            totals=read(target/'costs.json')
+            totals['pairs']=len(pairs)
+            totals['comparison_file']='factors.csv'
+            save(target/'costs.json',totals)
     print(version,len(prices),'full solves',len(pairs),'comparisons',len(models),'policies and matrices checked')
 
 
