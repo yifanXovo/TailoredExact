@@ -1,0 +1,1038 @@
+{
+  "row": {
+    "position": 33,
+    "block": 9,
+    "role": "R171-X50-S-C",
+    "seed": 1,
+    "arm": "P",
+    "run": "I_033_R171-X50-S-C_S1_P",
+    "cap": 1200,
+    "state": "OPEN",
+    "U": 0.7728185297467857,
+    "L": 0.28394629189177534,
+    "signed_gap": 0.4888722378550103,
+    "abs_gap": 0.4888722378550103,
+    "rel_gap": 0.6325834837515989,
+    "true_G": 0.34729000215936084,
+    "true_P": 2.8274000464285716,
+    "cert_s": null,
+    "process_s": 1194.0837006997317,
+    "cpp_exit_s": 1194.0469367,
+    "Work": 2697.1564728504804,
+    "nodes": 3457,
+    "LP": 0,
+    "MIP": 1,
+    "LP_s": 0,
+    "MIP_s": 1193.7549998760223,
+    "H_total_s": 0,
+    "H_F": null,
+    "start_mapping_s": 0,
+    "starts": 0,
+    "models": 1,
+    "source_qualified": true,
+    "cpp_raw_status": "time_limit",
+    "cpp_summary_preset": "custom",
+    "stage": "I",
+    "version": "I",
+    "input_sha": "36db3e2c649d38312ee23c9281895a28bce0dc06afa38598e261afbd01d012f5",
+    "T": 5100,
+    "Q": [
+      20,
+      25,
+      30
+    ],
+    "lambda_decimal17": "0.15050170495856463",
+    "source": "dc5389905c95aa4c8547a4b5740c64f305fd46dc",
+    "PE": "f8a6f0aa1604c2a6a92c81b0b4fb8e1b2ad8f41dd09e2dc6bd99ec49a554184e",
+    "DLL": "9b5fccef82043cc9a0f052d31fa9c12b6d59cec999ad0cc19ca1b68ed6d18a88",
+    "physical_qualified": true,
+    "independent_zero": false,
+    "performance_eligible": true,
+    "basis": "native_full_original",
+    "return_loads": [
+      5,
+      0,
+      0
+    ],
+    "max_duration": 5091.118361024584,
+    "native_start_acceptances": 0,
+    "last_verified_improvement_s": 1037.8288975,
+    "invocation_sha": "cdad3848a6814564119fd4858a499a10aefdbe29a62b0152cd6e5c9fd5bd3264",
+    "completion_sha": "dd5c1d71a27a0a6992bd85162b5b9d1eb9586bdfea8f88d58ab5760ff62a7f75",
+    "result_sha": "e8725f167d3a2ec7585271ee1cc58e454c2260595f105cb45103843a3590497c",
+    "fleet_sha": "42bae25d1c018140b42f68a9a5f74e0082e4e32bcf062c450447cfdec110dc74",
+    "peak_gb": null,
+    "verify_s": 0.63661739975214,
+    "tail_s": 156.25480319973167
+  },
+  "H": null,
+  "physical_final": {
+    "G": 0.34729000215936084,
+    "P": 2.8274000464285716,
+    "F": 0.7728185297467857,
+    "Y": [
+      50000,
+      1,
+      7,
+      0,
+      5,
+      5,
+      1,
+      12,
+      5,
+      8,
+      1,
+      1,
+      1,
+      1,
+      4,
+      1,
+      1,
+      5,
+      1,
+      0,
+      3,
+      11,
+      1,
+      7,
+      11,
+      1,
+      0,
+      2,
+      11,
+      1,
+      0,
+      3,
+      5,
+      11,
+      7,
+      15,
+      0,
+      15,
+      11,
+      1,
+      1,
+      10,
+      0,
+      2,
+      1,
+      8,
+      9,
+      14,
+      11,
+      1,
+      2
+    ],
+    "maximum_duration": 5091.118361024584,
+    "pickups": [
+      10,
+      5,
+      12
+    ],
+    "return_loads": [
+      5,
+      0,
+      0
+    ],
+    "routes": [
+      {
+        "vehicle": 0,
+        "nodes": [
+          0,
+          5,
+          11,
+          22,
+          32,
+          40,
+          23,
+          16,
+          17,
+          12,
+          0
+        ],
+        "operations": [
+          {
+            "station": 5,
+            "pickup": 2,
+            "drop": 0
+          },
+          {
+            "station": 11,
+            "pickup": 0,
+            "drop": 1
+          },
+          {
+            "station": 22,
+            "pickup": 0,
+            "drop": 1
+          },
+          {
+            "station": 32,
+            "pickup": 2,
+            "drop": 0
+          },
+          {
+            "station": 40,
+            "pickup": 0,
+            "drop": 1
+          },
+          {
+            "station": 23,
+            "pickup": 4,
+            "drop": 0
+          },
+          {
+            "station": 16,
+            "pickup": 0,
+            "drop": 1
+          },
+          {
+            "station": 17,
+            "pickup": 2,
+            "drop": 0
+          },
+          {
+            "station": 12,
+            "pickup": 0,
+            "drop": 1
+          }
+        ]
+      },
+      {
+        "vehicle": 1,
+        "nodes": [
+          0,
+          9,
+          10,
+          25,
+          41,
+          49,
+          29,
+          13,
+          0
+        ],
+        "operations": [
+          {
+            "station": 9,
+            "pickup": 3,
+            "drop": 0
+          },
+          {
+            "station": 10,
+            "pickup": 0,
+            "drop": 1
+          },
+          {
+            "station": 25,
+            "pickup": 0,
+            "drop": 1
+          },
+          {
+            "station": 41,
+            "pickup": 2,
+            "drop": 0
+          },
+          {
+            "station": 49,
+            "pickup": 0,
+            "drop": 1
+          },
+          {
+            "station": 29,
+            "pickup": 0,
+            "drop": 1
+          },
+          {
+            "station": 13,
+            "pickup": 0,
+            "drop": 1
+          }
+        ]
+      },
+      {
+        "vehicle": 2,
+        "nodes": [
+          0,
+          37,
+          14,
+          8,
+          2,
+          1,
+          4,
+          0
+        ],
+        "operations": [
+          {
+            "station": 37,
+            "pickup": 8,
+            "drop": 0
+          },
+          {
+            "station": 14,
+            "pickup": 0,
+            "drop": 4
+          },
+          {
+            "station": 8,
+            "pickup": 0,
+            "drop": 4
+          },
+          {
+            "station": 2,
+            "pickup": 4,
+            "drop": 0
+          },
+          {
+            "station": 1,
+            "pickup": 0,
+            "drop": 1
+          },
+          {
+            "station": 4,
+            "pickup": 0,
+            "drop": 3
+          }
+        ]
+      }
+    ],
+    "complete_fleet_vehicles": 3,
+    "empty_vehicles_added": 0
+  },
+  "calls": [
+    {
+      "kind": "compact",
+      "leaf": "full",
+      "call": 1,
+      "quality": {
+        "schema": 1,
+        "sequence": 181,
+        "kind": "native_quality",
+        "call": 1,
+        "native_status": 9,
+        "native_status_read_return_code": 0,
+        "optimize_return_code": 0,
+        "solution_count_read_return_code": 0,
+        "solution_count": 10,
+        "ObjVal": 0.7728185297467854,
+        "ObjBoundC": 0.28394629189177534,
+        "ConstrVio": 6.661338147750939e-16,
+        "BoundVio": 0,
+        "IntVio": 0,
+        "DualVio": null,
+        "t": 1194.0084368
+      },
+      "settings": {
+        "read_return_code": 0,
+        "Threads": 1,
+        "Seed": 1,
+        "Presolve": -1,
+        "MIPFocus": 0,
+        "Cuts": -1,
+        "MIPGap": 0,
+        "MIPGapAbs": 0,
+        "FeasibilityTol": 1e-06,
+        "IntFeasTol": 1e-05,
+        "OptimalityTol": 1e-06,
+        "expected": {
+          "Threads": 1,
+          "Seed": 1,
+          "Presolve": -1,
+          "MIPFocus": 0,
+          "Cuts": -1,
+          "MIPGap": 0,
+          "MIPGapAbs": 0,
+          "FeasibilityTol": 1e-06,
+          "IntFeasTol": 1e-05,
+          "OptimalityTol": 1e-06
+        },
+        "qualification_reason": ""
+      },
+      "Start": null,
+      "model_sha": "cf82acede3592444e47722085af14f8da3617286a501c0935a745d9ecb7420a3",
+      "launch_s": 0.2509015,
+      "optimize_s": 0.2509015,
+      "optimize_return_s": 1194.0066895,
+      "qualified_return_s": 1194.0084368,
+      "status": "TIME_LIMIT",
+      "ObjBoundC": 0.28394629189177534,
+      "nodes": 3457,
+      "Work": 2697.1564728504804,
+      "sec": 1193.7549998760223,
+      "native_start_messages": [],
+      "start_accepted": false,
+      "model_shape": [
+        27314,
+        10310,
+        134520
+      ],
+      "presolved_shape": [
+        26603,
+        10000,
+        221659
+      ],
+      "root_relaxation_s": 1.06,
+      "presolve_s": 0.38,
+      "reported_peak_GB": null
+    }
+  ],
+  "witnesses": [
+    {
+      "t": 0.7116161,
+      "call": 1,
+      "F": 1.2568866912336594,
+      "G": 0.5650896021186684,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "d2f44f429abd97feab9659c6ff3636f96123428ffe4297946e95a077c12741ce"
+    },
+    {
+      "t": 6.833603,
+      "call": 1,
+      "F": 1.2318665214955418,
+      "G": 0.5527680137364299,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "254087b8e490106f1125870865daea98f5639845bf8f1861b65e10dbdfbcd62f"
+    },
+    {
+      "t": 6.8635509,
+      "call": 1,
+      "F": 1.1916153636532627,
+      "G": 0.540679197181234,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "3e93e6d70c549e347de1d8cf73a062e224cf5d7589ff581412ce207eaae96c07"
+    },
+    {
+      "t": 6.8881392,
+      "call": 1,
+      "F": 1.137183159184678,
+      "G": 0.507568061310875,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "0b2d30e9c45378587196a4e91a97653ccf8e17b4fd201066384fe0f565eb3aaf"
+    },
+    {
+      "t": 6.931378,
+      "call": 1,
+      "F": 1.1201974015280864,
+      "G": 0.5024208752675421,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "de7000fb282fd07d3af09fa678787d4499bd041c35b3804bd7193c62a0e85155"
+    },
+    {
+      "t": 6.9340787,
+      "call": 1,
+      "F": 1.1134798711856455,
+      "G": 0.5008036783917287,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "1c662d2459d9386f47e43169c323b61a40c1de4d24b423994e085f7ed4fb1fba"
+    },
+    {
+      "t": 6.9819777,
+      "call": 1,
+      "F": 1.1124568130802066,
+      "G": 0.49998218506971626,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "70b173c8672d0507e2f52aa5e8646f22fde7eda3d38b73140f3de8483a8b68f7"
+    },
+    {
+      "t": 7.1616392,
+      "call": 1,
+      "F": 1.0917583154935115,
+      "G": 0.4870835001556992,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "7908fa52d3b22507107b467f6d6ef67f66a3d39af81a4f0116da335b68d903b5"
+    },
+    {
+      "t": 10.7150707,
+      "call": 1,
+      "F": 1.0582181200752947,
+      "G": 0.4706837746007952,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "43f359ed722b451f72f37ce5327ea3b5126ed75038133a601d4f01cb8b9e0aff"
+    },
+    {
+      "t": 10.7340017,
+      "call": 1,
+      "F": 1.0234174362893518,
+      "G": 0.45394329540987993,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "e0679e66b0cb6e0ded24714acfe18196745b60c8e64e5922b8054b8ff6723c83"
+    },
+    {
+      "t": 12.3177035,
+      "call": 1,
+      "F": 1.0113939400390313,
+      "G": 0.4508035761744274,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "dc289dbdc87bc66a60c812a106c1c0664ed207d05fccc2888b1505d23fbb6f55"
+    },
+    {
+      "t": 12.3756375,
+      "call": 1,
+      "F": 1.0085049275675695,
+      "G": 0.4526072821144262,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "4b2029c4b1131745d554fe4bc4827ef289724b101a64371420725b9ed9f98f31"
+    },
+    {
+      "t": 12.3794696,
+      "call": 1,
+      "F": 0.995422471713471,
+      "G": 0.4488162183303626,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "5a257ffcead52ea6ed0ec2039a8b22f07ea0067379dae7e3d2e4114c3314b3ce"
+    },
+    {
+      "t": 12.3898597,
+      "call": 1,
+      "F": 0.9924358905266364,
+      "G": 0.4491114208837152,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "d671636e8b2bca9365a81eb51329eb293782d87afd596ff78246b2cf61fb3918"
+    },
+    {
+      "t": 12.402424,
+      "call": 1,
+      "F": 0.9903671858443877,
+      "G": 0.4470427162014666,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "2ceb65c64438b067a5992105bf874978532ca0cafbbfb2453ea9a6d48ee5e0ee"
+    },
+    {
+      "t": 12.430699,
+      "call": 1,
+      "F": 0.9901796930483484,
+      "G": 0.44659393363290606,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "c0867af285726fb61d77bbfbd188f9545a27910a3284ca69b5777e1eab43eed6"
+    },
+    {
+      "t": 12.4503072,
+      "call": 1,
+      "F": 0.990173943401393,
+      "G": 0.44632689421342947,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "659b6fe4f2fa1f70f918fce2271598bc790b05c9ded8b10f6b4274bcfaa36eb3"
+    },
+    {
+      "t": 13.2605605,
+      "call": 1,
+      "F": 0.9695997238713161,
+      "G": 0.4337480777592764,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "8e000807cea9246ade2f2ffc8fad17467897d4400d0218026b49d1052365545b"
+    },
+    {
+      "t": 13.2783811,
+      "call": 1,
+      "F": 0.9660432087762316,
+      "G": 0.44179273575474787,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "7ce70de8059b07d6c9179b4cc545b31126a2ab643aa5008411ad9d998f5cc9ac"
+    },
+    {
+      "t": 13.6633791,
+      "call": 1,
+      "F": 0.9494230179730501,
+      "G": 0.43771434115630453,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "37782648efc571832cb4525c46f7697403ba0ba58a3b324f0d6d3b3114b6829e"
+    },
+    {
+      "t": 14.2605132,
+      "call": 1,
+      "F": 0.9471723462246064,
+      "G": 0.4378510922871145,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "b54a1bc5ca9bfcf62073f5ae0efd3272773ada049829ca8f92266e5d010f8665"
+    },
+    {
+      "t": 14.2717743,
+      "call": 1,
+      "F": 0.9427854050648536,
+      "G": 0.4354365019503046,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "027230b1ccc26e2b1ce446b6229c06889ed640bb336387405faa6bceb6b3a8aa"
+    },
+    {
+      "t": 14.2786773,
+      "call": 1,
+      "F": 0.9422103003853792,
+      "G": 0.43772809641289817,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "7f15d3b8924792b8a0628aae30f60c518e873e4630854835627a17477d9b8cdd"
+    },
+    {
+      "t": 14.2814558,
+      "call": 1,
+      "F": 0.9418865546617748,
+      "G": 0.4374640756783882,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "f31ca69aa6f5a6afb3a61b3d756e599059a4f95794f64f301944ea936ca1d4f1"
+    },
+    {
+      "t": 14.8645915,
+      "call": 1,
+      "F": 0.9109263619711333,
+      "G": 0.42746662046411815,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "a01b2fa7b06280bb23c2051683f00e4e80b5612b1619c34cc9bfb4acabd00e78"
+    },
+    {
+      "t": 15.0174396,
+      "call": 1,
+      "F": 0.910216015847152,
+      "G": 0.4271146054619909,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "12f87595ed53df85f2d1e250fb5f22353a46e04ba65592e83492c5296f4dd3c7"
+    },
+    {
+      "t": 15.0351696,
+      "call": 1,
+      "F": 0.9091385681390954,
+      "G": 0.4239468583864781,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "98ca930e1c02030a1603c9a9f3abc12f1c362c859fac5271f7e865dce30fb6aa"
+    },
+    {
+      "t": 15.0611981,
+      "call": 1,
+      "F": 0.9066713689727042,
+      "G": 0.4236296835766377,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "f989e0c086e5e90249ae22750b9a719390e3f01f803540c8cd6bbf094fe6eb66"
+    },
+    {
+      "t": 16.2894656,
+      "call": 1,
+      "F": 0.8996945541768955,
+      "G": 0.4036750995955042,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "4d6ee7ef656fd3465a88fdd7dab4969b67f85bf8d47a730a0477a3b1546c1dc7"
+    },
+    {
+      "t": 20.3547441,
+      "call": 1,
+      "F": 0.8975276019539673,
+      "G": 0.403277438249321,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "182f426f5946ecfdea23bce425b4af23b65b7c9b935a753efb40f5ab7a7b0996"
+    },
+    {
+      "t": 20.3571436,
+      "call": 1,
+      "F": 0.8949535519074987,
+      "G": 0.40424196995634243,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "ae803d6511b2bddc931ae87ee935dd25f591b4afbb3453303a5fca0bb7327b60"
+    },
+    {
+      "t": 23.0818912,
+      "call": 1,
+      "F": 0.8911437455875266,
+      "G": 0.40435147886966627,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "361a136c175cfaad13930abfbbf5173201f0b4b530f9a069375ef3a053b32135"
+    },
+    {
+      "t": 23.0846803,
+      "call": 1,
+      "F": 0.888364427808633,
+      "G": 0.40372218544732363,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "62ae5f6db732fa48d1e45373566de85c83d2990b4aa899dabdb12a68b840ebeb"
+    },
+    {
+      "t": 23.9334082,
+      "call": 1,
+      "F": 0.8882059653289953,
+      "G": 0.40406539531754787,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "0e225b41b56fe50c74b57f0e80dd14ee4450200c80ecf340814953c5fdf61be8"
+    },
+    {
+      "t": 27.0302592,
+      "call": 1,
+      "F": 0.885113651877319,
+      "G": 0.4039831159650429,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "7ba734e966ec3409427b56f25a208e3d23e31cb3d5d790ce430f5bc6f33a38e9"
+    },
+    {
+      "t": 35.8962527,
+      "call": 1,
+      "F": 0.880397322791152,
+      "G": 0.4035668355919777,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "426281107adf714484e534dfd1c8a92112f9f2ea8b1d65c455ed0b082620ad48"
+    },
+    {
+      "t": 40.864462,
+      "call": 1,
+      "F": 0.8792453194683993,
+      "G": 0.40149509753751017,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "56aca4340e8c4c1262676c0deaf7c41c72ba775e0f07d476f8765adfaf362f4b"
+    },
+    {
+      "t": 48.2788141,
+      "call": 1,
+      "F": 0.8746527235249932,
+      "G": 0.39475247723755313,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "7b3082e54a41775b49ef2366bd9cc7d66470ad034ebb1786a493f76728b45a16"
+    },
+    {
+      "t": 54.1653101,
+      "call": 1,
+      "F": 0.8746527235249931,
+      "G": 0.39475247723755297,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "f527413580fec5fccb73be9bcff80af635bc5b0e00e4359dfa96071f88b1fc03"
+    },
+    {
+      "t": 57.2650105,
+      "call": 1,
+      "F": 0.8459686021944636,
+      "G": 0.37902822703542355,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "f24533efd96a4925a7d5836d5dc3c67513503be3b19c2a3ceaa4ae64def8e5ab"
+    },
+    {
+      "t": 57.425952,
+      "call": 1,
+      "F": 0.8336934772145008,
+      "G": 0.3762132092242848,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "561303c0fc1dbdfc4ca5ea3fa56102671d0678bd47bc82c0b2d9fa1fa93dea69"
+    },
+    {
+      "t": 297.3679681,
+      "call": 1,
+      "F": 0.816094121319055,
+      "G": 0.365493931269802,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "0f6153ff03327837afbefcd10b0cadf6165272190eecfb7802aed8ff54f44adc"
+    },
+    {
+      "t": 297.3758651,
+      "call": 1,
+      "F": 0.8137521272443329,
+      "G": 0.3653019615516308,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "351a8a628bd4c8118e5f67b8f7f9139b52dbb92e861e240ce221d12bf0e5e0fa"
+    },
+    {
+      "t": 297.8584589,
+      "call": 1,
+      "F": 0.8095901434213624,
+      "G": 0.3589899533721093,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "0b2302fd1418a4b9fecd95669f2bbe9634210efec653888e240ffd3f53eb2e78"
+    },
+    {
+      "t": 298.0549938,
+      "call": 1,
+      "F": 0.8095901434213622,
+      "G": 0.3589899533721092,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "43c3e8ce65eb1b89bf3dfc22cb61c480bab53f6c18586b49be20ff8ac3dde360"
+    },
+    {
+      "t": 319.1893422,
+      "call": 1,
+      "F": 0.8093441508756078,
+      "G": 0.3586842358372602,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "3b20aacf12ab3c60cbdaf0f9817c1bf2ea44f9d97c43e6cedc40a7b0743f1b83"
+    },
+    {
+      "t": 328.8539922,
+      "call": 1,
+      "F": 0.8092819379140485,
+      "G": 0.3629220715888027,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "00c2a5c9cf89d5c23172179e42f7d372ff7b1a62c5c3080268256dd801ccb309"
+    },
+    {
+      "t": 382.4570072,
+      "call": 1,
+      "F": 0.7928729341989018,
+      "G": 0.35487426534348154,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "c5ae7f2235931a6bdbd678f210af6a68b00df1cb8c5bff80109170698c529e60"
+    },
+    {
+      "t": 418.9434227,
+      "call": 1,
+      "F": 0.7900533947442336,
+      "G": 0.3520547258888135,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "4aa72830404d437c12271cc8e4ea2c85f8767d1951361ea87d978c11c89c7aee"
+    },
+    {
+      "t": 419.3971248,
+      "call": 1,
+      "F": 0.7896545123856249,
+      "G": 0.3516558435302046,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "2fb22f79fcf4a4c3b0b50bbb84ec93c072402b3493069377eed3d2b5b5ace276"
+    },
+    {
+      "t": 422.2016891,
+      "call": 1,
+      "F": 0.7891736913021608,
+      "G": 0.35123474743583505,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "e232a1a1d811381f14fd2e4deeafbbf1977d719291a7cf6be0cd4feb1fadb30f"
+    },
+    {
+      "t": 543.1912461,
+      "call": 1,
+      "F": 0.7890744441371459,
+      "G": 0.35119522525991476,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "0f388efa51a80cda35ec7da786b5fd79f25dae9fd8fa433e1256b3ac0f715cb3"
+    },
+    {
+      "t": 605.7583904,
+      "call": 1,
+      "F": 0.7890744441371458,
+      "G": 0.35119522525991465,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "95b9fbe3de24452ae69c805001a4d1df9ccbae0d4283a1621f5cf75de2b03c30"
+    },
+    {
+      "t": 949.7226069,
+      "call": 1,
+      "F": 0.7856312407573001,
+      "G": 0.34984232124752535,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "5a87d9034c42212eacedc52a52711f21e24d5ac84fab663828bf52914fee5e0b"
+    },
+    {
+      "t": 971.1362247,
+      "call": 1,
+      "F": 0.7832803644134243,
+      "G": 0.3495220192820113,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "b077aa3b87135325fe077b80b03619d935e70a232050b2c3181ca572789b0224"
+    },
+    {
+      "t": 971.1488319,
+      "call": 1,
+      "F": 0.7831957120384017,
+      "G": 0.3494970918960834,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "9e4332e1d686c792ee775374b74d2e5dee4652762d7e8512f88695b6f78f638f"
+    },
+    {
+      "t": 971.1543568,
+      "call": 1,
+      "F": 0.7830969640452347,
+      "G": 0.34945806889201086,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "63df395916b8e3f54b9766d022cdc93a6a419a7d2881b3a31643bdbd816df7f4"
+    },
+    {
+      "t": 971.1711455,
+      "call": 1,
+      "F": 0.78306295813301,
+      "G": 0.34930461300159715,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "f6191875f54251a26ad2d8829b3e5595e91dc5f31291a63c99172a63c09fb228"
+    },
+    {
+      "t": 971.1750135,
+      "call": 1,
+      "F": 0.7829026879389284,
+      "G": 0.34920406779661006,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "8c305563d3abc31fa84b1612bc23c89c01a67612e6f807d03fd86c89ac745909"
+    },
+    {
+      "t": 971.6424372,
+      "call": 1,
+      "F": 0.7812829838082904,
+      "G": 0.34967466303342853,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "cc575528b14ed6b0fb22eeab68bb37d13907801307404ca82de1bcdd9ed847b1"
+    },
+    {
+      "t": 971.6461395,
+      "call": 1,
+      "F": 0.7809038487040549,
+      "G": 0.34935525291828745,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "dffc4aa26c4ba72486600d23715bff6e819dbd55136f6c231a06d0ef70a30190"
+    },
+    {
+      "t": 971.6599044,
+      "call": 1,
+      "F": 0.7806036049403533,
+      "G": 0.3489952841654913,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "45931959f206e619b643d71bfc3d53285d75a5cd4c2c558d94e1b6fda17ac47f"
+    },
+    {
+      "t": 971.6676065,
+      "call": 1,
+      "F": 0.7805049569481735,
+      "G": 0.348956361162406,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "51ff2c07b123bd81879fbc26a59a9581f5d643dce398c1731ee4da6fb50b31f8"
+    },
+    {
+      "t": 993.4519457,
+      "call": 1,
+      "F": 0.7805049569481733,
+      "G": 0.3489563611624059,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "4e53167dde1f27a1dea73463d7fe3492174d87b803ab61d5782435b65bd45cce"
+    },
+    {
+      "t": 1037.6008101,
+      "call": 1,
+      "F": 0.7764396419124079,
+      "G": 0.3479010802258118,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "7fe882343debc86ee1a9b11d678699e40d6e0b09096d51538e7f873f1f1c4b15"
+    },
+    {
+      "t": 1037.8288975,
+      "call": 1,
+      "F": 0.7728185297467853,
+      "G": 0.34729000215936046,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "cb9900e7e5035c19c93a36a71f30f8547d9cc0833bf39d3e8d69bb152be34196"
+    }
+  ],
+  "checkpoints": [
+    {
+      "percent": 25,
+      "cap_time": 300.0,
+      "completed": false,
+      "U": 0.8095901434213622,
+      "L": 0,
+      "L_source": "analytical_nonnegativity",
+      "U_time": 298.0549938,
+      "L_time": 0,
+      "provisional_journal_L": 0.28388092866926595,
+      "provisional_journal_time": 237.5945514,
+      "signed_gap": 0.8095901434213622,
+      "abs_gap": 0.8095901434213622,
+      "rel_gap": 1.0
+    },
+    {
+      "percent": 50,
+      "cap_time": 600.0,
+      "completed": false,
+      "U": 0.7890744441371459,
+      "L": 0,
+      "L_source": "analytical_nonnegativity",
+      "U_time": 543.1912461,
+      "L_time": 0,
+      "provisional_journal_L": 0.2838873908279972,
+      "provisional_journal_time": 578.0498811,
+      "signed_gap": 0.7890744441371459,
+      "abs_gap": 0.7890744441371459,
+      "rel_gap": 1.0
+    },
+    {
+      "percent": 75,
+      "cap_time": 900.0,
+      "completed": false,
+      "U": 0.7890744441371458,
+      "L": 0,
+      "L_source": "analytical_nonnegativity",
+      "U_time": 605.7583904,
+      "L_time": 0,
+      "provisional_journal_L": 0.2839042758431427,
+      "provisional_journal_time": 786.5432557,
+      "signed_gap": 0.7890744441371458,
+      "abs_gap": 0.7890744441371458,
+      "rel_gap": 1.0
+    },
+    {
+      "percent": 100,
+      "cap_time": 1200.0,
+      "completed": true,
+      "U": 0.7728185297467857,
+      "L": 0.28394629189177534,
+      "L_source": "completed_producer",
+      "U_time": 1194.0837006997317,
+      "L_time": 1194.0837006997317,
+      "provisional_journal_L": 0.28394629189177534,
+      "provisional_journal_time": 1067.8067947,
+      "signed_gap": 0.4888722378550103,
+      "abs_gap": 0.4888722378550103,
+      "rel_gap": 0.6325834837515989
+    }
+  ],
+  "journal_events": 181,
+  "independent_read_s": 0.634617299772799
+}
