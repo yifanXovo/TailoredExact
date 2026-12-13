@@ -28,6 +28,17 @@ def inventory(raw,version):
         groups[f"block_{p['block']:02d}"].append((p['run_id'],path))
     actual={p.name for p in (raw/version).iterdir() if p.is_dir()}
     assert actual=={p['run_id'] for p in rows}
+    if version=='II':
+        dry=raw/'qualification'/version
+        expected={'two':1,**{p['role']:len(p['scopes']) for p in rows}}
+        assert set(expected)=={p.name for p in dry.iterdir()}
+        for name,count in expected.items():
+            directory=dry/name
+            result=read(directory/'result.json')
+            receipt=read(directory/'receipt.json')
+            assert result['Optimize']==0 and result['complete_scopes']==count
+            assert receipt['rc']==0 and receipt['pe_sha']==read(folder/'build.json')['pe_sha']
+            groups['exports'].append(('dry_'+name,directory.relative_to(raw)))
     refs=raw/'reference'/version
     if refs.is_dir():
         expected=read(folder/'references.json')['inputs']
