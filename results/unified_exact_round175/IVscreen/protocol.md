@@ -1,0 +1,3 @@
+# Current B exposure screen
+
+Run exactly the two named full problems in [this order](blocks.json), original B, Native Seed 0, cap 600 s each. The [input record](extra_inputs.json) and [earlier evidence](../historical_review.md) establish the order and identity. There is no external starting interval. All [IV controls and gates](../IV/protocol.md) apply, including current H, .08, release IV, proof checks and paid clocks. The purpose is to find live competition, a strict target or weaker-rival requeue. An old target job alone cannot trigger a follow-up. If exposed, freeze the missing arms on these very same blocks by the precommitted queue. If neither qualifies there is no third screen. These are B rows with no paid P.
