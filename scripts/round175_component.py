@@ -139,15 +139,28 @@ def analyze(version,raw,out,target):
         a=read(path)
         assert a['row']['run']==p['run_id']
         groups[p['block']][p['arm']]=a
+    if (folder/'shared.json').is_file():
+        share=read(folder/'shared.json')
+        assert version=='IIIx' and sha(OUT/'III/matrix.json')==share['matrix_sha']
+        assert read(OUT/'III/build.json')['pe_sha']==read(folder/'build.json')['pe_sha']
+        for s in share['references']:
+            if s['block'] not in groups:continue
+            original=OUT/'III/tables/audits'/(s['run']+'.json')
+            assert sha(original)==s['sha']
+            a=read(original)
+            assert all(a['row'][k]==s[k] for k in ('run','arm','block','role','seed','cap','version'))
+            assert s['arm'] not in groups[s['block']]
+            groups[s['block']][s['arm']]=a
     pairs=[]
     models=[]
     prices=[]
     for group in groups.values():
         if 'C' not in group:continue
         control=group['C']
-        bases=manifest(raw/version/control['row']['run'],control['calls'])
+        bases=manifest(raw/control['row']['version']/control['row']['run'],control['calls'])
         for arm,a in group.items():
             r=a['row']
+            if r['version']!=version:continue
             prices.append(cost(a))
             if arm!='C':pairs.append(compare_pair(control,a))
             if r['stage']=='III':

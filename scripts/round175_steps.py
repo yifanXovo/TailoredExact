@@ -71,7 +71,7 @@ def blocks(version):
                 write(stamp,rec)
             reviewed.append(rec)
             audit.tables(all_audits,out)
-            if m['stage']=='III' and all(any(p['arm']=='C' for p in group) for group in groups.values()):
+            if m['stage']=='III':
                 analyze(version,RAW,out,out)
             write(TEMP/f'{version}_review.json',dict(blocks=reviewed,positions=len(all_audits),utc=utc(),
                 next_step=m['positions'][through]['run_id'] if through<len(m['positions']) else 'aggregate'))

@@ -115,6 +115,10 @@ def freeze(stage,version,release,source):
         assert [len(blocks),len(positions),total]==plan['totals_blocks_positions_seconds'][stage]
     required=[folder/'protocol.md',OUT/'goal.md',OUT/'control_lock.json',OUT/'research_design.md',OUT/'proofs.md']
     if override.exists():required.append(override)
+    if version=='IIIx':
+        required.extend([OUT/'cut_decision.md',folder/'shared.json',OUT/'III/matrix.json',OUT/'III/build.json'])
+        required.extend(OUT/'III/tables/audits'/(s['run']+'.json') for s in read(folder/'shared.json')['references'])
+    if stage=='V':required.append(OUT/'candidate_lock.json')
     if (folder/'extra_inputs.json').exists():required.append(folder/'extra_inputs.json')
     m=dict(stage=stage,version=version,utc=utc(),source=source,positions=positions,nominal_s=total,
         design_sha=sha(OUT/'research_design.md'),protocol_sha=sha(OUT/'goal.md'),physical_sha=sha(OUT/'physical.json'),

@@ -626,13 +626,18 @@ def qualify(p,role,d,build,seen):
 
 def compare(b,x):
     r,y=b['row'],x['row']
-    assert all(r[k]==y[k] for k in ('version','block','input_sha','T','Q','lambda_decimal17','seed','cap','PE','DLL'))
+    assert all(r[k]==y[k] for k in ('stage','block','source','input_sha','T','Q','lambda_decimal17','seed','cap','PE','DLL'))
+    if r['version']!=y['version']:
+        assert r['version']=='III' and y['version']=='IIIx' and r['block']==5 and r['seed']==0
+        assert r['arm'] in ('C','G1','Q1') and y['arm']=='G1+Q1' and r['role']==y['role']=='R171-X50-S-C'
     assert r['performance_eligible'] and y['performance_eligible']
     delta=max(1e-6,.001*max(abs(r['U']),1e-12))
     p=dict(stage=r['stage'],version=r['version'],block=r['block'],role=r['role'],seed=r['seed'],cap=r['cap'],
            comparison=y['arm']+'-'+r['arm'],ref=r['run'],candidate=y['run'],ref_state=r['state'],state=y['state'],
            state_pair=y['state']+'/'+r['state'],scale=delta,ref_targets=r.get('child_target_requests'),
            ref_next=r.get('next_requests'),ref_splits=r.get('accepted_splits'),candidate_registrations=y.get('registered'))
+    if r['version']!=y['version']:
+        p.update(ref_version=r['version'],version=y['version'],shared_reference=True)
     for k in ('U','L','abs_gap','signed_gap','rel_gap','Work','nodes','cert_s'):
         p['ref_'+k]=r[k]
         p[k]=y[k]
