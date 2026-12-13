@@ -1,0 +1,141 @@
+"""Freeze expanded, matched full solves on a single release build."""
+import argparse
+import csv
+import gzip
+import shutil
+import subprocess
+import time
+
+from round175_plan import ROOT,WORK,OUT,BASE,LIMITS,read,write,sha,utc,git
+from round175_freeze import BUILD,RAW,TEMP,DLL,arguments,env,qualify
+from round175_run import flags,ledger
+
+
+def prepare(stage,version,release):
+    folder=OUT/version
+    folder.mkdir(parents=True,exist_ok=True)
+    assert not (folder/'matrix.json').exists()
+    build=BUILD/release
+    assert build.is_dir()
+    # A reference belongs to a distinct PE, version and physical configuration.
+    if version!=release:
+        alias=BUILD/version
+        alias.mkdir(parents=True,exist_ok=True)
+        for name in ['ExactEBRP.exe','Round175Reference.exe']:
+            if not (alias/name).exists():shutil.copyfile(build/name,alias/name)
+            assert sha(build/name)==sha(alias/name)
+    qualify(stage,version)
+    tick=time.perf_counter()
+    tests=['Round174ControllerTests','Round175ControllerTests','NativeEvidenceJournalTests']
+    if (build/'Round175ScheduleTests.exe').exists():tests.append('Round175ScheduleTests')
+    cases=[]
+    for test in tests:
+        path=build/(test+'.exe')
+        output=subprocess.check_output([str(path)],env=env(),cwd=TEMP,text=True)
+        for line in output.splitlines():
+            if not line.strip():continue
+            if test=='NativeEvidenceJournalTests':
+                assert 'zero Optimize calls' in line
+                line+=',PASS'
+            case,status=line.rsplit(',',1)
+            assert status=='PASS'
+            cases.append([test,sha(path),case,status])
+    with (folder/'fixtures.csv').open('w',newline='',encoding='utf8') as f:
+        w=csv.writer(f,lineterminator='\n')
+        w.writerow(['suite','exe_sha','case','status'])
+        w.writerows(cases)
+    write(folder/'test_clock.json',dict(utc=utc(),seconds=time.perf_counter()-tick,Optimize=0,cases=len(cases)))
+
+
+def build_identity(source,release,version):
+    assert not git('diff',source,'--','src','include','CMakeLists.txt','tests','scripts/round175_build.ps1')
+    build=BUILD/release
+    folder=OUT/version
+    pe=build/'ExactEBRP.exe'
+    refs=read(folder/'references.json')
+    assert refs['pe_sha']==sha(pe) and refs['exporter_sha']==sha(build/'Round175Reference.exe')
+    old=read(OUT/'I/build.json')
+    log=TEMP/f'build-{release}.log'
+    (folder/'build.log.gz').write_bytes(gzip.compress(log.read_bytes(),mtime=0))
+    b=dict(source=source,base=BASE,PE=str(pe),pe_sha=sha(pe),dll=str(DLL),dll_sha=sha(DLL),
+        build_argv=[*old['build_argv'][:-1],str(build)],build_log_sha=sha(log),release=release,
+        cmake_cache_sha=sha(build/'CMakeCache.txt'),version='Gurobi 13.0.2',compiler=subprocess.check_output(
+            ['g++.exe','--version'],env=env(),text=True).splitlines()[0],
+        host=old['host'],source_trees={d:git('rev-parse',source+':'+d).decode().strip() for d in old['source_trees']},
+        references_sha=sha(folder/'references.json'),fixture_sha=sha(folder/'fixtures.csv'),utc=utc(),
+        runner_sha=sha(ROOT/'scripts/round175_run.py'),launcher_source=sha(ROOT/'scripts/round175_stages.py'))
+    assert b['dll_sha']==old['dll_sha'] and b['compiler']==old['compiler']
+    if release=='II':
+        assert read(OUT/'II/build.json')['production_PE_same_core']==b['pe_sha']
+    write(folder/'build.json',b)
+    return b
+
+
+def settings(arm):
+    if arm in ('B','S','P','PS','E','C'):
+        return ('S' if arm=='C' else arm),[]
+    factors=arm.split('+')
+    assert len(set(factors))==len(factors)<=2
+    assert set(factors)<={'G1','Q1','J2','trim'} and set(factors)!={'G1','trim'}
+    return 'S',[t for f in factors for t in ['--round175-'+f.lower(),'on']]
+
+
+def freeze(stage,version,release,source):
+    folder=OUT/version
+    assert not (folder/'matrix.json').exists()
+    build=build_identity(source,release,version)
+    refs=read(folder/'references.json')['inputs']
+    plan=read(OUT/'physical.json')
+    override=folder/'blocks.json'
+    blocks=read(override) if override.exists() else plan['stages'][stage]
+    roles={**plan['inputs'],**(read(folder/'extra_inputs.json') if (folder/'extra_inputs.json').exists() else {})}
+    assert read(OUT/'control_lock.json')
+    positions=[]
+    for block in blocks:
+        role,seed,cap=block['role'],block['seed'],block['cap']
+        x=roles[role]
+        assert sha(ROOT/x['input_path'])==x['input_sha256']
+        for arm in block['order']:
+            controller,additional=settings(arm)
+            n=len(positions)+1
+            run=f'{version}_{n:03}_{role}_S{seed}_{arm}'
+            dest=RAW/version/run
+            cmd=arguments(controller,x,seed,cap,dest,build['PE'],refs.get(role))
+            cmd.extend(additional)
+            parameters=flags(cmd)
+            assert parameters['--gurobi-seed']==str(seed) and parameters['--threads']=='1'
+            positions.append(dict(stage=stage,version=version,position=n,block=block['block'],
+               owner='Round175 primary',role=role,seed=seed,arm=arm,cap=cap,controller=controller,
+               run_id=run,directory=str(dest),argv=cmd,input_sha256=x['input_sha256'],expected=block['expected'],
+               T=x['T_seconds'],compact=refs[role]['model'] if arm in ('P','PS') else None))
+    total=sum(p['cap'] for p in positions)
+    book=ledger()
+    assert total<=book['remaining'][stage]
+    if stage==version and stage in ('III','IV'):
+        assert [len(blocks),len(positions),total]==plan['totals_blocks_positions_seconds'][stage]
+    required=[folder/'protocol.md',OUT/'goal.md',OUT/'control_lock.json',OUT/'research_design.md',OUT/'proofs.md']
+    if override.exists():required.append(override)
+    if (folder/'extra_inputs.json').exists():required.append(folder/'extra_inputs.json')
+    m=dict(stage=stage,version=version,utc=utc(),source=source,positions=positions,nominal_s=total,
+        design_sha=sha(OUT/'research_design.md'),protocol_sha=sha(OUT/'goal.md'),physical_sha=sha(OUT/'physical.json'),
+        build_sha=sha(folder/'build.json'),bindings={f.relative_to(ROOT).as_posix():sha(f) for f in required},
+        affinity=4,Threads=1,MIPThreads=1,margin=6,H_seed=20260626,
+        definitions='protocol.md, frozen complete argv. C is S. All other switches default off.',
+        qualification='B2, H1. Stop affected panel on failed source, identity or supervision. Preserve incomplete attempts.',
+        thresholds='H2 and H3, protocol.md. No response-based changes inside a panel.')
+    write(folder/'matrix.json',m)
+    write(folder/'commitment.json',dict(utc=utc(),stage=stage,version=version,positions=len(positions),
+        matrix_sha=sha(folder/'matrix.json'),cap_s=total,stage_remaining_s=book['remaining'][stage]-total,
+        nominal_before=book['nominal_used'],prior_Optimize_in_this_panel=0))
+
+
+if __name__=='__main__':
+    a=argparse.ArgumentParser()
+    a.add_argument('action',choices=['prepare','freeze'])
+    a.add_argument('stage')
+    a.add_argument('version')
+    a.add_argument('release')
+    a.add_argument('--source')
+    args=a.parse_args()
+    if args.action=='prepare':prepare(args.stage,args.version,args.release)
+    else:freeze(args.stage,args.version,args.release,args.source)

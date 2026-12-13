@@ -6,6 +6,8 @@ import gzip
 import hashlib
 import io
 import json
+import contextlib
+import lzma
 from pathlib import Path
 import shutil
 import tarfile
@@ -36,6 +38,19 @@ def inventory(raw,version):
     return groups
 
 
+@contextlib.contextmanager
+def writer_for(path,version):
+    if version=='II':
+        # Retain complete model bytes. Nearby clean rewrites differ in a small row block.
+        filters=[dict(id=lzma.FILTER_LZMA2,preset=3,dict_size=32*1024*1024)]
+        with lzma.open(path,'xb',filters=filters) as stream, tarfile.open(
+                fileobj=stream,mode='w|',format=tarfile.GNU_FORMAT) as out:
+            yield out
+    else:
+        with tarfile.open(path,'x:xz',preset=2,format=tarfile.GNU_FORMAT) as out:
+            yield out
+
+
 def package(raw,version,root):
     tick=time.perf_counter()
     artifacts=root/'artifacts'/version
@@ -49,7 +64,7 @@ def package(raw,version,root):
         for label,items in inventory(raw,version).items():
             cache={}
             path=artifacts/(label+'.tar.xz')
-            with tarfile.open(path,'w:xz',preset=2,format=tarfile.GNU_FORMAT) as archive:
+            with writer_for(path,version) as archive:
                 for run,rel in items:
                     directory=raw/rel
                     for f in sorted(directory.rglob('*')):

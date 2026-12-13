@@ -1,0 +1,56 @@
+{
+  "utc": "2026-12-13T12:12:09.828094+00:00",
+  "source47": "283f576d002370ec596c8b9f11e3e3c36d6c172f",
+  "old_PE": "541c496881c7a0f79ffaf50cbdf4acc3bdf106dd86031990c0e6cf56c3deaa16",
+  "inputs": [
+    {
+      "name": "moderate_seed3301",
+      "R52": "D14",
+      "R47": {
+        "run_id": "stage5_1800s__moderate_seed3301__K1-AM",
+        "process_cap_seconds": "1800.0",
+        "K0": "1",
+        "tau": "0.07915",
+        "split_count": "1",
+        "final_interval_count": "2",
+        "lp_jobs": "5",
+        "native_target_jobs": "2",
+        "lower_bound": "0.04796472692368177",
+        "verified_upper_bound": "0.04915255266474515",
+        "certificate": "False"
+      }
+    },
+    {
+      "name": "high_imbalance_seed3201",
+      "R52": "D13",
+      "R47": {
+        "run_id": "stage5_1800s__high_imbalance_seed3201__K1-AM",
+        "process_cap_seconds": "1800.0",
+        "K0": "1",
+        "tau": "0.07915",
+        "split_count": "4",
+        "final_interval_count": "5",
+        "lp_jobs": "13",
+        "native_target_jobs": "5",
+        "lower_bound": "2.443403191943199",
+        "verified_upper_bound": "2.4434031919432",
+        "certificate": "True"
+      }
+    }
+  ],
+  "bindings": {
+    "c8461e46693335bee0221301b4596cc340bbc932:results/gf_c6_adaptive_mass_contraction_round47/dataset_freeze.json": "31a0a1e3b9e771ce3dfcf0b59993f8e0160a8aca2d6ccf6c710b9f105761df6b",
+    "c8461e46693335bee0221301b4596cc340bbc932:results/gf_c6_adaptive_mass_contraction_round47/official_executable_freeze.json": "58a7f2bf76c7b0f00375aae5c69918a7de397c2bf0bb14e2054c11d6d4e051ba",
+    "c8461e46693335bee0221301b4596cc340bbc932:results/gf_c6_adaptive_mass_contraction_round47/stage5_1800s_results.csv": "0c52062e74ec019445a9a4b2352d4951dd415db7a52301652c86c47ead4d560c",
+    "283f576d002370ec596c8b9f11e3e3c36d6c172f:results/gf_small_hard_light_round39/frozen_instance_manifest.csv": "8784825b112f50696e49f5613eeb6e83265bd18729c9518607fccdb93ae7c94d",
+    "283f576d002370ec596c8b9f11e3e3c36d6c172f:scripts/round46_common.py": "89d09f0b7e2624ed73af65cb62ea12217fd3ae4b681cfb074c9677c7fa99c980",
+    "283f576d002370ec596c8b9f11e3e3c36d6c172f:scripts/round39_common.py": "b27c70ca6bbd99ad432d7473e3f3aa3f48bb027618f6a832ff9b82ab83027b40",
+    "c8461e46693335bee0221301b4596cc340bbc932:results/gf_k1_tailored_cut_final_validation_round52/fixed_interval_development_freeze.json": "afc9d80aa39a3894a877a880d6c081dcfb30579ec5c4924aa2e7f7d41b243195",
+    "c8461e46693335bee0221301b4596cc340bbc932:results/gf_k1_interval_mip_vnext_round50/fixed_interval_state_manifest.csv": "5e1690e7ce3c068dac41ec040cacc2b02130773cce286318620d718a6f32e9dc",
+    "c8461e46693335bee0221301b4596cc340bbc932:results/gf_k1_interval_mip_vnext_round50/fixed_interval_state_reconstruction_audit.csv": "539a4e548cded904fe28a92c721a4bdb7e87df82a460c30551ce4eb3811230a9",
+    "c8461e46693335bee0221301b4596cc340bbc932:src/round50_interval_mip_main.cpp": "0b19b941e8e116b84af79c55c393b2fa66f7a7a88aea1e32188274138d6e7514",
+    "c8461e46693335bee0221301b4596cc340bbc932:scripts/run_round52_fixed_interval_panel.py": "cca8fbc7a0a8157a7c94c77bf400190ab285f686f9ff2737f4da580a06842f4d"
+  },
+  "old_values_are_inputs": false,
+  "Optimize": 0
+}
