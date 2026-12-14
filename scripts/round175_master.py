@@ -138,6 +138,13 @@ def build(ref,versions,apply=False):
         assert blob(rel,ref)==path.read_bytes(),rel
         return url+rel
     bind(OUT/'physical.json')
+    meta=OUT/'benchmark_inputs.json'
+    key_path=meta.relative_to(ROOT).as_posix()
+    metadata_ref=git('log','-1','--format=%H','--diff-filter=A','--',key_path).decode().strip()
+    assert len(metadata_ref)==40 and blob(key_path,metadata_ref)==meta.read_bytes()
+    contents=read(meta)
+    assert all(sha(OUT/n)==s for n,s in contents['source_digests'].items())
+    metadata_url='https://github.com/yifanXovo/TailoredExact/blob/'+metadata_ref+'/'+key_path
     roles=read(OUT/'physical.json')['inputs']
     added=[]
     memo=[]
@@ -156,6 +163,7 @@ def build(ref,versions,apply=False):
             if item['arm']!='B':continue
             role,seed,cap=item['role'],item['seed'],item['cap']
             p=roles[role]
+            assert contents['inputs'][role]==p
             assert item.get('controller',item['arm'])=='B' and item['input_sha256']==p['input_sha256']
             cmd=item['argv']
             assert not any(x.startswith('--round175-') for x in cmd)
@@ -171,7 +179,7 @@ def build(ref,versions,apply=False):
                 assert all(b[key]==plain[key] for key in
                     ['role','seed','cap','T','Q','lambda_decimal17','input_sha','PE','DLL','version','source'])
             j=dict(run=item['run_id'],version=v,role=role,seed=seed,cap=cap,
-                   P=plain['run'] if plain else None,**lookup(p,seed,cap,records))
+                   matrix=matrix,P=plain['run'] if plain else None,**lookup(p,seed,cap,records))
             memo.append(j)
             k=tuple(j['key'])
             if not qualified(b):j['decision']='ineligible B'
@@ -189,7 +197,7 @@ def build(ref,versions,apply=False):
                 note+=f"，Native Seed{seed}，cap={cap}s，B={b['run']}，CPP={b['source']}，PE={b['PE']}，证时=T_cert_process"
                 row=[role,p['V'],p['M'],*description(role,p),p['T_seconds'],format(p['lambda'],'.17g'),
                      format(p['lambda']/.15,'.17g'),seed,1,175,cap,*fields(b),*fields(plain),
-                     '分指标比较' if plain else 'N/A',note,src,matrix]
+                     '分指标比较' if plain else 'N/A',note,src,metadata_url]
                 assert len(row)==28
                 added.append(row)
                 j.update(decision='new eligible B/P' if plain else 'new eligible B, N/A-P',line=136+len(added))
@@ -199,7 +207,7 @@ def build(ref,versions,apply=False):
     now=grid(complete)
     assert now[:136]==grid(base) and len(now)==136+len(added) and all(len(r)==28 for r in now)
     new=[j for j in memo if 'line' in j]
-    stats=dict(data_commit=ref,base=BASE,base_sha=DIGEST,base_records=135,old_bytes=len(base),
+    stats=dict(data_commit=ref,metadata_commit=metadata_ref,metadata_sha=sha(meta),base=BASE,base_sha=DIGEST,base_records=135,old_bytes=len(base),
         prefix_preserved=complete.startswith(base),current_sha=digest(complete),records=len(now)-1,columns=28,
         baseline='benchmark_baseline.json',versions=versions,B_positions=len(memo),new_B=len(new),
         new_BP=sum(bool(j['P']) for j in new),new_P=sum(bool(j['P']) for j in new),
