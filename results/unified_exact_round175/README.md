@@ -53,6 +53,10 @@ Each version directory has `matrix.json`, `commitment.json`, `build.json` and `p
 | [V](V/matrix.json) | 16b215c93 | [held-out identity](V/identity.csv), [protocol](V/protocol.md), [lock](candidate_lock.json) | [every outcome](V/result.md), [F★ aliases](crosswalk/candidate_references.csv) |
 | [VI](VI/matrix.json) | 27b7880c8 | [sealed core](core_lock.json), [separate protocol](extension_protocol.md) | [post-credit ledger](VI/outer_windows.csv), [result](VI/result.md) |
 
+## How to interpret event names
+
+The shared fields in the [frontier snapshot](../../include/Round175Frontier.hpp) describe the original one-success NEXT rule before any variant acts. In particular `strict_higher` is the smallest strictly higher active rival. The baseline `eligible_next` also tests weaker rivals and whether the milestone is spent. N may suppress it, A may defer it and R can pursue a fresh higher target after an earlier successful return even though this baseline field stays null. For the variant's action use [competition](IVfollow/tables/cumulative/competition.csv) with `launch`, `defer`, successes and previous targets, then the actual request, marker and qualified return. The [reader](../../scripts/round175_read.py#L396) and [policy replay](../../scripts/round175_schedule.py#L105) check these separately. No R repeat occurred in the measured runs. Likewise the inherited AM decision label naming a native target identifies the old opportunity. The actual S credit is in `am_retain`, with no child-target launch.
+
 ## Follow a claim back to its source
 
 * [Core positions](positions.csv) and [VI positions](VI/positions.csv) identify the version, source, PE and DLL, model input, freeze, invocation, completion and result hashes, audit, original raw prefix, pack and member index. Each [carrier](artifacts/) contains a manifest, `members.csv.gz` and block archives. The two uncompressed paths in a member row identify its original name and its block-local stored payload. This storage equivalence never authorizes sharing solver state.

@@ -1,0 +1,178 @@
+{
+  "archives": {
+    "members": 1010268,
+    "bytes": 10329405406,
+    "archives": 81,
+    "compressed_bytes": 173277524,
+    "payloads": 951017,
+    "journal_events": 498491
+  },
+  "checks": {
+    "witnesses": 4213,
+    "independent_H": 155,
+    "submitted": 155,
+    "ineligible": 21,
+    "LP_OPTIMAL": 581,
+    "MIP_with_solution": 183,
+    "LP_INFEASIBLE": 85,
+    "MIP_without_solution": 21,
+    "reference": 52,
+    "Gall_rows": 1465,
+    "Gall_hits": 1198,
+    "Qall_rows": 13277,
+    "Qall_hits": 40,
+    "Jall_rows": 104585,
+    "Jall_hits": 7,
+    "scopes": 40,
+    "repeat": 239,
+    "infeasible_calls": 76,
+    "exports": 9,
+    "LP_TIME_LIMIT": 2
+  },
+  "I": {
+    "jobs": 64,
+    "status": {
+      "CERT": 20,
+      "OPEN": 44
+    },
+    "cap": 64320,
+    "outer": 54847.36937469896,
+    "LP": 166,
+    "MIP": 76
+  },
+  "II": {
+    "jobs": 16,
+    "status": {
+      "DIAGNOSTIC": 16
+    },
+    "cap": 19440,
+    "outer": 4690.064020397142,
+    "LP": 791,
+    "MIP": 0
+  },
+  "III": {
+    "jobs": 49,
+    "status": {
+      "CERT": 18,
+      "OPEN": 31
+    },
+    "cap": 50400,
+    "outer": 39043.786777001806,
+    "LP": 191,
+    "MIP": 49
+  },
+  "IV": {
+    "jobs": 42,
+    "status": {
+      "CERT": 9,
+      "OPEN": 33
+    },
+    "cap": 41400,
+    "outer": 36002.794291002676,
+    "LP": 246,
+    "MIP": 46
+  },
+  "V": {
+    "jobs": 21,
+    "status": {
+      "CERT": 7,
+      "OPEN": 14
+    },
+    "cap": 27000,
+    "outer": 21887.63796510361,
+    "LP": 53,
+    "MIP": 27
+  },
+  "VI": {
+    "jobs": 4,
+    "status": {
+      "OPEN": 4
+    },
+    "cap": 2400,
+    "outer": 2376.2880399003625,
+    "LP": 12,
+    "MIP": 6
+  },
+  "pairs": 161,
+  "checkpoints": 720,
+  "support": {
+    "G": 31,
+    "Q": 6
+  },
+  "endpoints": {
+    "qualified": 180,
+    "U_L_maximum_absolute_difference": 8.881784197001252e-16,
+    "tiny_negative_published_gaps": 4,
+    "recorded_readback_seconds": 1054.5071412967518
+  },
+  "comparison": {
+    "pairs": 161,
+    "checkpoints": 720,
+    "paired_checkpoints": 644,
+    "V_comparisons": 21,
+    "aliases": 28
+  },
+  "static": {
+    "G": {
+      "rows": 1384,
+      "hits": 1198,
+      "points": 35,
+      "empty": 0,
+      "gain_nominal": 33,
+      "supported": 31
+    },
+    "Q": {
+      "rows": 2124,
+      "hits": 32,
+      "points": 15,
+      "empty": 5,
+      "gain_nominal": 10,
+      "supported": 6
+    },
+    "J": {
+      "rows": 4086,
+      "hits": 4,
+      "points": 2,
+      "empty": 14,
+      "gain_nominal": 0,
+      "supported": 0
+    },
+    "Jfull": {
+      "rows": 19251,
+      "hits": 7,
+      "points": 3,
+      "empty": 14,
+      "gain_nominal": 0,
+      "supported": 0
+    }
+  },
+  "mechanisms": {
+    "trimmed_rows": 65675,
+    "IV_finite": 50,
+    "changes_at_04": 12,
+    "changes_at_16": 24,
+    "IV_logical": 42,
+    "competing_registrations": 15,
+    "multi_N": 3,
+    "multi_A": 3,
+    "multi_D": 9,
+    "child_stops": 26,
+    "child_shadows": 7,
+    "next": 18,
+    "B_S_windows": 20,
+    "root_precheck_range_s": [
+      0.0020034,
+      0.0222272
+    ]
+  },
+  "benchmark": {
+    "historical": 135,
+    "original_B": 31,
+    "added": 13,
+    "added_with_P": 12,
+    "new_inputs": 1,
+    "new_configs": 1,
+    "roles": 19,
+    "sha256": "3528bea18b15f0ae67fe99a057ea4ceefb78b3ef43c1b59be2abdf7f2b0a440d"
+  }
+}
