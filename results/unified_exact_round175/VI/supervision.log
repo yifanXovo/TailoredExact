@@ -1,0 +1,19 @@
+BLOCK 12 VI through 2 2026-12-14T16:50:53.257010+00:00
+START VI_001_moderate_seed3301_S0_B 2026-12-14T16:50:53.897108+00:00
+RETURN VI_001_moderate_seed3301_S0_B 594.0728478999808 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.054890643208301934, 'lower_bound': 0.04694503305153403, 'gap': 0.1447534532728188, 'strict_certified_original_problem': False}
+START VI_002_moderate_seed3301_S0_S 2026-12-14T17:00:48.219453+00:00
+RETURN VI_002_moderate_seed3301_S0_S 594.0668083997443 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.054890643208301934, 'lower_bound': 0.04694583513678531, 'gap': 0.14473884085065725, 'strict_certified_original_problem': False}
+REVIEWED VI_001_moderate_seed3301_S0_B OPEN
+REVIEWED VI_002_moderate_seed3301_S0_S OPEN
+CHECKED VI 12 2 2026-12-14T17:10:43.054213+00:00
+BLOCK 13 VI through 4 2026-12-14T17:10:43.054213+00:00
+RETURN VI_001_moderate_seed3301_S0_B 594.0728478999808 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.054890643208301934, 'lower_bound': 0.04694503305153403, 'gap': 0.1447534532728188, 'strict_certified_original_problem': False}
+RETURN VI_002_moderate_seed3301_S0_S 594.0668083997443 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.054890643208301934, 'lower_bound': 0.04694583513678531, 'gap': 0.14473884085065725, 'strict_certified_original_problem': False}
+START VI_003_high_imbalance_seed3201_S0_S 2026-12-14T17:10:43.755787+00:00
+RETURN VI_003_high_imbalance_seed3201_S0_S 594.0734010003507 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 2.4434031919432, 'lower_bound': 2.392828654813692, 'gap': 0.020698400205201896, 'strict_certified_original_problem': False}
+START VI_004_high_imbalance_seed3201_S0_B 2026-12-14T17:20:38.077167+00:00
+RETURN VI_004_high_imbalance_seed3201_S0_B 594.0749826002866 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 2.4434031919432, 'lower_bound': 2.392828654813692, 'gap': 0.020698400205201896, 'strict_certified_original_problem': False}
+REVIEWED VI_003_high_imbalance_seed3201_S0_S OPEN
+REVIEWED VI_004_high_imbalance_seed3201_S0_B OPEN
+CHECKED VI 13 4 2026-12-14T17:30:32.957156+00:00
+DONE VI 2026-12-14T17:30:32.963157+00:00
