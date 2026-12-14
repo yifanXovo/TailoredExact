@@ -1,0 +1,15 @@
+BLOCK 1 IVguard through 1 2026-12-14T09:11:32.202002+00:00
+START IVguard_001_K-15-S_S0_flat 2026-12-14T09:11:32.815573+00:00
+RETURN IVguard_001_K-15-S_S0_flat 108.42591420002282 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+REVIEWED IVguard_001_K-15-S_S0_flat CERT
+CHECKED IVguard 1 1 2026-12-14T09:13:22.140860+00:00
+BLOCK 14 IVguard through 3 2026-12-14T09:13:22.140860+00:00
+RETURN IVguard_001_K-15-S_S0_flat 108.42591420002282 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+START IVguard_002_R171-X50-S-C_S0_B 2026-12-14T09:13:22.781496+00:00
+RETURN IVguard_002_R171-X50-S-C_S0_B 1194.1199145996943 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6604951670036365, 'lower_bound': 0.43624007503536094, 'gap': 0.33952571217987565, 'strict_certified_original_problem': False}
+START IVguard_003_R171-X50-S-C_S0_reuse 2026-12-14T09:33:17.145366+00:00
+RETURN IVguard_003_R171-X50-S-C_S0_reuse 1194.1315926006064 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6604951670036365, 'lower_bound': 0.43624007503536094, 'gap': 0.33952571217987565, 'strict_certified_original_problem': False}
+REVIEWED IVguard_002_R171-X50-S-C_S0_B OPEN
+REVIEWED IVguard_003_R171-X50-S-C_S0_reuse OPEN
+CHECKED IVguard 14 3 2026-12-14T09:53:23.071501+00:00
+DONE IVguard 2026-12-14T09:53:23.078501+00:00
