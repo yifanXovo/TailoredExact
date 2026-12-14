@@ -1,0 +1,74 @@
+{
+  "utc": "2026-12-14T00:22:36.083660+00:00",
+  "version": "IIIx",
+  "matrix_sha": "4f54731cb93a1b9f010818f8fc4316977654a83deee7d8dd475e9f180bb6083a",
+  "layout": "block-local deterministic tar.xz. Copy a same-sha payload only within this block.",
+  "index_sha": "d8be1be85498b6b8656ad868006f1a2bed01c27130d370c296ca6bbe20f86025",
+  "members": 110223,
+  "bytes": 303057467,
+  "packs": [
+    {
+      "name": "block_09.tar.xz",
+      "bytes": 3472444,
+      "sha256": "01d9c4967e8a5b68e394bcd7bcf74030527b0ed77aacacad0c2ee034756ee909",
+      "unique_payloads": 983,
+      "runs": [
+        "IIIx_001_R171-X50-S-R_S1_C",
+        "IIIx_002_R171-X50-S-R_S1_G1",
+        "IIIx_003_R171-X50-S-R_S1_Q1",
+        "IIIx_004_R171-X50-S-R_S1_G1+Q1"
+      ]
+    },
+    {
+      "name": "block_10.tar.xz",
+      "bytes": 6106048,
+      "sha256": "48bb2eaf9345fd61bd8800d608c70c39faf7e03979d6f6103240b5c027610593",
+      "unique_payloads": 107543,
+      "runs": [
+        "IIIx_005_X-20-S_S1_G1",
+        "IIIx_006_X-20-S_S1_Q1",
+        "IIIx_007_X-20-S_S1_G1+Q1",
+        "IIIx_008_X-20-S_S1_C"
+      ]
+    },
+    {
+      "name": "block_05.tar.xz",
+      "bytes": 960084,
+      "sha256": "bb4ae3b70349c69fae60046246a916e88af97202b798921a8c1d54b075a60542",
+      "unique_payloads": 323,
+      "runs": [
+        "IIIx_009_R171-X50-S-C_S0_G1+Q1"
+      ]
+    },
+    {
+      "name": "block_11.tar.xz",
+      "bytes": 3669932,
+      "sha256": "e3eacfbcbef9b4d91a8fb89907e094ba0d4ab8a1a1a4b14cf467810253149057",
+      "unique_payloads": 1052,
+      "runs": [
+        "IIIx_010_R171-X50-S-C_S1_Q1",
+        "IIIx_011_R171-X50-S-C_S1_G1+Q1",
+        "IIIx_012_R171-X50-S-C_S1_C",
+        "IIIx_013_R171-X50-S-C_S1_G1"
+      ]
+    },
+    {
+      "name": "reference.tar.xz",
+      "bytes": 1035444,
+      "sha256": "549d8e29393ca36dd5214cd16014231c32b988df3ea3a9444bce336f9120cd42",
+      "unique_payloads": 50,
+      "runs": [
+        "ref_K-15-S",
+        "ref_UC-B20-B",
+        "ref_X-20-S",
+        "ref_R171-B50-S-C",
+        "ref_R171-X50-S-C",
+        "ref_R171-X50-S-R",
+        "ref_R171-C50-S-C",
+        "ref_PB-C50-S"
+      ]
+    }
+  ],
+  "package_s": 51.60421930067241,
+  "packed_bytes": 20376186
+}

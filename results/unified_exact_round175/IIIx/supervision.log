@@ -1,0 +1,73 @@
+BLOCK 9 IIIx through 4 2026-12-13T20:45:37.056708+00:00
+START IIIx_001_R171-X50-S-R_S1_C 2026-12-13T20:45:37.667657+00:00
+RETURN IIIx_001_R171-X50-S-R_S1_C 1194.0927205001935 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5496807336938537, 'gap': 0.34848315297444143, 'strict_certified_original_problem': False}
+START IIIx_002_R171-X50-S-R_S1_G1 2026-12-13T21:05:31.987151+00:00
+RETURN IIIx_002_R171-X50-S-R_S1_G1 1194.1021674992517 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8646564985229496, 'lower_bound': 0.5868452706969992, 'gap': 0.32129664011144504, 'strict_certified_original_problem': False}
+START IIIx_003_R171-X50-S-R_S1_Q1 2026-12-13T21:25:26.312542+00:00
+RETURN IIIx_003_R171-X50-S-R_S1_Q1 1194.0865501994267 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8599311428241043, 'lower_bound': 0.5449835782132336, 'gap': 0.3662474225279826, 'strict_certified_original_problem': False}
+START IIIx_004_R171-X50-S-R_S1_G1+Q1 2026-12-13T21:45:20.630290+00:00
+RETURN IIIx_004_R171-X50-S-R_S1_G1+Q1 1194.080887899734 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8621580319972557, 'lower_bound': 0.5865187527597328, 'gap': 0.3197085325517217, 'strict_certified_original_problem': False}
+REVIEWED IIIx_001_R171-X50-S-R_S1_C OPEN
+REVIEWED IIIx_002_R171-X50-S-R_S1_G1 OPEN
+REVIEWED IIIx_003_R171-X50-S-R_S1_Q1 OPEN
+REVIEWED IIIx_004_R171-X50-S-R_S1_G1+Q1 OPEN
+IIIx 4 full solves 5 comparisons 12 policies and matrices checked
+CHECKED IIIx 9 4 2026-12-13T22:05:29.217507+00:00
+BLOCK 10 IIIx through 8 2026-12-13T22:05:29.217507+00:00
+RETURN IIIx_001_R171-X50-S-R_S1_C 1194.0927205001935 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5496807336938537, 'gap': 0.34848315297444143, 'strict_certified_original_problem': False}
+RETURN IIIx_002_R171-X50-S-R_S1_G1 1194.1021674992517 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8646564985229496, 'lower_bound': 0.5868452706969992, 'gap': 0.32129664011144504, 'strict_certified_original_problem': False}
+RETURN IIIx_003_R171-X50-S-R_S1_Q1 1194.0865501994267 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8599311428241043, 'lower_bound': 0.5449835782132336, 'gap': 0.3662474225279826, 'strict_certified_original_problem': False}
+RETURN IIIx_004_R171-X50-S-R_S1_G1+Q1 1194.080887899734 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8621580319972557, 'lower_bound': 0.5865187527597328, 'gap': 0.3197085325517217, 'strict_certified_original_problem': False}
+START IIIx_005_X-20-S_S1_G1 2026-12-13T22:05:30.054119+00:00
+RETURN IIIx_005_X-20-S_S1_G1 432.22730019968003 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010343097605364, 'gap': 5.162586227715857e-16, 'strict_certified_original_problem': True}
+START IIIx_006_X-20-S_S1_Q1 2026-12-13T22:12:42.509641+00:00
+RETURN IIIx_006_X-20-S_S1_Q1 783.1448115995154 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342956295844, 'gap': 3.2854781354563355e-09, 'strict_certified_original_problem': True}
+START IIIx_007_X-20-S_S1_G1+Q1 2026-12-13T22:25:45.880039+00:00
+RETURN IIIx_007_X-20-S_S1_G1+Q1 484.6964537007734 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010343097605364, 'gap': 5.162586227715857e-16, 'strict_certified_original_problem': True}
+START IIIx_008_X-20-S_S1_C 2026-12-13T22:33:50.805510+00:00
+RETURN IIIx_008_X-20-S_S1_C 451.86064720060676 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010343097605386, 'gap': 0, 'strict_certified_original_problem': True}
+REVIEWED IIIx_005_X-20-S_S1_G1 CERT
+REVIEWED IIIx_006_X-20-S_S1_Q1 CERT
+REVIEWED IIIx_007_X-20-S_S1_G1+Q1 CERT
+REVIEWED IIIx_008_X-20-S_S1_C CERT
+IIIx 8 full solves 10 comparisons 24 policies and matrices checked
+CHECKED IIIx 10 8 2026-12-13T22:41:30.528764+00:00
+BLOCK 5 IIIx through 9 2026-12-13T22:41:30.529764+00:00
+RETURN IIIx_001_R171-X50-S-R_S1_C 1194.0927205001935 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5496807336938537, 'gap': 0.34848315297444143, 'strict_certified_original_problem': False}
+RETURN IIIx_002_R171-X50-S-R_S1_G1 1194.1021674992517 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8646564985229496, 'lower_bound': 0.5868452706969992, 'gap': 0.32129664011144504, 'strict_certified_original_problem': False}
+RETURN IIIx_003_R171-X50-S-R_S1_Q1 1194.0865501994267 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8599311428241043, 'lower_bound': 0.5449835782132336, 'gap': 0.3662474225279826, 'strict_certified_original_problem': False}
+RETURN IIIx_004_R171-X50-S-R_S1_G1+Q1 1194.080887899734 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8621580319972557, 'lower_bound': 0.5865187527597328, 'gap': 0.3197085325517217, 'strict_certified_original_problem': False}
+RETURN IIIx_005_X-20-S_S1_G1 432.22730019968003 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010343097605364, 'gap': 5.162586227715857e-16, 'strict_certified_original_problem': True}
+RETURN IIIx_006_X-20-S_S1_Q1 783.1448115995154 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342956295844, 'gap': 3.2854781354563355e-09, 'strict_certified_original_problem': True}
+RETURN IIIx_007_X-20-S_S1_G1+Q1 484.6964537007734 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010343097605364, 'gap': 5.162586227715857e-16, 'strict_certified_original_problem': True}
+RETURN IIIx_008_X-20-S_S1_C 451.86064720060676 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010343097605386, 'gap': 0, 'strict_certified_original_problem': True}
+START IIIx_009_R171-X50-S-C_S0_G1+Q1 2026-12-13T22:41:31.515034+00:00
+RETURN IIIx_009_R171-X50-S-C_S0_G1+Q1 1194.1141584003344 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6484064650375907, 'lower_bound': 0.4432036919804904, 'gap': 0.3164724353036854, 'strict_certified_original_problem': False}
+REVIEWED IIIx_009_R171-X50-S-C_S0_G1+Q1 OPEN
+IIIx 9 full solves 13 comparisons 27 policies and matrices checked
+CHECKED IIIx 5 9 2026-12-13T23:01:30.736378+00:00
+BLOCK 11 IIIx through 13 2026-12-13T23:01:30.736378+00:00
+RETURN IIIx_001_R171-X50-S-R_S1_C 1194.0927205001935 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5496807336938537, 'gap': 0.34848315297444143, 'strict_certified_original_problem': False}
+RETURN IIIx_002_R171-X50-S-R_S1_G1 1194.1021674992517 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8646564985229496, 'lower_bound': 0.5868452706969992, 'gap': 0.32129664011144504, 'strict_certified_original_problem': False}
+RETURN IIIx_003_R171-X50-S-R_S1_Q1 1194.0865501994267 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8599311428241043, 'lower_bound': 0.5449835782132336, 'gap': 0.3662474225279826, 'strict_certified_original_problem': False}
+RETURN IIIx_004_R171-X50-S-R_S1_G1+Q1 1194.080887899734 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8621580319972557, 'lower_bound': 0.5865187527597328, 'gap': 0.3197085325517217, 'strict_certified_original_problem': False}
+RETURN IIIx_005_X-20-S_S1_G1 432.22730019968003 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010343097605364, 'gap': 5.162586227715857e-16, 'strict_certified_original_problem': True}
+RETURN IIIx_006_X-20-S_S1_Q1 783.1448115995154 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342956295844, 'gap': 3.2854781354563355e-09, 'strict_certified_original_problem': True}
+RETURN IIIx_007_X-20-S_S1_G1+Q1 484.6964537007734 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010343097605364, 'gap': 5.162586227715857e-16, 'strict_certified_original_problem': True}
+RETURN IIIx_008_X-20-S_S1_C 451.86064720060676 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010343097605386, 'gap': 0, 'strict_certified_original_problem': True}
+RETURN IIIx_009_R171-X50-S-C_S0_G1+Q1 1194.1141584003344 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6484064650375907, 'lower_bound': 0.4432036919804904, 'gap': 0.3164724353036854, 'strict_certified_original_problem': False}
+START IIIx_010_R171-X50-S-C_S1_Q1 2026-12-13T23:01:31.762346+00:00
+RETURN IIIx_010_R171-X50-S-C_S1_Q1 1194.1728394003585 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6844191686088561, 'lower_bound': 0.4340405569389465, 'gap': 0.3658264162571992, 'strict_certified_original_problem': False}
+START IIIx_011_R171-X50-S-C_S1_G1+Q1 2026-12-13T23:21:26.164345+00:00
+RETURN IIIx_011_R171-X50-S-C_S1_G1+Q1 1194.1139585003257 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6505915827350797, 'lower_bound': 0.43733516412718126, 'gap': 0.32778846862938316, 'strict_certified_original_problem': False}
+START IIIx_012_R171-X50-S-C_S1_C 2026-12-13T23:41:20.510978+00:00
+RETURN IIIx_012_R171-X50-S-C_S1_C 1194.0944973994046 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6623640651248227, 'lower_bound': 0.4363949617180352, 'gap': 0.3411554389868713, 'strict_certified_original_problem': False}
+START IIIx_013_R171-X50-S-C_S1_G1 2026-12-14T00:01:14.831243+00:00
+RETURN IIIx_013_R171-X50-S-C_S1_G1 1194.1061939997599 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6539047347725242, 'lower_bound': 0.43920763280300257, 'gap': 0.32833085700810677, 'strict_certified_original_problem': False}
+REVIEWED IIIx_010_R171-X50-S-C_S1_Q1 OPEN
+REVIEWED IIIx_011_R171-X50-S-C_S1_G1+Q1 OPEN
+REVIEWED IIIx_012_R171-X50-S-C_S1_C OPEN
+REVIEWED IIIx_013_R171-X50-S-C_S1_G1 OPEN
+IIIx 13 full solves 18 comparisons 39 policies and matrices checked
+CHECKED IIIx 11 13 2026-12-14T00:21:22.617989+00:00
+DONE IIIx 2026-12-14T00:21:22.623990+00:00
