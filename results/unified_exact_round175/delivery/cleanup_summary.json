@@ -1,0 +1,267 @@
+{
+  "science": "23cefdb8dea1147f6be61de3fab3e54bd969eedf",
+  "receipt_commit": "0afe0436597b2a76ddd928344537ab6eca360417",
+  "pr_at_screen": {
+    "number": 237,
+    "url": "https://github.com/yifanXovo/TailoredExact/pull/237",
+    "draft": true,
+    "state": "open",
+    "base": "codex/round174-am-parent-credit",
+    "base_sha": "c8461e46693335bee0221301b4596cc340bbc932",
+    "head": "codex/round175-gi-tbc-stage-optimization",
+    "head_sha": "0afe0436597b2a76ddd928344537ab6eca360417",
+    "merged": false,
+    "created_at": "2026-12-14T18:16:36Z"
+  },
+  "screened_utc": "2026-12-14T20:25:22.7777663Z",
+  "scope": "Only completed Round175 producer and restore copies, supplemental compact samples, and named Round175 temp subdirectories. Metadata scan stopped at any reparse point.",
+  "basis": "All original members individually hash matched. Public full core expansion and cumulative streaming verification passed. Public receipts read back. Build and DLL hashes checked for all versions. No active study process. Per-directory inventories required again before removal.",
+  "location": "E:\\codes\\ExactEBRP-work\\evidence\\round175",
+  "contents": "Round175-owned diagnostic scratch, duplicate archives, producer and public replay expansions. Every target was enumerated before removal and checked against the named list, absolute physical paths, reparse points, file counts, dates and bytes. The first reduced replay failure record, logs and receipts survive outside the expansions.",
+  "started_utc": "2026-12-14T20:25:32.9815073Z",
+  "plan_sha256": "5bc7c4e68d17fcbf8d5d5c995a8ed0660006ae71e43749392cc48a586b98887e",
+  "preflight_pe": [
+    "E:\\codes\\ExactEBRP-work\\build-cache\\round175\\I\\ExactEBRP.exe",
+    "E:\\codes\\ExactEBRP-work\\build-cache\\round175\\II\\ExactEBRP.exe",
+    "E:\\codes\\ExactEBRP-work\\build-cache\\round175\\II\\Round175Diagnostics.exe",
+    "E:\\codes\\ExactEBRP-work\\build-cache\\round175\\IIdual\\Round175Dual.exe",
+    "E:\\codes\\ExactEBRP-work\\build-cache\\round175\\IV\\ExactEBRP.exe"
+  ],
+  "disk": "E:",
+  "free_before": 111212486656,
+  "actions": [
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\restore\\round175-98d0f26b19-verify",
+      "reason": "Superseded selective replay. The failed attempt log, binding and transfer receipts survive in evidence. The omitted member was recovered by the corrected public replay.",
+      "files": 164170,
+      "directories": 684,
+      "bytes": 1893530777,
+      "latest_utc": "2026-12-14T20:10:57.8956495Z",
+      "removed_utc": "2026-12-14T20:25:41.1408503Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\restore\\round175-release-verified",
+      "reason": "Empty-root cumulative replay. All payloads streamed, selected files materialized. Receipts copied out.",
+      "files": 164314,
+      "directories": 816,
+      "bytes": 1922335422,
+      "latest_utc": "2026-12-14T20:23:56.3228443Z",
+      "removed_utc": "2026-12-14T20:25:49.3193692Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\restore\\round175-0354fb5915",
+      "reason": "Full public recovery of 81 core packs. Receipts copied out.",
+      "files": 1011821,
+      "directories": 1525,
+      "bytes": 10598126488,
+      "latest_utc": "2026-12-14T19:26:54.8784747Z",
+      "removed_utc": "2026-12-14T20:26:41.2379113Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\worktrees\\round175\\results\\gurobi_work",
+      "reason": "All compact CSVs match the supplementary manifest and the 28 restored members.",
+      "files": 28,
+      "directories": 28,
+      "bytes": 17712873,
+      "latest_utc": "2026-12-14T16:03:05.8658288Z",
+      "removed_utc": "2026-12-14T20:26:41.2441622Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round175\\geometry",
+      "reason": "Duplicate of the 496 dry qualification II files in the public core, SHA checked.",
+      "files": 496,
+      "directories": 9,
+      "bytes": 917178993,
+      "latest_utc": "2026-12-13T11:58:30.5532014Z",
+      "removed_utc": "2026-12-14T20:26:41.3326409Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round175\\capsule_trial1",
+      "reason": "Preliminary packaging test, superseded by sealed public source archive.",
+      "files": 2,
+      "directories": 0,
+      "bytes": 2797556,
+      "latest_utc": "2026-12-13T13:25:44.9920369Z",
+      "removed_utc": "2026-12-14T20:26:41.3353073Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round175\\capsule-check",
+      "reason": "Packaging test for current capsule. Published archive retained.",
+      "files": 2,
+      "directories": 0,
+      "bytes": 4862372,
+      "latest_utc": "2026-12-14T17:39:13.1786008Z",
+      "removed_utc": "2026-12-14T20:26:41.3405960Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round175\\unpack_trial1",
+      "reason": "Expansion of the preliminary source test.",
+      "files": 692,
+      "directories": 61,
+      "bytes": 19785614,
+      "latest_utc": "2026-12-13T13:25:45.5760362Z",
+      "removed_utc": "2026-12-14T20:26:41.4030859Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round175\\carrier-review",
+      "reason": "Reviewer temporary readback. Independent derivation program and conclusions retained in Git.",
+      "files": 22,
+      "directories": 4,
+      "bytes": 363106635,
+      "latest_utc": "2026-12-14T18:02:20.5712435Z",
+      "removed_utc": "2026-12-14T20:26:41.4068716Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round175\\proof-review",
+      "reason": "Reviewer temporary replay. Review and reproducible evidence retained in Git.",
+      "files": 20,
+      "directories": 0,
+      "bytes": 873859,
+      "latest_utc": "2026-12-14T17:50:25.7503001Z",
+      "removed_utc": "2026-12-14T20:26:41.4117135Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round175\\offline-check",
+      "reason": "Derived readback tables, fully reproducible from the same archives.",
+      "files": 81,
+      "directories": 7,
+      "bytes": 2417281,
+      "latest_utc": "2026-12-14T17:38:15.3407758Z",
+      "removed_utc": "2026-12-14T20:26:41.4193159Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round175\\lp_full",
+      "reason": "Derived LP audit, reproduced by round175_lp_read.",
+      "files": 73,
+      "directories": 1,
+      "bytes": 2694429,
+      "latest_utc": "2026-12-13T13:03:35.5291583Z",
+      "removed_utc": "2026-12-14T20:26:41.4284691Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round175\\lp_audit",
+      "reason": "Derived pilot audit of LP calls, superseded by frozen tables.",
+      "files": 24,
+      "directories": 0,
+      "bytes": 364207,
+      "latest_utc": "2026-12-13T12:08:04.4684233Z",
+      "removed_utc": "2026-12-14T20:26:41.4319732Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round175\\test-reader-1",
+      "reason": "XC LP replay test, checked again in public recovery.",
+      "files": 8,
+      "directories": 0,
+      "bytes": 247855,
+      "latest_utc": "2026-12-13T13:27:55.2890250Z",
+      "removed_utc": "2026-12-14T20:26:41.4369438Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round175\\full-index",
+      "reason": "Trial generated index, authoritative version in results.",
+      "files": 11,
+      "directories": 0,
+      "bytes": 1072303,
+      "latest_utc": "2026-12-14T17:30:49.2154519Z",
+      "removed_utc": "2026-12-14T20:26:41.4422577Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round175\\pre-index",
+      "reason": "Trial generated index, authoritative version in results.",
+      "files": 11,
+      "directories": 0,
+      "bytes": 873948,
+      "latest_utc": "2026-12-14T08:49:11.2276222Z",
+      "removed_utc": "2026-12-14T20:26:41.4470789Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\temp\\round175\\phase-analysis",
+      "reason": "Exploratory derived table reproduced in VI.",
+      "files": 1,
+      "directories": 0,
+      "bytes": 14480,
+      "latest_utc": "2026-12-14T16:52:08.3078037Z",
+      "removed_utc": "2026-12-14T20:26:41.4519204Z"
+    },
+    {
+      "path": "E:\\codes\\ExactEBRP-work\\raw\\round175",
+      "reason": "All producer files individually SHA and length checked against public manifests. All fully restored once and reverified in the cumulative stream.",
+      "files": 1010268,
+      "directories": 1375,
+      "bytes": 10329405406,
+      "latest_utc": "2026-12-14T17:30:32.1828283Z",
+      "removed_utc": "2026-12-14T20:27:37.4056115Z"
+    }
+  ],
+  "removed_files": 2352044,
+  "removed_file_bytes": 26077400498,
+  "finished_utc": "2026-12-14T20:27:37.4064088Z",
+  "free_after": 137843707904,
+  "observed_free_change": 26631221248,
+  "retained": [
+    "E:\\codes\\ExactEBRP-work\\worktrees\\round175, including tracked scientific sources, logs, carrier, indices, reviews and receipts. Current session and PR depend on this tree.",
+    "E:\\codes\\ExactEBRP-work\\evidence\\round175, including download and review records, plan and verification copies.",
+    "E:\\codes\\ExactEBRP-work\\build-cache\\round175. Preserve exact builds, reference programs, build logs and release slots. Installed runtime stays in place.",
+    "Other Round175 scratch and transfer logs, block reviews, test and diagnostic work including fixture failures, retained for traceability.",
+    "Entry, shared Git, paper-current, R173, R174 and all other preexisting assets outside scope."
+  ],
+  "verified_executables_and_runtime": {
+    "E:\\codes\\ExactEBRP-work\\build-cache\\round175\\I\\ExactEBRP.exe": "f8a6f0aa1604c2a6a92c81b0b4fb8e1b2ad8f41dd09e2dc6bd99ec49a554184e",
+    "D:\\gurobi1302\\win64\\bin\\gurobi130.dll": "9b5fccef82043cc9a0f052d31fa9c12b6d59cec999ad0cc19ca1b68ed6d18a88",
+    "E:\\codes\\ExactEBRP-work\\build-cache\\round175\\II\\Round175Diagnostics.exe": "4e8b573d450f7352379949cd838265ae91539708a0c83350eebbbe43aa4cb815",
+    "E:\\codes\\ExactEBRP-work\\build-cache\\round175\\IIdual\\Round175Dual.exe": "e9ee3c536a55affe2f53fed6f9288561488d70a2faed011f994befefc88e954b",
+    "E:\\codes\\ExactEBRP-work\\build-cache\\round175\\II\\ExactEBRP.exe": "ceafcb5d8dd29c7d10837f1da25fda51c60766ac855a141b6f762a1b51a1750e",
+    "E:\\codes\\ExactEBRP-work\\build-cache\\round175\\IV\\ExactEBRP.exe": "a150905606c6ce0e4053777a7cfcd08b2b996dc13b2be08a4617c82631331d8e"
+  },
+  "verified_packs_remaining": 82,
+  "removed_bytes_interpretation": "Sum of file lengths. Actual change is measured from E volume free space before and after, affected by allocation, filesystem metadata, other activity and delayed reclamation.",
+  "recovery": "Reproduce from the public scientific commit and the separate full_receipt.json. Primary public artifacts and member manifests remain in this checkout and Git.",
+  "after_checks": {
+    "protected_head_branch_status_match_entry": true,
+    "round175_status_including_ignored": "clean before writing this summary",
+    "remaining_public_receipts_read_back": true,
+    "unresolved_required_items": [],
+    "sha256_verified_for": [
+      "results/unified_exact_round175/goal.md",
+      "results/unified_exact_round175/public/index.json",
+      "results/unified_exact_round175/public/source_and_results.tar.xz",
+      "results/unified_exact_round175/reviews/proof/review.md",
+      "results/unified_exact_round175/reviews/carrier/review.md",
+      "results/unified_exact_round175/compact_progress/manifest.json",
+      "results/unified_exact_round175/compact_progress/recovery_fix.json",
+      "results/unified_exact_round175/compact_progress/review.md",
+      "results/unified_exact_round175/compact_progress/check.py",
+      "results/unified_exact_round175/compact_progress/progress.tar.xz",
+      "scripts/round175_release.py",
+      "results/benchmark_tables/GI_TBC_vs_P_GRB_All_Tested_Instances.csv",
+      "results/unified_exact_round175/final_report.md",
+      "results/unified_exact_round175/all_costs.json",
+      "results/unified_exact_round175/delivery/receipt.json",
+      "results/unified_exact_round175/delivery/original_raw_check.json",
+      "results/unified_exact_round175/delivery/public_recovery.json",
+      "results/unified_exact_round175/delivery/release_recovery.json",
+      "results/unified_exact_round175/delivery/release_clock.json"
+    ]
+  },
+  "timing": {
+    "start": "2026-12-12T20:18:00+00:00",
+    "as_of": "2026-12-14T20:27:42.153828+00:00",
+    "elapsed_upper_s": 173382.153828,
+    "limit_s": 345600,
+    "clock": "Wall time from the original start includes all work, network retries and concurrent operations once, no suspended period deducted. The final push and PR readback follow this snapshot.",
+    "measured_git_commands_s": 1312.246217,
+    "git_transfer_scope": "Timed network commands including retries, exclusive of sleeps. Early untimed checks and local Git are in the elapsed ceiling. No extrapolation from individual transfers.",
+    "download_windows_s": 75.84009350091219,
+    "download_scope": "Full core, interrupted selective readback and corrected cumulative evidence retrieval. Offline replay is separate. Per-receipt requests and untimed Git work stay in the conservative ceiling.",
+    "new_git_transfer_windows": [
+      {
+        "log": "git-push-verified-receipt.log",
+        "from_utc": "2026-12-14T20:24:31.0423693Z",
+        "to_utc": "2026-12-14T20:24:38.1657480Z",
+        "seconds": 7.123379
+      }
+    ],
+    "process_actual_s": 158847.94046810456,
+    "cap_charged": 204960
+  }
+}
