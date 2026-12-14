@@ -73,6 +73,10 @@ def blocks(version):
             audit.tables(all_audits,out)
             if m['stage']=='III':
                 analyze(version,RAW,out,out)
+            if m['stage']=='IV':
+                from round175_schedule import integrate
+                used=['IV','IVscreen','IVguard','IVfollow']
+                integrate(used[:used.index(version)+1],out/'cumulative')
             write(TEMP/f'{version}_review.json',dict(blocks=reviewed,positions=len(all_audits),utc=utc(),
                 next_step=m['positions'][through]['run_id'] if through<len(m['positions']) else 'aggregate'))
             print('CHECKED',version,n,len(all_audits),utc(),flush=True)

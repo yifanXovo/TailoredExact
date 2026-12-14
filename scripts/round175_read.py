@@ -176,7 +176,7 @@ def audit_gi(p,role,directory,build,seen_models):
             subsequent_verified_improvements=[w for w in later if w["improving"]],
             final_solution_count=call["sol_count"],log=name.name))
     a=finish(p,role,directory,result,h,physical,events,witnesses,calls,claims,credits,marks,completion,tick)
-    a["decisions"]=check_decisions(ev,role,directory,calls,claims)
+    a["decisions"]=check_decisions(ev,role,directory,calls,claims,p["arm"])
     a["shadow"]=shadow_ledger(a)
     return a
 
@@ -374,7 +374,7 @@ def native_shape(log):
     return stats
 
 
-def check_decisions(events,role,directory,calls,claims):
+def check_decisions(events,role,directory,calls,claims,arm):
     observations=[]
     global_rows=[r for r in csv_rows(directory/'external/global_bound_trace.csv') if r['event_type']=='paid_child_cover']
     registered=0
@@ -392,9 +392,13 @@ def check_decisions(events,role,directory,calls,claims):
         assert (b,other,higher,target,floor)==tuple(e[k] for k in ('selected_b','other_min','strict_higher','eligible_next','complete_L')),e
         if e['event']=='select':
             assert active and (schedulable(active) or e['U']<=EPS)
-            assert not weaker
+            assert not weaker or (arm=='D' and e.get('building'))
         if e['event']=='request' and e['kind']=='target' and '_next_leaf_' in e['log']:
-            assert e['target']==target and not e['next_used']
+            assert active and schedulable(active) and not weaker and arm not in ('N','root','flat')
+            if arm=='R':
+                assert e['target']==higher
+            else:
+                assert e['target']==target and not e['next_used']
         if e['event']=='am_retain':
             denom=max(e['U']-e['before'],EPS,1e-12)
             v=[min(1,max(0,(e[k]['qualified']-e['before'])/denom)) for k in ('left','right')]
@@ -603,6 +607,9 @@ def qualify(p,role,d,build,seen):
                 if not c['start_submitted']:
                     assert not c['start_accepted']
         a['AM_replay']=am_replay(a)
+        if p['stage']=='IV':
+            import round175_schedule
+            a['schedule']=round175_schedule.inspect(a,d,role)
     row.update(stage=p['stage'],version=p['version'],input_sha=p['input_sha256'],T=p['T'],Q=role['Q_vector'],
                lambda_decimal17=role['lambda_decimal17'],source=build['source'],PE=build['pe_sha'],DLL=build['dll_sha'],
                physical_qualified=True,independent_zero=zero,performance_eligible=True,
@@ -628,8 +635,17 @@ def compare(b,x):
     r,y=b['row'],x['row']
     assert all(r[k]==y[k] for k in ('stage','block','source','input_sha','T','Q','lambda_decimal17','seed','cap','PE','DLL'))
     if r['version']!=y['version']:
-        assert r['version']=='III' and y['version']=='IIIx' and r['block']==5 and r['seed']==0
-        assert r['arm'] in ('C','G1','Q1') and y['arm']=='G1+Q1' and r['role']==y['role']=='R171-X50-S-C'
+        assert r['role']==y['role']
+        if r['stage']=='IV':
+            if y['version']=='IVguard':
+                assert r['version']=='IV' and r['block']==1 and r['arm'] in ('C','root')
+                assert y['arm']=='flat' and r['seed']==0 and r['role']=='K-15-S'
+            else:
+                assert (r['version'],y['version'])==('IVscreen','IVfollow')
+                assert r['block'] in (12,13) and r['arm']=='B' and y['arm']=='C'
+        else:
+            assert r['version']=='III' and y['version']=='IIIx' and r['block']==5 and r['seed']==0
+            assert r['arm'] in ('C','G1','Q1') and y['arm']=='G1+Q1' and r['role']=='R171-X50-S-C'
     assert r['performance_eligible'] and y['performance_eligible']
     delta=max(1e-6,.001*max(abs(r['U']),1e-12))
     p=dict(stage=r['stage'],version=r['version'],block=r['block'],role=r['role'],seed=r['seed'],cap=r['cap'],
@@ -708,6 +724,8 @@ def run(version,raw,out,positions=None):
     assert matrix['build_sha']==sha(folder/'build.json') and matrix['physical_sha']==sha(OUT/'physical.json')
     build=read(folder/'build.json')
     inputs=read(OUT/'physical.json')['inputs']
+    if (folder/'extra_inputs.json').exists():
+        inputs.update(read(folder/'extra_inputs.json'))
     out.mkdir(parents=True,exist_ok=True)
     audits=[]
     models={}

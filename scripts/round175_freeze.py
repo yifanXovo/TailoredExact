@@ -34,7 +34,11 @@ def qualify(stage,version):
     physical=read(OUT/'physical.json')
     start=time.time()
     refs={}
-    for name in dict.fromkeys(b['role'] for b in physical['stages'][stage]):
+    panel=OUT/version
+    blocks=read(panel/'blocks.json') if (panel/'blocks.json').exists() else physical['stages'][stage]
+    if (panel/'extra_inputs.json').exists():
+        physical['inputs'].update(read(panel/'extra_inputs.json'))
+    for name in dict.fromkeys(b['role'] for b in blocks):
         p=physical['inputs'][name]
         path=ROOT/p['input_path']
         assert sha(path)==p['input_sha256']

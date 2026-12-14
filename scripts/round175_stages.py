@@ -74,6 +74,10 @@ def build_identity(source,release,version):
 def settings(arm):
     if arm in ('B','S','P','PS','E','C'):
         return ('S' if arm=='C' else arm),[]
+    if arm in ('root','flat','N','A','D','R'):
+        return 'S',['--round175-schedule',arm.lower()]
+    if arm=='reuse':
+        return 'B',['--round175-epoch-reuse','on']
     factors=arm.split('+')
     assert len(set(factors))==len(factors)<=2
     assert set(factors)<={'G1','Q1','J2','trim'} and set(factors)!={'G1','trim'}
@@ -101,6 +105,13 @@ def freeze(stage,version,release,source):
             run=f'{version}_{n:03}_{role}_S{seed}_{arm}'
             dest=RAW/version/run
             cmd=arguments(controller,x,seed,cap,dest,build['PE'],refs.get(role))
+            if arm=='root':
+                assert stage=='IV' and controller=='S'
+                for flag,before,new in [('--round127-mode','ms2','s2-root'),('--round174-am-parent','s','off')]:
+                    j=cmd.index(flag)+1
+                    assert cmd[j]==before
+                    cmd[j]=new
+                controller='s2-root'
             cmd.extend(additional)
             parameters=flags(cmd)
             assert parameters['--gurobi-seed']==str(seed) and parameters['--threads']=='1'
@@ -118,6 +129,20 @@ def freeze(stage,version,release,source):
     if version=='IIIx':
         required.extend([OUT/'cut_decision.md',folder/'shared.json',OUT/'III/matrix.json',OUT/'III/build.json'])
         required.extend(OUT/'III/tables/audits'/(s['run']+'.json') for s in read(folder/'shared.json')['references'])
+    if stage=='IV':
+        required.extend([OUT/'IV/protocol.md',OUT/'IVscreen/protocol.md',OUT/'IVguard/protocol.md',
+            OUT/'IVscreen/blocks.json',OUT/'IVscreen/extra_inputs.json',OUT/'IVguard/blocks.json',
+            OUT/'historical_review.md',OUT/'II/tables/reuse.csv',ROOT/'scripts/round175_schedule.py',
+            ROOT/'scripts/round175_read.py',ROOT/'scripts/round175_steps.py',ROOT/'scripts/round175_queue.py'])
+        if version!='IV':
+            required.extend([OUT/'IV/matrix.json',OUT/'IV/build.json'])
+            assert build['pe_sha']==read(OUT/'IV/build.json')['pe_sha']
+        if version=='IVguard':
+            required.extend(OUT/'IV/tables/audits'/(p['run_id']+'.json')
+                for p in read(OUT/'IV/matrix.json')['positions'] if p['block']==1 and p['arm'] in ('root','C'))
+        if version=='IVfollow':
+            required.extend([OUT/'IVscreen/queue.json',OUT/'IVscreen/matrix.json',OUT/'IVscreen/build.json'])
+            required.extend(sorted((OUT/'IVscreen/tables/audits').glob('*.json')))
     if stage=='V':required.append(OUT/'candidate_lock.json')
     if (folder/'extra_inputs.json').exists():required.append(folder/'extra_inputs.json')
     m=dict(stage=stage,version=version,utc=utc(),source=source,positions=positions,nominal_s=total,
