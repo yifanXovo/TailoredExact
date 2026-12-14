@@ -1,0 +1,278 @@
+BLOCK 1 IV through 3 2026-12-14T00:23:31.997918+00:00
+START IV_001_K-15-S_S0_C 2026-12-14T00:23:32.619918+00:00
+RETURN IV_001_K-15-S_S0_C 109.10660280007869 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+START IV_002_K-15-S_S0_root 2026-12-14T00:25:21.953738+00:00
+RETURN IV_002_K-15-S_S0_root 108.29404990002513 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+START IV_003_K-15-S_S0_D 2026-12-14T00:27:10.473366+00:00
+RETURN IV_003_K-15-S_S0_D 108.60505490005016 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+REVIEWED IV_001_K-15-S_S0_C CERT
+REVIEWED IV_002_K-15-S_S0_root CERT
+REVIEWED IV_003_K-15-S_S0_D CERT
+CHECKED IV 1 3 2026-12-14T00:29:01.464743+00:00
+BLOCK 2 IV through 6 2026-12-14T00:29:01.464743+00:00
+RETURN IV_001_K-15-S_S0_C 109.10660280007869 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_002_K-15-S_S0_root 108.29404990002513 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_003_K-15-S_S0_D 108.60505490005016 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+START IV_004_UC-B20-B_S0_root 2026-12-14T00:29:02.222286+00:00
+RETURN IV_004_UC-B20-B_S0_root 0.7919888002797961 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+START IV_005_UC-B20-B_S0_D 2026-12-14T00:29:03.239896+00:00
+RETURN IV_005_UC-B20-B_S0_D 1.459774600341916 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+START IV_006_UC-B20-B_S0_C 2026-12-14T00:29:04.925804+00:00
+RETURN IV_006_UC-B20-B_S0_C 1.463252100162208 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+REVIEWED IV_004_UC-B20-B_S0_root CERT
+REVIEWED IV_005_UC-B20-B_S0_D CERT
+REVIEWED IV_006_UC-B20-B_S0_C CERT
+CHECKED IV 2 6 2026-12-14T00:29:07.420058+00:00
+BLOCK 3 IV through 8 2026-12-14T00:29:07.420058+00:00
+RETURN IV_001_K-15-S_S0_C 109.10660280007869 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_002_K-15-S_S0_root 108.29404990002513 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_003_K-15-S_S0_D 108.60505490005016 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_004_UC-B20-B_S0_root 0.7919888002797961 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN IV_005_UC-B20-B_S0_D 1.459774600341916 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_006_UC-B20-B_S0_C 1.463252100162208 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+START IV_007_X-20-S_S0_C 2026-12-14T00:29:08.309908+00:00
+RETURN IV_007_X-20-S_S0_C 480.0689380997792 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+START IV_008_X-20-S_S0_root 2026-12-14T00:37:08.607181+00:00
+RETURN IV_008_X-20-S_S0_root 479.0708318995312 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+REVIEWED IV_007_X-20-S_S0_C CERT
+REVIEWED IV_008_X-20-S_S0_root CERT
+CHECKED IV 3 8 2026-12-14T00:45:10.799869+00:00
+BLOCK 4 IV through 10 2026-12-14T00:45:10.799869+00:00
+RETURN IV_001_K-15-S_S0_C 109.10660280007869 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_002_K-15-S_S0_root 108.29404990002513 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_003_K-15-S_S0_D 108.60505490005016 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_004_UC-B20-B_S0_root 0.7919888002797961 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN IV_005_UC-B20-B_S0_D 1.459774600341916 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_006_UC-B20-B_S0_C 1.463252100162208 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_007_X-20-S_S0_C 480.0689380997792 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN IV_008_X-20-S_S0_root 479.0708318995312 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+START IV_009_R171-B50-S-C_S0_root 2026-12-14T00:45:11.810392+00:00
+RETURN IV_009_R171-B50-S-C_S0_root 1194.1154415998608 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43229027340756565, 'gap': 0.338334177702878, 'strict_certified_original_problem': False}
+START IV_010_R171-B50-S-C_S0_C 2026-12-14T01:05:07.102763+00:00
+RETURN IV_010_R171-B50-S-C_S0_C 1194.164734300226 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43183415855500734, 'gap': 0.3390323095544253, 'strict_certified_original_problem': False}
+REVIEWED IV_009_R171-B50-S-C_S0_root OPEN
+REVIEWED IV_010_R171-B50-S-C_S0_C OPEN
+CHECKED IV 4 10 2026-12-14T01:25:05.856968+00:00
+BLOCK 5 IV through 13 2026-12-14T01:25:05.856968+00:00
+RETURN IV_001_K-15-S_S0_C 109.10660280007869 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_002_K-15-S_S0_root 108.29404990002513 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_003_K-15-S_S0_D 108.60505490005016 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_004_UC-B20-B_S0_root 0.7919888002797961 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN IV_005_UC-B20-B_S0_D 1.459774600341916 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_006_UC-B20-B_S0_C 1.463252100162208 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_007_X-20-S_S0_C 480.0689380997792 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN IV_008_X-20-S_S0_root 479.0708318995312 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN IV_009_R171-B50-S-C_S0_root 1194.1154415998608 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43229027340756565, 'gap': 0.338334177702878, 'strict_certified_original_problem': False}
+RETURN IV_010_R171-B50-S-C_S0_C 1194.164734300226 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43183415855500734, 'gap': 0.3390323095544253, 'strict_certified_original_problem': False}
+START IV_011_R171-X50-S-C_S0_root 2026-12-14T01:25:07.415345+00:00
+RETURN IV_011_R171-X50-S-C_S0_root 1194.0969469994307 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+START IV_012_R171-X50-S-C_S0_D 2026-12-14T01:45:01.746324+00:00
+RETURN IV_012_R171-X50-S-C_S0_D 1194.0880531007424 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+START IV_013_R171-X50-S-C_S0_C 2026-12-14T02:04:56.065467+00:00
+RETURN IV_013_R171-X50-S-C_S0_C 1194.0965062007308 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+REVIEWED IV_011_R171-X50-S-C_S0_root OPEN
+REVIEWED IV_012_R171-X50-S-C_S0_D OPEN
+REVIEWED IV_013_R171-X50-S-C_S0_C OPEN
+CHECKED IV 5 13 2026-12-14T02:24:54.878012+00:00
+BLOCK 6 IV through 15 2026-12-14T02:24:54.878012+00:00
+RETURN IV_001_K-15-S_S0_C 109.10660280007869 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_002_K-15-S_S0_root 108.29404990002513 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_003_K-15-S_S0_D 108.60505490005016 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_004_UC-B20-B_S0_root 0.7919888002797961 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN IV_005_UC-B20-B_S0_D 1.459774600341916 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_006_UC-B20-B_S0_C 1.463252100162208 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_007_X-20-S_S0_C 480.0689380997792 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN IV_008_X-20-S_S0_root 479.0708318995312 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN IV_009_R171-B50-S-C_S0_root 1194.1154415998608 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43229027340756565, 'gap': 0.338334177702878, 'strict_certified_original_problem': False}
+RETURN IV_010_R171-B50-S-C_S0_C 1194.164734300226 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43183415855500734, 'gap': 0.3390323095544253, 'strict_certified_original_problem': False}
+RETURN IV_011_R171-X50-S-C_S0_root 1194.0969469994307 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_012_R171-X50-S-C_S0_D 1194.0880531007424 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_013_R171-X50-S-C_S0_C 1194.0965062007308 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+START IV_014_R171-X50-S-R_S0_root 2026-12-14T02:24:56.188167+00:00
+RETURN IV_014_R171-X50-S-R_S0_root 1194.0850983001292 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5513537786926727, 'gap': 0.3465001527786051, 'strict_certified_original_problem': False}
+START IV_015_R171-X50-S-R_S0_C 2026-12-14T02:44:50.515960+00:00
+RETURN IV_015_R171-X50-S-R_S0_C 1194.0845098998398 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5513537786926727, 'gap': 0.3465001527786051, 'strict_certified_original_problem': False}
+REVIEWED IV_014_R171-X50-S-R_S0_root OPEN
+REVIEWED IV_015_R171-X50-S-R_S0_C OPEN
+CHECKED IV 6 15 2026-12-14T03:04:48.658802+00:00
+BLOCK 7 IV through 17 2026-12-14T03:04:48.658802+00:00
+RETURN IV_001_K-15-S_S0_C 109.10660280007869 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_002_K-15-S_S0_root 108.29404990002513 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_003_K-15-S_S0_D 108.60505490005016 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_004_UC-B20-B_S0_root 0.7919888002797961 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN IV_005_UC-B20-B_S0_D 1.459774600341916 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_006_UC-B20-B_S0_C 1.463252100162208 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_007_X-20-S_S0_C 480.0689380997792 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN IV_008_X-20-S_S0_root 479.0708318995312 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN IV_009_R171-B50-S-C_S0_root 1194.1154415998608 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43229027340756565, 'gap': 0.338334177702878, 'strict_certified_original_problem': False}
+RETURN IV_010_R171-B50-S-C_S0_C 1194.164734300226 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43183415855500734, 'gap': 0.3390323095544253, 'strict_certified_original_problem': False}
+RETURN IV_011_R171-X50-S-C_S0_root 1194.0969469994307 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_012_R171-X50-S-C_S0_D 1194.0880531007424 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_013_R171-X50-S-C_S0_C 1194.0965062007308 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_014_R171-X50-S-R_S0_root 1194.0850983001292 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5513537786926727, 'gap': 0.3465001527786051, 'strict_certified_original_problem': False}
+RETURN IV_015_R171-X50-S-R_S0_C 1194.0845098998398 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5513537786926727, 'gap': 0.3465001527786051, 'strict_certified_original_problem': False}
+START IV_016_R171-C50-S-C_S0_C 2026-12-14T03:04:50.124851+00:00
+RETURN IV_016_R171-C50-S-C_S0_C 1194.1020731003955 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.536922587001196, 'lower_bound': 0.35723396568385823, 'gap': 0.33466392673277034, 'strict_certified_original_problem': False}
+START IV_017_R171-C50-S-C_S0_root 2026-12-14T03:24:44.462158+00:00
+RETURN IV_017_R171-C50-S-C_S0_root 1194.1617775000632 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.536922587001196, 'lower_bound': 0.35723396568385823, 'gap': 0.33466392673277034, 'strict_certified_original_problem': False}
+REVIEWED IV_016_R171-C50-S-C_S0_C OPEN
+REVIEWED IV_017_R171-C50-S-C_S0_root OPEN
+CHECKED IV 7 17 2026-12-14T03:44:42.956466+00:00
+BLOCK 8 IV through 23 2026-12-14T03:44:42.956466+00:00
+RETURN IV_001_K-15-S_S0_C 109.10660280007869 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_002_K-15-S_S0_root 108.29404990002513 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_003_K-15-S_S0_D 108.60505490005016 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_004_UC-B20-B_S0_root 0.7919888002797961 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN IV_005_UC-B20-B_S0_D 1.459774600341916 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_006_UC-B20-B_S0_C 1.463252100162208 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_007_X-20-S_S0_C 480.0689380997792 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN IV_008_X-20-S_S0_root 479.0708318995312 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN IV_009_R171-B50-S-C_S0_root 1194.1154415998608 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43229027340756565, 'gap': 0.338334177702878, 'strict_certified_original_problem': False}
+RETURN IV_010_R171-B50-S-C_S0_C 1194.164734300226 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43183415855500734, 'gap': 0.3390323095544253, 'strict_certified_original_problem': False}
+RETURN IV_011_R171-X50-S-C_S0_root 1194.0969469994307 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_012_R171-X50-S-C_S0_D 1194.0880531007424 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_013_R171-X50-S-C_S0_C 1194.0965062007308 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_014_R171-X50-S-R_S0_root 1194.0850983001292 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5513537786926727, 'gap': 0.3465001527786051, 'strict_certified_original_problem': False}
+RETURN IV_015_R171-X50-S-R_S0_C 1194.0845098998398 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5513537786926727, 'gap': 0.3465001527786051, 'strict_certified_original_problem': False}
+RETURN IV_016_R171-C50-S-C_S0_C 1194.1020731003955 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.536922587001196, 'lower_bound': 0.35723396568385823, 'gap': 0.33466392673277034, 'strict_certified_original_problem': False}
+RETURN IV_017_R171-C50-S-C_S0_root 1194.1617775000632 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.536922587001196, 'lower_bound': 0.35723396568385823, 'gap': 0.33466392673277034, 'strict_certified_original_problem': False}
+START IV_018_PB-C50-S_S0_root 2026-12-14T03:44:44.502928+00:00
+RETURN IV_018_PB-C50-S_S0_root 594.0810066005215 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.37123878040984404, 'lower_bound': 0.35690530493271194, 'gap': 0.03860985498688493, 'strict_certified_original_problem': False}
+START IV_019_PB-C50-S_S0_N 2026-12-14T03:54:38.817523+00:00
+RETURN IV_019_PB-C50-S_S0_N 594.083805100061 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+START IV_020_PB-C50-S_S0_A 2026-12-14T04:04:33.130720+00:00
+RETURN IV_020_PB-C50-S_S0_A 594.0771907996386 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+START IV_021_PB-C50-S_S0_D 2026-12-14T04:14:27.444187+00:00
+RETURN IV_021_PB-C50-S_S0_D 594.2373619005084 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.3465383148279316, 'gap': 0.0693004716876895, 'strict_certified_original_problem': False}
+START IV_022_PB-C50-S_S0_R 2026-12-14T04:24:21.917695+00:00
+RETURN IV_022_PB-C50-S_S0_R 594.0746131995693 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+START IV_023_PB-C50-S_S0_C 2026-12-14T04:34:16.228375+00:00
+RETURN IV_023_PB-C50-S_S0_C 594.0786136006936 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+REVIEWED IV_018_PB-C50-S_S0_root OPEN
+REVIEWED IV_019_PB-C50-S_S0_N OPEN
+REVIEWED IV_020_PB-C50-S_S0_A OPEN
+REVIEWED IV_021_PB-C50-S_S0_D OPEN
+REVIEWED IV_022_PB-C50-S_S0_R OPEN
+REVIEWED IV_023_PB-C50-S_S0_C OPEN
+CHECKED IV 8 23 2026-12-14T04:44:37.868828+00:00
+BLOCK 9 IV through 25 2026-12-14T04:44:37.868828+00:00
+RETURN IV_001_K-15-S_S0_C 109.10660280007869 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_002_K-15-S_S0_root 108.29404990002513 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_003_K-15-S_S0_D 108.60505490005016 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_004_UC-B20-B_S0_root 0.7919888002797961 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN IV_005_UC-B20-B_S0_D 1.459774600341916 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_006_UC-B20-B_S0_C 1.463252100162208 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_007_X-20-S_S0_C 480.0689380997792 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN IV_008_X-20-S_S0_root 479.0708318995312 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN IV_009_R171-B50-S-C_S0_root 1194.1154415998608 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43229027340756565, 'gap': 0.338334177702878, 'strict_certified_original_problem': False}
+RETURN IV_010_R171-B50-S-C_S0_C 1194.164734300226 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43183415855500734, 'gap': 0.3390323095544253, 'strict_certified_original_problem': False}
+RETURN IV_011_R171-X50-S-C_S0_root 1194.0969469994307 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_012_R171-X50-S-C_S0_D 1194.0880531007424 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_013_R171-X50-S-C_S0_C 1194.0965062007308 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_014_R171-X50-S-R_S0_root 1194.0850983001292 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5513537786926727, 'gap': 0.3465001527786051, 'strict_certified_original_problem': False}
+RETURN IV_015_R171-X50-S-R_S0_C 1194.0845098998398 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5513537786926727, 'gap': 0.3465001527786051, 'strict_certified_original_problem': False}
+RETURN IV_016_R171-C50-S-C_S0_C 1194.1020731003955 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.536922587001196, 'lower_bound': 0.35723396568385823, 'gap': 0.33466392673277034, 'strict_certified_original_problem': False}
+RETURN IV_017_R171-C50-S-C_S0_root 1194.1617775000632 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.536922587001196, 'lower_bound': 0.35723396568385823, 'gap': 0.33466392673277034, 'strict_certified_original_problem': False}
+RETURN IV_018_PB-C50-S_S0_root 594.0810066005215 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.37123878040984404, 'lower_bound': 0.35690530493271194, 'gap': 0.03860985498688493, 'strict_certified_original_problem': False}
+RETURN IV_019_PB-C50-S_S0_N 594.083805100061 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+RETURN IV_020_PB-C50-S_S0_A 594.0771907996386 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+RETURN IV_021_PB-C50-S_S0_D 594.2373619005084 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.3465383148279316, 'gap': 0.0693004716876895, 'strict_certified_original_problem': False}
+RETURN IV_022_PB-C50-S_S0_R 594.0746131995693 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+RETURN IV_023_PB-C50-S_S0_C 594.0786136006936 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+START IV_024_R171-C50-S-R_S0_C 2026-12-14T04:44:39.812801+00:00
+RETURN IV_024_R171-C50-S-R_S0_C 1194.1070210002363 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.5422720980848933, 'lower_bound': 0.36809608045413844, 'gap': 0.32119671700956187, 'strict_certified_original_problem': False}
+START IV_025_R171-C50-S-R_S0_root 2026-12-14T05:04:35.210453+00:00
+RETURN IV_025_R171-C50-S-R_S0_root 1194.1915619997308 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.5422720980848933, 'lower_bound': 0.36852745620945254, 'gap': 0.320401220142145, 'strict_certified_original_problem': False}
+REVIEWED IV_024_R171-C50-S-R_S0_C OPEN
+REVIEWED IV_025_R171-C50-S-R_S0_root OPEN
+CHECKED IV 9 25 2026-12-14T05:24:34.369830+00:00
+BLOCK 10 IV through 30 2026-12-14T05:24:34.369830+00:00
+RETURN IV_001_K-15-S_S0_C 109.10660280007869 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_002_K-15-S_S0_root 108.29404990002513 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_003_K-15-S_S0_D 108.60505490005016 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_004_UC-B20-B_S0_root 0.7919888002797961 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN IV_005_UC-B20-B_S0_D 1.459774600341916 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_006_UC-B20-B_S0_C 1.463252100162208 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_007_X-20-S_S0_C 480.0689380997792 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN IV_008_X-20-S_S0_root 479.0708318995312 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN IV_009_R171-B50-S-C_S0_root 1194.1154415998608 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43229027340756565, 'gap': 0.338334177702878, 'strict_certified_original_problem': False}
+RETURN IV_010_R171-B50-S-C_S0_C 1194.164734300226 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43183415855500734, 'gap': 0.3390323095544253, 'strict_certified_original_problem': False}
+RETURN IV_011_R171-X50-S-C_S0_root 1194.0969469994307 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_012_R171-X50-S-C_S0_D 1194.0880531007424 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_013_R171-X50-S-C_S0_C 1194.0965062007308 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_014_R171-X50-S-R_S0_root 1194.0850983001292 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5513537786926727, 'gap': 0.3465001527786051, 'strict_certified_original_problem': False}
+RETURN IV_015_R171-X50-S-R_S0_C 1194.0845098998398 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5513537786926727, 'gap': 0.3465001527786051, 'strict_certified_original_problem': False}
+RETURN IV_016_R171-C50-S-C_S0_C 1194.1020731003955 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.536922587001196, 'lower_bound': 0.35723396568385823, 'gap': 0.33466392673277034, 'strict_certified_original_problem': False}
+RETURN IV_017_R171-C50-S-C_S0_root 1194.1617775000632 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.536922587001196, 'lower_bound': 0.35723396568385823, 'gap': 0.33466392673277034, 'strict_certified_original_problem': False}
+RETURN IV_018_PB-C50-S_S0_root 594.0810066005215 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.37123878040984404, 'lower_bound': 0.35690530493271194, 'gap': 0.03860985498688493, 'strict_certified_original_problem': False}
+RETURN IV_019_PB-C50-S_S0_N 594.083805100061 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+RETURN IV_020_PB-C50-S_S0_A 594.0771907996386 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+RETURN IV_021_PB-C50-S_S0_D 594.2373619005084 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.3465383148279316, 'gap': 0.0693004716876895, 'strict_certified_original_problem': False}
+RETURN IV_022_PB-C50-S_S0_R 594.0746131995693 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+RETURN IV_023_PB-C50-S_S0_C 594.0786136006936 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+RETURN IV_024_R171-C50-S-R_S0_C 1194.1070210002363 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.5422720980848933, 'lower_bound': 0.36809608045413844, 'gap': 0.32119671700956187, 'strict_certified_original_problem': False}
+RETURN IV_025_R171-C50-S-R_S0_root 1194.1915619997308 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.5422720980848933, 'lower_bound': 0.36852745620945254, 'gap': 0.320401220142145, 'strict_certified_original_problem': False}
+START IV_026_PB-C50-S_S1_R 2026-12-14T05:24:36.789938+00:00
+RETURN IV_026_PB-C50-S_S1_R 594.0811695996672 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35610945688973894, 'gap': 0.0435952119193512, 'strict_certified_original_problem': False}
+START IV_027_PB-C50-S_S1_C 2026-12-14T05:34:31.106471+00:00
+RETURN IV_027_PB-C50-S_S1_C 594.0739028993994 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35610945688973894, 'gap': 0.0435952119193512, 'strict_certified_original_problem': False}
+START IV_028_PB-C50-S_S1_N 2026-12-14T05:44:25.431060+00:00
+RETURN IV_028_PB-C50-S_S1_N 594.0805964004248 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35610945688973894, 'gap': 0.0435952119193512, 'strict_certified_original_problem': False}
+START IV_029_PB-C50-S_S1_A 2026-12-14T05:54:19.746885+00:00
+RETURN IV_029_PB-C50-S_S1_A 594.0799856996164 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35610945688973894, 'gap': 0.0435952119193512, 'strict_certified_original_problem': False}
+START IV_030_PB-C50-S_S1_D 2026-12-14T06:04:14.064625+00:00
+RETURN IV_030_PB-C50-S_S1_D 594.2393577992916 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.3465383148279314, 'gap': 0.0693004716876901, 'strict_certified_original_problem': False}
+REVIEWED IV_026_PB-C50-S_S1_R OPEN
+REVIEWED IV_027_PB-C50-S_S1_C OPEN
+REVIEWED IV_028_PB-C50-S_S1_N OPEN
+REVIEWED IV_029_PB-C50-S_S1_A OPEN
+REVIEWED IV_030_PB-C50-S_S1_D OPEN
+CHECKED IV 10 30 2026-12-14T06:14:11.357230+00:00
+BLOCK 11 IV through 35 2026-12-14T06:14:11.357230+00:00
+RETURN IV_001_K-15-S_S0_C 109.10660280007869 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_002_K-15-S_S0_root 108.29404990002513 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_003_K-15-S_S0_D 108.60505490005016 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN IV_004_UC-B20-B_S0_root 0.7919888002797961 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN IV_005_UC-B20-B_S0_D 1.459774600341916 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_006_UC-B20-B_S0_C 1.463252100162208 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN IV_007_X-20-S_S0_C 480.0689380997792 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN IV_008_X-20-S_S0_root 479.0708318995312 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN IV_009_R171-B50-S-C_S0_root 1194.1154415998608 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43229027340756565, 'gap': 0.338334177702878, 'strict_certified_original_problem': False}
+RETURN IV_010_R171-B50-S-C_S0_C 1194.164734300226 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43183415855500734, 'gap': 0.3390323095544253, 'strict_certified_original_problem': False}
+RETURN IV_011_R171-X50-S-C_S0_root 1194.0969469994307 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_012_R171-X50-S-C_S0_D 1194.0880531007424 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_013_R171-X50-S-C_S0_C 1194.0965062007308 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN IV_014_R171-X50-S-R_S0_root 1194.0850983001292 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5513537786926727, 'gap': 0.3465001527786051, 'strict_certified_original_problem': False}
+RETURN IV_015_R171-X50-S-R_S0_C 1194.0845098998398 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5513537786926727, 'gap': 0.3465001527786051, 'strict_certified_original_problem': False}
+RETURN IV_016_R171-C50-S-C_S0_C 1194.1020731003955 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.536922587001196, 'lower_bound': 0.35723396568385823, 'gap': 0.33466392673277034, 'strict_certified_original_problem': False}
+RETURN IV_017_R171-C50-S-C_S0_root 1194.1617775000632 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.536922587001196, 'lower_bound': 0.35723396568385823, 'gap': 0.33466392673277034, 'strict_certified_original_problem': False}
+RETURN IV_018_PB-C50-S_S0_root 594.0810066005215 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.37123878040984404, 'lower_bound': 0.35690530493271194, 'gap': 0.03860985498688493, 'strict_certified_original_problem': False}
+RETURN IV_019_PB-C50-S_S0_N 594.083805100061 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+RETURN IV_020_PB-C50-S_S0_A 594.0771907996386 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+RETURN IV_021_PB-C50-S_S0_D 594.2373619005084 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.3465383148279316, 'gap': 0.0693004716876895, 'strict_certified_original_problem': False}
+RETURN IV_022_PB-C50-S_S0_R 594.0746131995693 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+RETURN IV_023_PB-C50-S_S0_C 594.0786136006936 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+RETURN IV_024_R171-C50-S-R_S0_C 1194.1070210002363 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.5422720980848933, 'lower_bound': 0.36809608045413844, 'gap': 0.32119671700956187, 'strict_certified_original_problem': False}
+RETURN IV_025_R171-C50-S-R_S0_root 1194.1915619997308 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.5422720980848933, 'lower_bound': 0.36852745620945254, 'gap': 0.320401220142145, 'strict_certified_original_problem': False}
+RETURN IV_026_PB-C50-S_S1_R 594.0811695996672 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35610945688973894, 'gap': 0.0435952119193512, 'strict_certified_original_problem': False}
+RETURN IV_027_PB-C50-S_S1_C 594.0739028993994 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35610945688973894, 'gap': 0.0435952119193512, 'strict_certified_original_problem': False}
+RETURN IV_028_PB-C50-S_S1_N 594.0805964004248 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35610945688973894, 'gap': 0.0435952119193512, 'strict_certified_original_problem': False}
+RETURN IV_029_PB-C50-S_S1_A 594.0799856996164 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35610945688973894, 'gap': 0.0435952119193512, 'strict_certified_original_problem': False}
+RETURN IV_030_PB-C50-S_S1_D 594.2393577992916 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.3465383148279314, 'gap': 0.0693004716876901, 'strict_certified_original_problem': False}
+START IV_031_PB-C50-S_S0_C 2026-12-14T06:14:13.708924+00:00
+RETURN IV_031_PB-C50-S_S0_C 1794.1003131000325 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.3571006795866613, 'gap': 0.04093308061379507, 'strict_certified_original_problem': False}
+START IV_032_PB-C50-S_S0_N 2026-12-14T06:44:08.051740+00:00
+RETURN IV_032_PB-C50-S_S0_N 1794.0881737004966 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.3571006795866613, 'gap': 0.04093308061379507, 'strict_certified_original_problem': False}
+START IV_033_PB-C50-S_S0_A 2026-12-14T07:14:02.378118+00:00
+RETURN IV_033_PB-C50-S_S0_A 1794.0938577000052 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.3571006795866613, 'gap': 0.04093308061379507, 'strict_certified_original_problem': False}
+START IV_034_PB-C50-S_S0_D 2026-12-14T07:43:56.715612+00:00
+RETURN IV_034_PB-C50-S_S0_D 1794.0817959997803 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35652484524276173, 'gap': 0.042479601530304605, 'strict_certified_original_problem': False}
+START IV_035_PB-C50-S_S0_R 2026-12-14T08:13:51.050812+00:00
+RETURN IV_035_PB-C50-S_S0_R 1794.097925200127 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.3571006795866613, 'gap': 0.04093308061379507, 'strict_certified_original_problem': False}
+REVIEWED IV_031_PB-C50-S_S0_C OPEN
+REVIEWED IV_032_PB-C50-S_S0_N OPEN
+REVIEWED IV_033_PB-C50-S_S0_A OPEN
+REVIEWED IV_034_PB-C50-S_S0_D OPEN
+REVIEWED IV_035_PB-C50-S_S0_R OPEN
+CHECKED IV 11 35 2026-12-14T08:43:47.052346+00:00
+DONE IV 2026-12-14T08:43:47.060346+00:00
