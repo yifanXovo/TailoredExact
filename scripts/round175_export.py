@@ -87,6 +87,8 @@ def seal(ref,dest):
     deps.update(f'results/unified_exact_round{n}/matrix_frozen.json' for n in (137,171,174))
     deps.add('results/unified_exact_round174/build_manifest.json')
     deps.add('reference/hard_stress/V20_M3/manifest.csv')
+    selections=read(OUT/'V/source_rows.json')['selections']
+    deps.update(selections)
     sources=catalogue(ref,*sorted(deps))
     assert deps==set(sources),deps-set(sources)
     current.update(sources)
@@ -108,6 +110,8 @@ def seal(ref,dest):
     ids=set(current.values())
     for v in versions.values():ids.update([*v['tree'].values(),*v['launchers'].values()])
     data=blobs(ids)
+    for path,entry in selections.items():
+        assert digest(data[current[path]])==entry['sha256']
     for p,key in current.items():
         if p.startswith(REL+'/') or p==MASTER or p.startswith('scripts/round175_'):
             assert data[key]==(ROOT/p).read_bytes(),p
