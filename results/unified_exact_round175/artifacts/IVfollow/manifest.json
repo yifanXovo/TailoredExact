@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-14T10:34:18.773555+00:00",
+  "version": "IVfollow",
+  "matrix_sha": "a11320303cccb234e3a2c9c18f87d30e58e58e99c9d514a899ba6d98a863db94",
+  "layout": "block-local deterministic tar.xz. Copy a same-sha payload only within this block.",
+  "index_sha": "69cba0c1a3b9a888fa67fa4b155cd39c206cd8557c5e2453804ff6aa1dfaabfe",
+  "members": 451,
+  "bytes": 113710539,
+  "packs": [
+    {
+      "name": "block_15.tar.xz",
+      "bytes": 1967852,
+      "sha256": "01c1155f62e8da241f0e9b93652a5da7781f7784c0376d4e5f92fe96736d16e5",
+      "unique_payloads": 391,
+      "runs": [
+        "IVfollow_001_R171-C50-S-R_S0_reuse",
+        "IVfollow_002_R171-C50-S-R_S0_B"
+      ]
+    },
+    {
+      "name": "reference.tar.xz",
+      "bytes": 190376,
+      "sha256": "ea45572ea69c8bd4b44184318c33ab6d8d2431a01a6e1d88d1092b3c84fb0f01",
+      "unique_payloads": 8,
+      "runs": [
+        "ref_R171-C50-S-R"
+      ]
+    }
+  ],
+  "package_s": 3.9069815995171666,
+  "packed_bytes": 2181062
+}

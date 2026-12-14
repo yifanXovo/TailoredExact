@@ -1,0 +1,43 @@
+{
+  "utc": "2026-12-14T17:30:40.679367+00:00",
+  "version": "VI",
+  "matrix_sha": "a1e356db33a7490b841fbeb654176b59427c1972be9c52d9905147cd3a44765d",
+  "layout": "block-local deterministic tar.xz. Copy a same-sha payload only within this block.",
+  "index_sha": "3978d9ae9c5837ae83c02147d70632d87d9d8d125e4363d6c1a0ec1d3c797977",
+  "members": 3326,
+  "bytes": 15183204,
+  "packs": [
+    {
+      "name": "block_12.tar.xz",
+      "bytes": 188984,
+      "sha256": "088b13e7ed795c72dadfd6d579bd01a2b31ca9fa9b862cf5d5d6e4cf0def29dd",
+      "unique_payloads": 775,
+      "runs": [
+        "VI_001_moderate_seed3301_S0_B",
+        "VI_002_moderate_seed3301_S0_S"
+      ]
+    },
+    {
+      "name": "block_13.tar.xz",
+      "bytes": 256584,
+      "sha256": "2250b758f48303dff0a23448ce7aacc8d475c12328b46a5dd72913c8a0e82f1c",
+      "unique_payloads": 2457,
+      "runs": [
+        "VI_003_high_imbalance_seed3201_S0_S",
+        "VI_004_high_imbalance_seed3201_S0_B"
+      ]
+    },
+    {
+      "name": "reference.tar.xz",
+      "bytes": 56200,
+      "sha256": "38111bdd64dccb4d9332bf375581b70acf256328cbedca856aa8484602773d53",
+      "unique_payloads": 14,
+      "runs": [
+        "ref_moderate_seed3301",
+        "ref_high_imbalance_seed3201"
+      ]
+    }
+  ],
+  "package_s": 1.5253782998770475,
+  "packed_bytes": 660339
+}

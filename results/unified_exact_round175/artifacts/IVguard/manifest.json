@@ -1,0 +1,42 @@
+{
+  "utc": "2026-12-14T09:53:44.466426+00:00",
+  "version": "IVguard",
+  "matrix_sha": "fb15148a4b4a4a19b99639de5cd9a5b95fcc8b818f12f6c861c1a66c50a85d49",
+  "layout": "block-local deterministic tar.xz. Copy a same-sha payload only within this block.",
+  "index_sha": "7aec2f5dd004a542c1c4e9d9897d714f8d5f4cdd3ec756332f610ac62978ecaf",
+  "members": 15004,
+  "bytes": 115607893,
+  "packs": [
+    {
+      "name": "block_01.tar.xz",
+      "bytes": 817556,
+      "sha256": "52d8b9ee41ac11ad6e4a04626425ca5cc7309f8bc168d1df1d0ba6e72c58a9a8",
+      "unique_payloads": 14308,
+      "runs": [
+        "IVguard_001_K-15-S_S0_flat"
+      ]
+    },
+    {
+      "name": "block_14.tar.xz",
+      "bytes": 1827172,
+      "sha256": "bbfd060e4b78766bc22c013f0bbd95bfc2a2ab52d45a60d1ed9188cca4312666",
+      "unique_payloads": 629,
+      "runs": [
+        "IVguard_002_R171-X50-S-C_S0_B",
+        "IVguard_003_R171-X50-S-C_S0_reuse"
+      ]
+    },
+    {
+      "name": "reference.tar.xz",
+      "bytes": 203288,
+      "sha256": "fbff2e1026a713983e659a71ca8a724c411d8b7cea7903f49eaace94e2b2ae45",
+      "unique_payloads": 14,
+      "runs": [
+        "ref_K-15-S",
+        "ref_R171-X50-S-C"
+      ]
+    }
+  ],
+  "package_s": 8.33471340034157,
+  "packed_bytes": 3550470
+}

@@ -1,0 +1,193 @@
+{
+  "scientific_commit": "23cefdb8dea1147f6be61de3fab3e54bd969eedf",
+  "core_scientific_commit": "0354fb59153f7ab860cd2b2d31baf466b6368683",
+  "first_delivery_commit": "f7556e9364262275232b5389a8f6e0971e8036dd",
+  "base": "c8461e46693335bee0221301b4596cc340bbc932",
+  "pr_at_release": {
+    "number": 237,
+    "url": "https://github.com/yifanXovo/TailoredExact/pull/237",
+    "draft": true,
+    "state": "open",
+    "base": "codex/round174-am-parent-credit",
+    "base_sha": "c8461e46693335bee0221301b4596cc340bbc932",
+    "head": "codex/round175-gi-tbc-stage-optimization",
+    "head_sha": "23cefdb8dea1147f6be61de3fab3e54bd969eedf",
+    "merged": false,
+    "created_at": "2026-12-14T18:16:36Z"
+  },
+  "scope": "This cumulative scientific commit contains the entire core, its original receipt, and all 28 compact progress side files. All core blobs are unchanged. No further solve or selection change.",
+  "utc": "2026-12-14T20:24:14.055249+00:00",
+  "limited_attempt": {
+    "observed": "2026-12-14T20:11:29.346507+00:00",
+    "attempt": "98d0f26b19733d3099b7b4178018d58ee8bfc2f2",
+    "phase": "Public selective extraction, offline XC LP cross-check",
+    "error": "FileNotFoundError. The reduced extraction omitted the source root vector used by round175_lp_read.scope_replay.",
+    "member": {
+      "run": "I_030_R171-X50-S-C_S0_S",
+      "pack": "block_08.tar.xz",
+      "path": "I/I_030_R171-X50-S-C_S0_S/external/round127_root_lp.csv",
+      "bytes": "291417",
+      "sha256": "8ea634bb25bd3fff7461cb13d2e8f55d9189e2b5bc071612e6eb63e197824bbb",
+      "payload": "I/I_027_R171-X50-S-C_S0_E/external/round127_root_lp.csv"
+    },
+    "positions_bound": 196,
+    "core_members_verified": 1010268,
+    "Optimize": 0,
+    "transfer_wall_s": 25.149789900518954,
+    "downloaded": 229435204,
+    "downloads": 116,
+    "started": "2026-12-14T19:59:26.093130+00:00",
+    "public_end": "2026-12-14T19:59:51.243263+00:00",
+    "resolution": "Keep all external round127_root_lp.csv vectors when selecting audit inputs. The core fully expanded recovery already contained this member. No change to payloads, solvers, numerical tests or outcomes. Repeat in a fresh empty root.",
+    "failed_log_sha": "f0834788ce9a887dbc91e16697a8fb148341b248b497ae77d981e949b2f04f12",
+    "bindings_sha": "19fadfda0b16cd69034d107100ddc668d93c920b6cd66977f6e301e1a857c10a"
+  },
+  "reproduce": "python -B scripts/round175_release.py all --commit 23cefdb8dea1147f6be61de3fab3e54bd969eedf --empty E:\\codes\\ExactEBRP-work\\restore\\round175-reader-complete",
+  "complete_expansion": "Append --full to materialize every member. Default verifies every member but writes only bindings and replay inputs.",
+  "first_recovery": {
+    "commit": "0354fb59153f7ab860cd2b2d31baf466b6368683",
+    "start": "2026-12-14T18:16:05.223370+00:00",
+    "transfer_wall_s": 24.812323099933565,
+    "latest_object": "2026-12-14T18:16:30.036186+00:00",
+    "downloads": 105,
+    "bytes": 225415818,
+    "errors_on_retried_calls": 0,
+    "download_endpoints": {
+      "raw.githubusercontent.com": 105
+    },
+    "offline_wall_s": 276.3858241001144,
+    "verification_s": 4223.6491692997515,
+    "finished": "2026-12-14T19:26:54.877474+00:00"
+  },
+  "complete_recovery": {
+    "commit": "23cefdb8dea1147f6be61de3fab3e54bd969eedf",
+    "start": "2026-12-14T20:12:10.727137+00:00",
+    "transfer_wall_s": 25.87798050045967,
+    "latest_object": "2026-12-14T20:12:36.606108+00:00",
+    "downloads": 117,
+    "bytes": 229436838,
+    "errors_on_retried_calls": 0,
+    "download_endpoints": {
+      "raw.githubusercontent.com": 117
+    },
+    "offline_wall_s": 53.12528929952532,
+    "verification_s": 678.5792368995026,
+    "finished": "2026-12-14T20:23:56.321841+00:00"
+  },
+  "materialized_in_cumulative": 162736,
+  "core_members_fully_recovered": 1010268,
+  "combined_verified_members": 1010296,
+  "combined_bytes": 10347118279,
+  "packs": 82,
+  "supplement_check": {
+    "files": 28,
+    "MIP": 154327,
+    "solver_final": 24,
+    "callbacks": 1398698,
+    "bytes": 17712873,
+    "sampled_increases": 60070,
+    "journal_bounds": 60975,
+    "I_P": 96204,
+    "I_PS": 17391,
+    "V_P": 40756
+  },
+  "progress_scope": "Additional files in the Round175 checkout were found at closeout. Compact results recorded their paths and counts, without contemporaneous CSV hashes. New digests bind recovered bytes from archiving onward. All sampled bound changes match the original journal. Callback and native final times differ.",
+  "unbundled": {
+    "files": 1182,
+    "unique_blobs": 1149,
+    "version_files": 65,
+    "inputs": 19
+  },
+  "positions": 196,
+  "rebuilt": {
+    "I": {
+      "positions": [
+        "I_001_K-15-S_S0_B",
+        "I_002_K-15-S_S0_S",
+        "I_003_K-15-S_S0_P",
+        "I_004_K-15-S_S0_E"
+      ],
+      "pairs": 4,
+      "audit_equality_excluding_verification_clock": true
+    },
+    "V": {
+      "positions": [
+        "V_001_R163-X20-S_S0_B",
+        "V_002_R163-X20-S_S0_S",
+        "V_003_R163-X20-S_S0_P",
+        "V_004_R163-B20-B_S0_S",
+        "V_005_R163-B20-B_S0_P",
+        "V_006_R163-B20-B_S0_B",
+        "V_007_N-B35-S_S0_P",
+        "V_008_N-B35-S_S0_B",
+        "V_009_N-B35-S_S0_S",
+        "V_010_R171-B50-S-R_S1_B",
+        "V_011_R171-B50-S-R_S1_S",
+        "V_012_R171-B50-S-R_S1_P",
+        "V_013_X-20-S_S2_B",
+        "V_014_X-20-S_S2_S",
+        "V_015_X-20-S_S2_P",
+        "V_016_R171-X50-S-C_S2_S",
+        "V_017_R171-X50-S-C_S2_P",
+        "V_018_R171-X50-S-C_S2_B",
+        "V_019_R171-C50-S-R_S2_P",
+        "V_020_R171-C50-S-R_S2_B",
+        "V_021_R171-C50-S-R_S2_S"
+      ],
+      "pairs": 21,
+      "audit_equality_excluding_verification_clock": true
+    },
+    "IV": {
+      "positions": [
+        "IV_019_PB-C50-S_S0_N",
+        "IV_020_PB-C50-S_S0_A",
+        "IV_023_PB-C50-S_S0_C"
+      ],
+      "pairs": 0,
+      "audit_equality_excluding_verification_clock": true
+    },
+    "PB": {
+      "run": "IV_023_PB-C50-S_S0_C",
+      "next_requests": 1,
+      "accepted_splits": 3,
+      "snapshots": 16
+    },
+    "II": {
+      "run": "II_004_R171-X50-S-C_LP",
+      "equal_rows": {
+        "diagnostics": 66,
+        "static_rows": 18,
+        "am": 20,
+        "violations": 228,
+        "queries": 121,
+        "reuse": 3,
+        "examples": 72
+      }
+    }
+  },
+  "solver_calls_in_recoveries": 0,
+  "citations_sha256": {
+    "results/unified_exact_round175/goal.md": "8df43967f1a326163350eb284b9d457dd9afaf64453f7146c4c50b5cf69132f2",
+    "results/unified_exact_round175/public/index.json": "1f476351746a892882d1658897cc1848e5487788e898bc828ba7c20c755da178",
+    "results/unified_exact_round175/public/source_and_results.tar.xz": "a1c174a9aea078f733ef2c8511965d2b2196b162e70074c1677d08dd37dfed2b",
+    "results/unified_exact_round175/reviews/proof/review.md": "37d7eb49d4c1a504bba1da01d735f0ec0ada8cfb8bc91032fc67a4145b7812af",
+    "results/unified_exact_round175/reviews/carrier/review.md": "4fb59e4f435731b10e1a1436344478955f894774f97d94d4f2f6a05980ac0d1f",
+    "results/unified_exact_round175/compact_progress/manifest.json": "280c2edca9c6b52644fa0038b7a2f836394b5480d8e46729e4990dbe27f642bb",
+    "results/unified_exact_round175/compact_progress/recovery_fix.json": "21f233ce363b12c94ee8bf9d393b0a66ac461be147d52946087c3f47c7704e81",
+    "results/unified_exact_round175/compact_progress/review.md": "d3c8f93cacf909568b39488bb44083e556e081dd631f59bd22192e4903303d3d",
+    "results/unified_exact_round175/compact_progress/check.py": "6885aaf5baa3cda3d6261ed2497128d1e7a13da5c5f4bc95fd76569653258313",
+    "results/unified_exact_round175/compact_progress/progress.tar.xz": "f5a98278635a05f659dd25eded9827a3ab780fe0dbf2ad7a850a6d6f060908ad",
+    "scripts/round175_release.py": "c64c405c6faa54a064f184831c4ef18270eb0bbcf959a9488d63b381fb65a883",
+    "results/benchmark_tables/GI_TBC_vs_P_GRB_All_Tested_Instances.csv": "3528bea18b15f0ae67fe99a057ea4ceefb78b3ef43c1b59be2abdf7f2b0a440d",
+    "results/unified_exact_round175/final_report.md": "c7c4559024734040a95f347e6de921de3a873d8e542969052fd80430c8fde8df",
+    "results/unified_exact_round175/all_costs.json": "c89055f68612ca4868d8b6f3797c234db959a18e437721ec69a4ad9f50250700",
+    "results/unified_exact_round175/delivery/receipt.json": "af643b4747a513d332d296b1dd48a5cf737fd14367dffeaacb025435b01895e9",
+    "results/unified_exact_round175/delivery/original_raw_check.json": "8a4bd9a6cef35ab4b8a2c751b97ed20279a0aebc283b6000d00a2c8cbb44117a",
+    "results/unified_exact_round175/delivery/public_recovery.json": "72c1cce996f5740fc28a39a33fdb1acf44be952e46d6c5f31b35411d94cc1362",
+    "results/unified_exact_round175/delivery/release_recovery.json": "e60c056a2d9ae54e9eb2968404282f503b0814f324d6fd014eb0ffd9656649ab",
+    "results/unified_exact_round175/delivery/release_clock.json": "a99e54fdcf89db2e9dd93bf70b0918ac609dde298b062a626e1f97e93cf5cb50"
+  },
+  "elapsed_upper_s": 173172.100548,
+  "science_cap_s": 345600,
+  "protected_checkout_state_verified": true
+}

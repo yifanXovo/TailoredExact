@@ -1,0 +1,1593 @@
+{
+  "data_commit": "a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1",
+  "metadata_commit": "26df770dfeaa8f7be191bfb31697fe68f4fbe3d6",
+  "metadata_sha": "e9c6aded51821bc5c0a70d22ba3db3da6f62eec495d7d7f9159fe7c4a181d36d",
+  "base": "c8461e46693335bee0221301b4596cc340bbc932",
+  "base_sha": "84b20fb687e30c4658ac9449ef84feae39990d4e341eb64f85e188e3b35c6b2d",
+  "base_records": 135,
+  "old_bytes": 84038,
+  "prefix_preserved": true,
+  "current_sha": "3528bea18b15f0ae67fe99a057ea4ceefb78b3ef43c1b59be2abdf7f2b0a440d",
+  "records": 148,
+  "columns": 28,
+  "baseline": "benchmark_baseline.json",
+  "versions": [
+    "I",
+    "IVscreen",
+    "IVguard",
+    "IVfollow",
+    "V",
+    "VI"
+  ],
+  "B_positions": 31,
+  "new_B": 13,
+  "new_BP": 12,
+  "new_P": 12,
+  "new_physical_inputs": 1,
+  "new_configurations": 1,
+  "repeats": 18,
+  "repeats_with_P_for_prior_NA": [
+    "I_053_R163-C35-U_S0_P",
+    "I_058_PB-C50-S_S0_P",
+    "V_003_R163-X20-S_S0_P"
+  ],
+  "keys": "Physical vectors including Q, operations, T, lambda, Native Seed, cap, repeat. Archived duplicates all count as matches. First eligible original B in execution order for each new key. Same-version, same-block P only.",
+  "adjudications": [
+    {
+      "run": "I_001_K-15-S_S0_B",
+      "version": "I",
+      "role": "K-15-S",
+      "seed": 0,
+      "cap": 600,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_003_K-15-S_S0_P",
+      "sha": "fc50f41438436f7771197a40616e0557fb53865bb0d7117f304bd8e281af402f",
+      "physical": [
+        "c375dd828cf5d4354053cb53dd549aa4789c26887d3b4c6863315a1439422df1",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        3600,
+        "0x1.3333333333333p-3"
+      ],
+      "Q": [
+        30,
+        30
+      ],
+      "key": [
+        "c375dd828cf5d4354053cb53dd549aa4789c26887d3b4c6863315a1439422df1",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        3600,
+        "0x1.3333333333333p-3",
+        0,
+        600,
+        1
+      ],
+      "bytes_seen": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "input_seen": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "configuration_seen": [
+        17,
+        18
+      ],
+      "matched": [
+        17
+      ],
+      "historical_without_P": [],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "I_007_UC-B20-B_S0_B",
+      "version": "I",
+      "role": "UC-B20-B",
+      "seed": 0,
+      "cap": 600,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_006_UC-B20-B_S0_P",
+      "sha": "be549149049a41aab0374aa0872ca7bc6f290f3b4ccc18b6f4aae75754d1217b",
+      "physical": [
+        "d023efb5621f111eb375601efa3cd080b36214a548b5a62a7dd9c2ec028e4c98",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        7200,
+        "0x1.3333333333333p-3"
+      ],
+      "Q": [
+        20,
+        40
+      ],
+      "key": [
+        "d023efb5621f111eb375601efa3cd080b36214a548b5a62a7dd9c2ec028e4c98",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        7200,
+        "0x1.3333333333333p-3",
+        0,
+        600,
+        1
+      ],
+      "bytes_seen": [
+        57,
+        58,
+        59,
+        60,
+        134
+      ],
+      "input_seen": [
+        57,
+        58,
+        59,
+        60,
+        134
+      ],
+      "configuration_seen": [
+        58,
+        59,
+        134
+      ],
+      "matched": [],
+      "historical_without_P": [],
+      "decision": "new eligible B/P",
+      "line": 137
+    },
+    {
+      "run": "I_011_X-20-S_S0_B",
+      "version": "I",
+      "role": "X-20-S",
+      "seed": 0,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_008_X-20-S_S0_P",
+      "sha": "ed520ce851838681ff94ab1a4b982d67f49a16cc9e063435984c3f8c2d43d77f",
+      "physical": [
+        "ab15d2a0f4adabfc3760ffcf611bff79e827311dc2ccde03926d814f19e6d456",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5400,
+        "0x1.3333333333333p-3"
+      ],
+      "Q": [
+        30,
+        30
+      ],
+      "key": [
+        "ab15d2a0f4adabfc3760ffcf611bff79e827311dc2ccde03926d814f19e6d456",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5400,
+        "0x1.3333333333333p-3",
+        0,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        63,
+        64
+      ],
+      "input_seen": [
+        63,
+        64
+      ],
+      "configuration_seen": [
+        63,
+        64
+      ],
+      "matched": [
+        63
+      ],
+      "historical_without_P": [],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "I_014_X-20-S_S1_B",
+      "version": "I",
+      "role": "X-20-S",
+      "seed": 1,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_016_X-20-S_S1_P",
+      "sha": "ed520ce851838681ff94ab1a4b982d67f49a16cc9e063435984c3f8c2d43d77f",
+      "physical": [
+        "ab15d2a0f4adabfc3760ffcf611bff79e827311dc2ccde03926d814f19e6d456",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5400,
+        "0x1.3333333333333p-3"
+      ],
+      "Q": [
+        30,
+        30
+      ],
+      "key": [
+        "ab15d2a0f4adabfc3760ffcf611bff79e827311dc2ccde03926d814f19e6d456",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5400,
+        "0x1.3333333333333p-3",
+        1,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        63,
+        64
+      ],
+      "input_seen": [
+        63,
+        64
+      ],
+      "configuration_seen": [
+        63,
+        64
+      ],
+      "matched": [
+        64
+      ],
+      "historical_without_P": [],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "I_019_R-X20-S-T1_S0_B",
+      "version": "I",
+      "role": "R-X20-S-T1",
+      "seed": 0,
+      "cap": 600,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_018_R-X20-S-T1_S0_P",
+      "sha": "2b467b5bb1e650a4c1e792e808dcf9575bcc76752fe378e16c838015344ddac6",
+      "physical": [
+        "705dc4a69f989c0b9ec0a659b0f6ae167d50179a9afaf8518ca8f80ed9ddf491",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        4800,
+        "0x1.039b110c159eap-3"
+      ],
+      "Q": [
+        30,
+        30
+      ],
+      "key": [
+        "705dc4a69f989c0b9ec0a659b0f6ae167d50179a9afaf8518ca8f80ed9ddf491",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        4800,
+        "0x1.039b110c159eap-3",
+        0,
+        600,
+        1
+      ],
+      "bytes_seen": [
+        47,
+        48
+      ],
+      "input_seen": [
+        47,
+        48
+      ],
+      "configuration_seen": [
+        47
+      ],
+      "matched": [],
+      "historical_without_P": [],
+      "decision": "new eligible B/P",
+      "line": 138
+    },
+    {
+      "run": "I_021_X-15-B_S0_B",
+      "version": "I",
+      "role": "X-15-B",
+      "seed": 0,
+      "cap": 120,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_020_X-15-B_S0_P",
+      "sha": "c62fdf9dba207a161add1579cd8274d9a66988c4c50db151751eef80435c142c",
+      "physical": [
+        "09c7576555739601603402034589fcf6b8801b752691b556d0116d84e564d414",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5400,
+        "0x1.3333333333333p-3"
+      ],
+      "Q": [
+        30,
+        30
+      ],
+      "key": [
+        "09c7576555739601603402034589fcf6b8801b752691b556d0116d84e564d414",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5400,
+        "0x1.3333333333333p-3",
+        0,
+        120,
+        1
+      ],
+      "bytes_seen": [
+        30,
+        31
+      ],
+      "input_seen": [
+        30,
+        31
+      ],
+      "configuration_seen": [
+        30,
+        31
+      ],
+      "matched": [],
+      "historical_without_P": [],
+      "decision": "new eligible B/P",
+      "line": 139
+    },
+    {
+      "run": "I_023_X-15-B_S1_B",
+      "version": "I",
+      "role": "X-15-B",
+      "seed": 1,
+      "cap": 120,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_025_X-15-B_S1_P",
+      "sha": "c62fdf9dba207a161add1579cd8274d9a66988c4c50db151751eef80435c142c",
+      "physical": [
+        "09c7576555739601603402034589fcf6b8801b752691b556d0116d84e564d414",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5400,
+        "0x1.3333333333333p-3"
+      ],
+      "Q": [
+        30,
+        30
+      ],
+      "key": [
+        "09c7576555739601603402034589fcf6b8801b752691b556d0116d84e564d414",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5400,
+        "0x1.3333333333333p-3",
+        1,
+        120,
+        1
+      ],
+      "bytes_seen": [
+        30,
+        31
+      ],
+      "input_seen": [
+        30,
+        31
+      ],
+      "configuration_seen": [
+        30,
+        31
+      ],
+      "matched": [],
+      "historical_without_P": [],
+      "decision": "new eligible B/P",
+      "line": 140
+    },
+    {
+      "run": "I_029_R171-X50-S-C_S0_B",
+      "version": "I",
+      "role": "R171-X50-S-C",
+      "seed": 0,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_026_R171-X50-S-C_S0_P",
+      "sha": "36db3e2c649d38312ee23c9281895a28bce0dc06afa38598e261afbd01d012f5",
+      "physical": [
+        "20c6b629e953c71ef153cb7485b5087a3d4e097d5ba49d42c8c0e8eb7b35dcb7",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5100,
+        "0x1.343a3ce650700p-3"
+      ],
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "key": [
+        "20c6b629e953c71ef153cb7485b5087a3d4e097d5ba49d42c8c0e8eb7b35dcb7",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5100,
+        "0x1.343a3ce650700p-3",
+        0,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        132
+      ],
+      "input_seen": [
+        132
+      ],
+      "configuration_seen": [
+        132
+      ],
+      "matched": [
+        132
+      ],
+      "historical_without_P": [],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "I_031_R171-X50-S-C_S1_B",
+      "version": "I",
+      "role": "R171-X50-S-C",
+      "seed": 1,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_033_R171-X50-S-C_S1_P",
+      "sha": "36db3e2c649d38312ee23c9281895a28bce0dc06afa38598e261afbd01d012f5",
+      "physical": [
+        "20c6b629e953c71ef153cb7485b5087a3d4e097d5ba49d42c8c0e8eb7b35dcb7",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5100,
+        "0x1.343a3ce650700p-3"
+      ],
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "key": [
+        "20c6b629e953c71ef153cb7485b5087a3d4e097d5ba49d42c8c0e8eb7b35dcb7",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5100,
+        "0x1.343a3ce650700p-3",
+        1,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        132
+      ],
+      "input_seen": [
+        132
+      ],
+      "configuration_seen": [
+        132
+      ],
+      "matched": [],
+      "historical_without_P": [],
+      "decision": "new eligible B/P",
+      "line": 141
+    },
+    {
+      "run": "I_038_R171-C50-S-R_S0_B",
+      "version": "I",
+      "role": "R171-C50-S-R",
+      "seed": 0,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_036_R171-C50-S-R_S0_P",
+      "sha": "1be92eb1af1f650aad5614852a6978b13f5d198707dc86dddd93a05341d8fd8a",
+      "physical": [
+        "4231f9b3d0430c968bd86b02e69f1ae6201e297ef1196175c898f0362864bd2f",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        7500,
+        "0x1.8f7ced9091f98p-4"
+      ],
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "key": [
+        "4231f9b3d0430c968bd86b02e69f1ae6201e297ef1196175c898f0362864bd2f",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        7500,
+        "0x1.8f7ced9091f98p-4",
+        0,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        129
+      ],
+      "input_seen": [
+        129
+      ],
+      "configuration_seen": [
+        129
+      ],
+      "matched": [
+        129
+      ],
+      "historical_without_P": [],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "I_041_R171-C50-S-R_S1_B",
+      "version": "I",
+      "role": "R171-C50-S-R",
+      "seed": 1,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_039_R171-C50-S-R_S1_P",
+      "sha": "1be92eb1af1f650aad5614852a6978b13f5d198707dc86dddd93a05341d8fd8a",
+      "physical": [
+        "4231f9b3d0430c968bd86b02e69f1ae6201e297ef1196175c898f0362864bd2f",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        7500,
+        "0x1.8f7ced9091f98p-4"
+      ],
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "key": [
+        "4231f9b3d0430c968bd86b02e69f1ae6201e297ef1196175c898f0362864bd2f",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        7500,
+        "0x1.8f7ced9091f98p-4",
+        1,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        129
+      ],
+      "input_seen": [
+        129
+      ],
+      "configuration_seen": [
+        129
+      ],
+      "matched": [],
+      "historical_without_P": [],
+      "decision": "new eligible B/P",
+      "line": 142
+    },
+    {
+      "run": "I_044_R171-C50-S-C_S0_B",
+      "version": "I",
+      "role": "R171-C50-S-C",
+      "seed": 0,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_046_R171-C50-S-C_S0_P",
+      "sha": "bd4209dde4c8cfd9d60bdee29af9b1e9af257767a486bf3814afa2172a2f0ba1",
+      "physical": [
+        "e899a49d5be62f3af6e8ca709d79921df2f93037cacb3c2fb9a1a4b34ec88d54",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        7500,
+        "0x1.53fd819473d14p-4"
+      ],
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "key": [
+        "e899a49d5be62f3af6e8ca709d79921df2f93037cacb3c2fb9a1a4b34ec88d54",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        7500,
+        "0x1.53fd819473d14p-4",
+        0,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        128,
+        136
+      ],
+      "input_seen": [
+        128,
+        136
+      ],
+      "configuration_seen": [
+        128,
+        136
+      ],
+      "matched": [
+        128
+      ],
+      "historical_without_P": [],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "I_047_R171-X50-S-R_S0_B",
+      "version": "I",
+      "role": "R171-X50-S-R",
+      "seed": 0,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_049_R171-X50-S-R_S0_P",
+      "sha": "ffab4a9a4ced2c7205231fc299709fab5466a6c9f203f477025afa5cb3193ca8",
+      "physical": [
+        "a10f6d9e5f60c25ac29b2140eef3a2b24a5e1a0e7db3fa9e09c1bb7bb8b6dca3",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5700,
+        "0x1.d15f35daa49b7p-5"
+      ],
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "key": [
+        "a10f6d9e5f60c25ac29b2140eef3a2b24a5e1a0e7db3fa9e09c1bb7bb8b6dca3",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5700,
+        "0x1.d15f35daa49b7p-5",
+        0,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        133
+      ],
+      "input_seen": [
+        133
+      ],
+      "configuration_seen": [
+        133
+      ],
+      "matched": [
+        133
+      ],
+      "historical_without_P": [],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "I_052_R171-B50-S-C_S0_B",
+      "version": "I",
+      "role": "R171-B50-S-C",
+      "seed": 0,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_051_R171-B50-S-C_S0_P",
+      "sha": "1bc1c0648b1b0c8a1839ae78c822178a366ce07cd0905ac9a26d52c735eed2b2",
+      "physical": [
+        "eb124042c883185ad17ae2def215462c6edd8b7261773da53c706590c481f931",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        6900,
+        "0x1.50d99512cb0a0p-5"
+      ],
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "key": [
+        "eb124042c883185ad17ae2def215462c6edd8b7261773da53c706590c481f931",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        6900,
+        "0x1.50d99512cb0a0p-5",
+        0,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        130
+      ],
+      "input_seen": [
+        130
+      ],
+      "configuration_seen": [
+        130
+      ],
+      "matched": [
+        130
+      ],
+      "historical_without_P": [],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "I_054_R163-C35-U_S0_B",
+      "version": "I",
+      "role": "R163-C35-U",
+      "seed": 0,
+      "cap": 2400,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_053_R163-C35-U_S0_P",
+      "sha": "fb9d881dba6d0d07c59c48a683d2b2543f3effeae593306e28d79875cdcc20d7",
+      "physical": [
+        "a64717aeb202dec03cef6297259a7a9be24b945ef7a9269215d9ae9ae491d0d5",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        10800,
+        "0x1.c55d982b44dc5p-4"
+      ],
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "key": [
+        "a64717aeb202dec03cef6297259a7a9be24b945ef7a9269215d9ae9ae491d0d5",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        10800,
+        "0x1.c55d982b44dc5p-4",
+        0,
+        2400,
+        1
+      ],
+      "bytes_seen": [
+        93,
+        102,
+        103,
+        111,
+        117,
+        121,
+        125
+      ],
+      "input_seen": [
+        93,
+        102,
+        103,
+        111,
+        117,
+        121,
+        125
+      ],
+      "configuration_seen": [
+        93,
+        102,
+        103,
+        111,
+        117,
+        121,
+        125
+      ],
+      "matched": [
+        93,
+        111
+      ],
+      "historical_without_P": [
+        111
+      ],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "I_056_PB-C50-S_S0_B",
+      "version": "I",
+      "role": "PB-C50-S",
+      "seed": 0,
+      "cap": 600,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_058_PB-C50-S_S0_P",
+      "sha": "3e17bd07ae0abbfebfd8264540e6f5bd737a0d4506c4b6e96950936153db9992",
+      "physical": [
+        "4e51dbf21a6b21a2105cc456340c1f9d1a79d82bd08300212d00124571f8d65e",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        10800,
+        "0x1.3333333333333p-3"
+      ],
+      "Q": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "key": [
+        "4e51dbf21a6b21a2105cc456340c1f9d1a79d82bd08300212d00124571f8d65e",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        10800,
+        "0x1.3333333333333p-3",
+        0,
+        600,
+        1
+      ],
+      "bytes_seen": [
+        135
+      ],
+      "input_seen": [
+        135
+      ],
+      "configuration_seen": [
+        135
+      ],
+      "matched": [
+        135
+      ],
+      "historical_without_P": [
+        135
+      ],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "I_061_PB-C50-S_S1_B",
+      "version": "I",
+      "role": "PB-C50-S",
+      "seed": 1,
+      "cap": 600,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_060_PB-C50-S_S1_P",
+      "sha": "3e17bd07ae0abbfebfd8264540e6f5bd737a0d4506c4b6e96950936153db9992",
+      "physical": [
+        "4e51dbf21a6b21a2105cc456340c1f9d1a79d82bd08300212d00124571f8d65e",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        10800,
+        "0x1.3333333333333p-3"
+      ],
+      "Q": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "key": [
+        "4e51dbf21a6b21a2105cc456340c1f9d1a79d82bd08300212d00124571f8d65e",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        10800,
+        "0x1.3333333333333p-3",
+        1,
+        600,
+        1
+      ],
+      "bytes_seen": [
+        135
+      ],
+      "input_seen": [
+        135
+      ],
+      "configuration_seen": [
+        135
+      ],
+      "matched": [],
+      "historical_without_P": [],
+      "decision": "new eligible B/P",
+      "line": 143
+    },
+    {
+      "run": "I_063_K-20-S_S0_B",
+      "version": "I",
+      "role": "K-20-S",
+      "seed": 0,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/I/matrix.json",
+      "P": "I_062_K-20-S_S0_P",
+      "sha": "d1a65be4b87dead2ae351068ece3c3ce486a51c93652d778e055f2684606ea42",
+      "physical": [
+        "23a7b5b22426ea58e046a071e7184f836e0edcbcb08fce1d4edc72f823f6bcb1",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5400,
+        "0x1.3333333333333p-3"
+      ],
+      "Q": [
+        30,
+        30
+      ],
+      "key": [
+        "23a7b5b22426ea58e046a071e7184f836e0edcbcb08fce1d4edc72f823f6bcb1",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5400,
+        "0x1.3333333333333p-3",
+        0,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        34,
+        35
+      ],
+      "input_seen": [
+        34,
+        35
+      ],
+      "configuration_seen": [
+        34,
+        35
+      ],
+      "matched": [
+        34
+      ],
+      "historical_without_P": [],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "IVscreen_001_moderate_seed3301_S0_B",
+      "version": "IVscreen",
+      "role": "moderate_seed3301",
+      "seed": 0,
+      "cap": 600,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/IVscreen/matrix.json",
+      "P": null,
+      "sha": "83daeb902d8d68a0e08a84d190b43647183b146daf81c31e99be07c10fc6242a",
+      "physical": [
+        "51c00d933afdec2be0da6514403ba02e909db4358317c3b4ae2495af57c197a9",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        3600,
+        "0x1.3333333333333p-3"
+      ],
+      "Q": [
+        30,
+        30,
+        30
+      ],
+      "key": [
+        "51c00d933afdec2be0da6514403ba02e909db4358317c3b4ae2495af57c197a9",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        3600,
+        "0x1.3333333333333p-3",
+        0,
+        600,
+        1
+      ],
+      "bytes_seen": [],
+      "input_seen": [],
+      "configuration_seen": [],
+      "matched": [],
+      "historical_without_P": [],
+      "decision": "new eligible B, N/A-P",
+      "line": 144
+    },
+    {
+      "run": "IVscreen_002_high_imbalance_seed3201_S0_B",
+      "version": "IVscreen",
+      "role": "high_imbalance_seed3201",
+      "seed": 0,
+      "cap": 600,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/IVscreen/matrix.json",
+      "P": null,
+      "sha": "ce60fd4e74ad23174be2d4a08ca6e52c0043cee22f3c9b17153b9e8bbcfdbe42",
+      "physical": [
+        "1bfd46675ce6246c625a836d04c38d86b5e287dce008f2f734b5e8230c75102c",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        3600,
+        "0x1.3333333333333p-3"
+      ],
+      "Q": [
+        30,
+        30,
+        30
+      ],
+      "key": [
+        "1bfd46675ce6246c625a836d04c38d86b5e287dce008f2f734b5e8230c75102c",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        3600,
+        "0x1.3333333333333p-3",
+        0,
+        600,
+        1
+      ],
+      "bytes_seen": [
+        49,
+        50
+      ],
+      "input_seen": [
+        49,
+        50
+      ],
+      "configuration_seen": [
+        49,
+        50
+      ],
+      "matched": [
+        49
+      ],
+      "historical_without_P": [
+        49
+      ],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "IVguard_002_R171-X50-S-C_S0_B",
+      "version": "IVguard",
+      "role": "R171-X50-S-C",
+      "seed": 0,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/IVguard/matrix.json",
+      "P": null,
+      "sha": "36db3e2c649d38312ee23c9281895a28bce0dc06afa38598e261afbd01d012f5",
+      "physical": [
+        "20c6b629e953c71ef153cb7485b5087a3d4e097d5ba49d42c8c0e8eb7b35dcb7",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5100,
+        "0x1.343a3ce650700p-3"
+      ],
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "key": [
+        "20c6b629e953c71ef153cb7485b5087a3d4e097d5ba49d42c8c0e8eb7b35dcb7",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5100,
+        "0x1.343a3ce650700p-3",
+        0,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        132
+      ],
+      "input_seen": [
+        132
+      ],
+      "configuration_seen": [
+        132
+      ],
+      "matched": [
+        132
+      ],
+      "historical_without_P": [],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "IVfollow_002_R171-C50-S-R_S0_B",
+      "version": "IVfollow",
+      "role": "R171-C50-S-R",
+      "seed": 0,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/IVfollow/matrix.json",
+      "P": null,
+      "sha": "1be92eb1af1f650aad5614852a6978b13f5d198707dc86dddd93a05341d8fd8a",
+      "physical": [
+        "4231f9b3d0430c968bd86b02e69f1ae6201e297ef1196175c898f0362864bd2f",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        7500,
+        "0x1.8f7ced9091f98p-4"
+      ],
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "key": [
+        "4231f9b3d0430c968bd86b02e69f1ae6201e297ef1196175c898f0362864bd2f",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        7500,
+        "0x1.8f7ced9091f98p-4",
+        0,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        129
+      ],
+      "input_seen": [
+        129
+      ],
+      "configuration_seen": [
+        129
+      ],
+      "matched": [
+        129
+      ],
+      "historical_without_P": [],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "V_001_R163-X20-S_S0_B",
+      "version": "V",
+      "role": "R163-X20-S",
+      "seed": 0,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/V/matrix.json",
+      "P": "V_003_R163-X20-S_S0_P",
+      "sha": "749674d7000925c032a619ad1b067cbdcaef0b1cdfd3267228b5d9a379b4a0da",
+      "physical": [
+        "256e83c237f7bd871ddd44c7d41902ab2dec75893a5125d6c0d6431adf87dcf7",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5400,
+        "0x1.10572620ae4c4p-3"
+      ],
+      "Q": [
+        30,
+        30
+      ],
+      "key": [
+        "256e83c237f7bd871ddd44c7d41902ab2dec75893a5125d6c0d6431adf87dcf7",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5400,
+        "0x1.10572620ae4c4p-3",
+        0,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        92,
+        100,
+        101,
+        110,
+        116
+      ],
+      "input_seen": [
+        92,
+        100,
+        101,
+        110,
+        116
+      ],
+      "configuration_seen": [
+        92,
+        100,
+        101,
+        110,
+        116
+      ],
+      "matched": [
+        92,
+        110
+      ],
+      "historical_without_P": [
+        110
+      ],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "V_006_R163-B20-B_S0_B",
+      "version": "V",
+      "role": "R163-B20-B",
+      "seed": 0,
+      "cap": 600,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/V/matrix.json",
+      "P": "V_005_R163-B20-B_S0_P",
+      "sha": "1101972093cf4e0cfba3470236876048cb26e7e7b924439c7ade6e65a30a28c4",
+      "physical": [
+        "56f50c46adf9c104b70ba927b78df83c2f8bf5d2abdfcc516f9c9ee9ff864fd1",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        7200,
+        "0x1.a0d58b4ca98d7p-4"
+      ],
+      "Q": [
+        30,
+        30
+      ],
+      "key": [
+        "56f50c46adf9c104b70ba927b78df83c2f8bf5d2abdfcc516f9c9ee9ff864fd1",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        7200,
+        "0x1.a0d58b4ca98d7p-4",
+        0,
+        600,
+        1
+      ],
+      "bytes_seen": [
+        91,
+        98,
+        99,
+        109,
+        115
+      ],
+      "input_seen": [
+        91,
+        98,
+        99,
+        109,
+        115
+      ],
+      "configuration_seen": [
+        91,
+        98,
+        99,
+        109,
+        115
+      ],
+      "matched": [],
+      "historical_without_P": [],
+      "decision": "new eligible B/P",
+      "line": 145
+    },
+    {
+      "run": "V_008_N-B35-S_S0_B",
+      "version": "V",
+      "role": "N-B35-S",
+      "seed": 0,
+      "cap": 2400,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/V/matrix.json",
+      "P": "V_007_N-B35-S_S0_P",
+      "sha": "80c75e509adba393e0f693043de0fff7412d97f92ee295465edaa011bde98c98",
+      "physical": [
+        "7e85e489bd6242e1852ef0ce433e1cba207d052a24e97c08a2eb04a15cdbd852",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        7200,
+        "0x1.3333333333333p-3"
+      ],
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "key": [
+        "7e85e489bd6242e1852ef0ce433e1cba207d052a24e97c08a2eb04a15cdbd852",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        7200,
+        "0x1.3333333333333p-3",
+        0,
+        2400,
+        1
+      ],
+      "bytes_seen": [
+        73,
+        88
+      ],
+      "input_seen": [
+        73,
+        88
+      ],
+      "configuration_seen": [
+        73,
+        88
+      ],
+      "matched": [
+        73
+      ],
+      "historical_without_P": [],
+      "decision": "historical repeat"
+    },
+    {
+      "run": "V_010_R171-B50-S-R_S1_B",
+      "version": "V",
+      "role": "R171-B50-S-R",
+      "seed": 1,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/V/matrix.json",
+      "P": "V_012_R171-B50-S-R_S1_P",
+      "sha": "1106bd064632dd97b714b51a977e62db3bd66a51891a05e1c1aec6e10e6016f7",
+      "physical": [
+        "876752f649f2eed0b55affc1cb10e680cb10d73f52c0baead58f290ad192d307",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        18600,
+        "0x1.57054f1791f72p-5"
+      ],
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "key": [
+        "876752f649f2eed0b55affc1cb10e680cb10d73f52c0baead58f290ad192d307",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        18600,
+        "0x1.57054f1791f72p-5",
+        1,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        131
+      ],
+      "input_seen": [
+        131
+      ],
+      "configuration_seen": [
+        131
+      ],
+      "matched": [],
+      "historical_without_P": [],
+      "decision": "new eligible B/P",
+      "line": 146
+    },
+    {
+      "run": "V_013_X-20-S_S2_B",
+      "version": "V",
+      "role": "X-20-S",
+      "seed": 2,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/V/matrix.json",
+      "P": "V_015_X-20-S_S2_P",
+      "sha": "ed520ce851838681ff94ab1a4b982d67f49a16cc9e063435984c3f8c2d43d77f",
+      "physical": [
+        "ab15d2a0f4adabfc3760ffcf611bff79e827311dc2ccde03926d814f19e6d456",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5400,
+        "0x1.3333333333333p-3"
+      ],
+      "Q": [
+        30,
+        30
+      ],
+      "key": [
+        "ab15d2a0f4adabfc3760ffcf611bff79e827311dc2ccde03926d814f19e6d456",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5400,
+        "0x1.3333333333333p-3",
+        2,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        63,
+        64
+      ],
+      "input_seen": [
+        63,
+        64
+      ],
+      "configuration_seen": [
+        63,
+        64
+      ],
+      "matched": [],
+      "historical_without_P": [],
+      "decision": "new eligible B/P",
+      "line": 147
+    },
+    {
+      "run": "V_018_R171-X50-S-C_S2_B",
+      "version": "V",
+      "role": "R171-X50-S-C",
+      "seed": 2,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/V/matrix.json",
+      "P": "V_017_R171-X50-S-C_S2_P",
+      "sha": "36db3e2c649d38312ee23c9281895a28bce0dc06afa38598e261afbd01d012f5",
+      "physical": [
+        "20c6b629e953c71ef153cb7485b5087a3d4e097d5ba49d42c8c0e8eb7b35dcb7",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5100,
+        "0x1.343a3ce650700p-3"
+      ],
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "key": [
+        "20c6b629e953c71ef153cb7485b5087a3d4e097d5ba49d42c8c0e8eb7b35dcb7",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        5100,
+        "0x1.343a3ce650700p-3",
+        2,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        132
+      ],
+      "input_seen": [
+        132
+      ],
+      "configuration_seen": [
+        132
+      ],
+      "matched": [],
+      "historical_without_P": [],
+      "decision": "new eligible B/P",
+      "line": 148
+    },
+    {
+      "run": "V_020_R171-C50-S-R_S2_B",
+      "version": "V",
+      "role": "R171-C50-S-R",
+      "seed": 2,
+      "cap": 1200,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/V/matrix.json",
+      "P": "V_019_R171-C50-S-R_S2_P",
+      "sha": "1be92eb1af1f650aad5614852a6978b13f5d198707dc86dddd93a05341d8fd8a",
+      "physical": [
+        "4231f9b3d0430c968bd86b02e69f1ae6201e297ef1196175c898f0362864bd2f",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        7500,
+        "0x1.8f7ced9091f98p-4"
+      ],
+      "Q": [
+        20,
+        25,
+        30
+      ],
+      "key": [
+        "4231f9b3d0430c968bd86b02e69f1ae6201e297ef1196175c898f0362864bd2f",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        7500,
+        "0x1.8f7ced9091f98p-4",
+        2,
+        1200,
+        1
+      ],
+      "bytes_seen": [
+        129
+      ],
+      "input_seen": [
+        129
+      ],
+      "configuration_seen": [
+        129
+      ],
+      "matched": [],
+      "historical_without_P": [],
+      "decision": "new eligible B/P",
+      "line": 149
+    },
+    {
+      "run": "VI_001_moderate_seed3301_S0_B",
+      "version": "VI",
+      "role": "moderate_seed3301",
+      "seed": 0,
+      "cap": 600,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/VI/matrix.json",
+      "P": null,
+      "sha": "83daeb902d8d68a0e08a84d190b43647183b146daf81c31e99be07c10fc6242a",
+      "physical": [
+        "51c00d933afdec2be0da6514403ba02e909db4358317c3b4ae2495af57c197a9",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        3600,
+        "0x1.3333333333333p-3"
+      ],
+      "Q": [
+        30,
+        30,
+        30
+      ],
+      "key": [
+        "51c00d933afdec2be0da6514403ba02e909db4358317c3b4ae2495af57c197a9",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        3600,
+        "0x1.3333333333333p-3",
+        0,
+        600,
+        1
+      ],
+      "bytes_seen": [],
+      "input_seen": [],
+      "configuration_seen": [],
+      "matched": [],
+      "historical_without_P": [],
+      "decision": "repeat within round",
+      "first": "IVscreen_001_moderate_seed3301_S0_B"
+    },
+    {
+      "run": "VI_004_high_imbalance_seed3201_S0_B",
+      "version": "VI",
+      "role": "high_imbalance_seed3201",
+      "seed": 0,
+      "cap": 600,
+      "matrix": "https://github.com/yifanXovo/TailoredExact/blob/a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1/results/unified_exact_round175/VI/matrix.json",
+      "P": null,
+      "sha": "ce60fd4e74ad23174be2d4a08ca6e52c0043cee22f3c9b17153b9e8bbcfdbe42",
+      "physical": [
+        "1bfd46675ce6246c625a836d04c38d86b5e287dce008f2f734b5e8230c75102c",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        3600,
+        "0x1.3333333333333p-3"
+      ],
+      "Q": [
+        30,
+        30,
+        30
+      ],
+      "key": [
+        "1bfd46675ce6246c625a836d04c38d86b5e287dce008f2f734b5e8230c75102c",
+        60,
+        60,
+        "0x1.8000000000000p+0",
+        3600,
+        "0x1.3333333333333p-3",
+        0,
+        600,
+        1
+      ],
+      "bytes_seen": [
+        49,
+        50
+      ],
+      "input_seen": [
+        49,
+        50
+      ],
+      "configuration_seen": [
+        49,
+        50
+      ],
+      "matched": [
+        49
+      ],
+      "historical_without_P": [
+        49
+      ],
+      "decision": "historical repeat"
+    }
+  ]
+}

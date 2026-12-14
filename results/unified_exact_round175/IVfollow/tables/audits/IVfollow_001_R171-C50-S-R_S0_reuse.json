@@ -1,0 +1,2539 @@
+{
+  "row": {
+    "position": 1,
+    "block": 15,
+    "role": "R171-C50-S-R",
+    "seed": 0,
+    "arm": "reuse",
+    "run": "IVfollow_001_R171-C50-S-R_S0_reuse",
+    "cap": 1200,
+    "state": "OPEN",
+    "U": 0.5411649199367212,
+    "L": 0.3553897650640926,
+    "signed_gap": 0.18577515487262863,
+    "abs_gap": 0.18577515487262863,
+    "rel_gap": 0.3432875044715601,
+    "cert_s": null,
+    "process_s": 1194.0756296003237,
+    "cpp_exit_s": 1194.0373523,
+    "Work": 3896.104928725384,
+    "nodes": 415,
+    "LP": 3,
+    "MIP": 2,
+    "LP_s": 21.013999700546265,
+    "MIP_s": 1165.4730002880096,
+    "root_LP": 0.1877365771584772,
+    "H_s": 0.9168685,
+    "H_verification_s": 3e-06,
+    "H_total_s": 0.9223895,
+    "H_F": 0.5651743435144083,
+    "start_mapping_s": 0.0507923,
+    "starts": 2,
+    "model_build_s": 4.949652,
+    "model_read_s": 0.4873782,
+    "models": 6,
+    "invalidations": 3,
+    "accepted_splits": 0,
+    "retained_with_gain": 1,
+    "registered": 0,
+    "credit_switch": 0,
+    "credit_same": 0,
+    "peak_schedulable": 1,
+    "final_cover_leaves": 1,
+    "child_target_requests": 1,
+    "real_crossings": 1,
+    "shadow_crossings": 0,
+    "target_unreached": 0,
+    "target_waiting_at_exit": 0,
+    "completed_child_termination_requests": 1,
+    "max_request_to_qualified_return_s": 0.018293299999996293,
+    "child_requeues": 1,
+    "next_requests": 0,
+    "next_unreached_deadline": 0,
+    "source_qualified": true,
+    "cpp_raw_status": "round31_c6_external_gini_tree_time_limit",
+    "cpp_summary_preset": "research-round99-ensc-discrete-structure-m-binary",
+    "true_G": 0.2834805537526649,
+    "true_P": 2.6420697593465357,
+    "stage": "IV",
+    "version": "IVfollow",
+    "input_sha": "1be92eb1af1f650aad5614852a6978b13f5d198707dc86dddd93a05341d8fd8a",
+    "T": 7500,
+    "Q": [
+      20,
+      25,
+      30
+    ],
+    "lambda_decimal17": "0.097531249987808599",
+    "source": "bbc0efbe015b82866835f81ba8eaf5cd452c841f",
+    "PE": "a150905606c6ce0e4053777a7cfcd08b2b996dc13b2be08a4617c82631331d8e",
+    "DLL": "9b5fccef82043cc9a0f052d31fa9c12b6d59cec999ad0cc19ca1b68ed6d18a88",
+    "physical_qualified": true,
+    "independent_zero": false,
+    "performance_eligible": true,
+    "basis": "qualified_complete_cover",
+    "return_loads": [
+      0,
+      0,
+      0
+    ],
+    "max_duration": 7489.583025545624,
+    "native_start_acceptances": 2,
+    "last_verified_improvement_s": 976.972205,
+    "invocation_sha": "cacff64e41bdeba72416eac1434a01e64d24cb9ac311a9854bec1328da5401ee",
+    "completion_sha": "d5c1da8eb4426c50fab8981c5c289e340c8decbe73d8807858b151585a53cfdc",
+    "result_sha": "f8ce62b472fb661e824e84e59579fd6d9400c64824ed13098be6fde9dd138cc5",
+    "fleet_sha": "f811f1142fbdf665a9ce47be35a31913808fa1c4388e9cf0cbe92a31c8832949",
+    "peak_gb": 0.414585842,
+    "verify_s": 8.96220889966935,
+    "tail_s": 217.1034246003237
+  },
+  "H": {
+    "F": 0.5651743435144083,
+    "G": 0.28296831428856084,
+    "P": 2.8934934112002373,
+    "seed": 20260626,
+    "fleet": "61d26e1aa3defee632c5dd462c9dea1fb87c2f09c0b5ca56d86bcc0b1fb283f2",
+    "orders": "2ca38bc112471ee68375e8fc0e7e72f391793ae6eb4dc10cdb34bdbc52b5c061",
+    "seeds": 25,
+    "trace_sha": "92f8b8b54c7d657e6c0cb474b4f24f9c1e2672d1fb193f9f9488561635522fdd",
+    "decoded": 1181,
+    "work": 158769,
+    "H_s": 0.9168685,
+    "own_verification_s": 3e-06,
+    "initialization_s": 0.9223895
+  },
+  "physical_final": {
+    "G": 0.2834805537526649,
+    "P": 2.6420697593465357,
+    "F": 0.5411649199367212,
+    "Y": [
+      50000,
+      25,
+      15,
+      2,
+      3,
+      8,
+      13,
+      10,
+      18,
+      2,
+      12,
+      11,
+      9,
+      16,
+      27,
+      5,
+      8,
+      19,
+      18,
+      17,
+      16,
+      10,
+      20,
+      12,
+      14,
+      3,
+      2,
+      3,
+      4,
+      11,
+      21,
+      12,
+      14,
+      3,
+      3,
+      10,
+      11,
+      8,
+      10,
+      14,
+      1,
+      10,
+      18,
+      29,
+      20,
+      14,
+      3,
+      6,
+      9,
+      16,
+      32
+    ],
+    "maximum_duration": 7489.583025545624,
+    "pickups": [
+      36,
+      36,
+      32
+    ],
+    "return_loads": [
+      0,
+      0,
+      0
+    ],
+    "routes": [
+      {
+        "vehicle": 0,
+        "nodes": [
+          0,
+          18,
+          37,
+          16,
+          49,
+          1,
+          45,
+          30,
+          43,
+          0
+        ],
+        "operations": [
+          {
+            "station": 18,
+            "pickup": 9,
+            "drop": 0
+          },
+          {
+            "station": 37,
+            "pickup": 0,
+            "drop": 4
+          },
+          {
+            "station": 16,
+            "pickup": 0,
+            "drop": 5
+          },
+          {
+            "station": 49,
+            "pickup": 2,
+            "drop": 0
+          },
+          {
+            "station": 1,
+            "pickup": 15,
+            "drop": 0
+          },
+          {
+            "station": 45,
+            "pickup": 0,
+            "drop": 7
+          },
+          {
+            "station": 30,
+            "pickup": 10,
+            "drop": 0
+          },
+          {
+            "station": 43,
+            "pickup": 0,
+            "drop": 20
+          }
+        ]
+      },
+      {
+        "vehicle": 1,
+        "nodes": [
+          0,
+          13,
+          50,
+          17,
+          8,
+          44,
+          35,
+          21,
+          12,
+          0
+        ],
+        "operations": [
+          {
+            "station": 13,
+            "pickup": 2,
+            "drop": 0
+          },
+          {
+            "station": 50,
+            "pickup": 15,
+            "drop": 0
+          },
+          {
+            "station": 17,
+            "pickup": 7,
+            "drop": 0
+          },
+          {
+            "station": 8,
+            "pickup": 0,
+            "drop": 14
+          },
+          {
+            "station": 44,
+            "pickup": 12,
+            "drop": 0
+          },
+          {
+            "station": 35,
+            "pickup": 0,
+            "drop": 7
+          },
+          {
+            "station": 21,
+            "pickup": 0,
+            "drop": 8
+          },
+          {
+            "station": 12,
+            "pickup": 0,
+            "drop": 7
+          }
+        ]
+      },
+      {
+        "vehicle": 2,
+        "nodes": [
+          0,
+          31,
+          11,
+          23,
+          41,
+          7,
+          48,
+          15,
+          36,
+          10,
+          38,
+          29,
+          5,
+          0
+        ],
+        "operations": [
+          {
+            "station": 31,
+            "pickup": 5,
+            "drop": 0
+          },
+          {
+            "station": 11,
+            "pickup": 3,
+            "drop": 0
+          },
+          {
+            "station": 23,
+            "pickup": 0,
+            "drop": 8
+          },
+          {
+            "station": 41,
+            "pickup": 6,
+            "drop": 0
+          },
+          {
+            "station": 7,
+            "pickup": 0,
+            "drop": 6
+          },
+          {
+            "station": 48,
+            "pickup": 4,
+            "drop": 0
+          },
+          {
+            "station": 15,
+            "pickup": 0,
+            "drop": 4
+          },
+          {
+            "station": 36,
+            "pickup": 5,
+            "drop": 0
+          },
+          {
+            "station": 10,
+            "pickup": 5,
+            "drop": 0
+          },
+          {
+            "station": 38,
+            "pickup": 0,
+            "drop": 7
+          },
+          {
+            "station": 29,
+            "pickup": 4,
+            "drop": 0
+          },
+          {
+            "station": 5,
+            "pickup": 0,
+            "drop": 7
+          }
+        ]
+      }
+    ],
+    "complete_fleet_vehicles": 3,
+    "empty_vehicles_added": 0
+  },
+  "calls": [
+    {
+      "event": "request",
+      "process_s": 1.760761,
+      "leaf": "L0",
+      "epoch": 0,
+      "U": 0.5651743435144083,
+      "cutoff": 0.5651743435144083,
+      "lo": 0,
+      "hi": 0.5651743435144083,
+      "kind": "LP",
+      "target": null,
+      "model_sha": "15097c8452ec1f49b681c5540aea34216746e056d0daa1b4bba7e3241aa5c7f5",
+      "model_file": "L0_epoch_0_generation_1.lp",
+      "log": "L0_lp.gurobi.log",
+      "next_used": 0,
+      "selected_b": 0,
+      "other_min": null,
+      "strict_higher": null,
+      "eligible_next": null,
+      "complete_L": 0,
+      "scheduler_L": 0,
+      "leaves": [
+        {
+          "id": "L0",
+          "lo": 0,
+          "hi": 0.5651743435144083,
+          "b": 0,
+          "c": 0.5651743435144083,
+          "status": "open"
+        }
+      ],
+      "call": 1,
+      "attempted": 1,
+      "status": "OPTIMAL",
+      "rc": 0,
+      "reason": "none",
+      "ObjBoundC": 0.1877365771584772,
+      "lp_obj": 0.1877365771584772,
+      "qualified_return": 0.1877365771584772,
+      "verified_return_U": null,
+      "sec": 9.41599988937378,
+      "Work": 36.42495892860664,
+      "nodes": 0,
+      "target_seen": 0,
+      "termination_requested": 0,
+      "reused_model": 0,
+      "retention": "round29_same_leaf_model_retained_no_basis_claim",
+      "model_build_s": 0,
+      "model_read_s": 0.1222427,
+      "start_s": 0,
+      "start": "not_requested",
+      "start_submitted": 0,
+      "start_obj": 0,
+      "start_readback": 0,
+      "rows_valid": 0,
+      "objective_valid": 0,
+      "launch_s": 1.760761,
+      "optimize_return_s": 11.3334711,
+      "native_quality_s": 11.3597709,
+      "qualified_return_s": 11.3602028,
+      "sol_count": 1,
+      "settings": {
+        "read_return_code": 0,
+        "Threads": 1,
+        "Seed": 0,
+        "Presolve": -1,
+        "MIPFocus": 0,
+        "Cuts": -1,
+        "MIPGap": 0,
+        "MIPGapAbs": 0,
+        "FeasibilityTol": 1e-06,
+        "IntFeasTol": 1e-05,
+        "OptimalityTol": 1e-06,
+        "expected": {
+          "Threads": 1,
+          "Seed": 0,
+          "Presolve": -1,
+          "MIPFocus": 0,
+          "Cuts": -1,
+          "MIPGap": 0,
+          "MIPGapAbs": 0,
+          "FeasibilityTol": 1e-06,
+          "IntFeasTol": 1e-05,
+          "OptimalityTol": 1e-06
+        },
+        "qualification_reason": ""
+      },
+      "model": {
+        "rows": 47681,
+        "columns": 20381,
+        "AB_rows": 100,
+        "scope": {
+          "saved_G_lower": 0,
+          "saved_G_upper": 0.5651743435144083,
+          "saved_objective_cutoff": 0.5651743435144083,
+          "true_G_cap_floor_checked": true,
+          "metadata_scope_is_actual_model_scope": true
+        }
+      },
+      "Start": null,
+      "supported_regional_floor": 0.1877365771584772,
+      "native_log_section": 1,
+      "native_fingerprints": [
+        "0xef5d4986"
+      ],
+      "optimal_lp_native_log_objective": 0.1877365772,
+      "paid_local_journal_sequence": 6,
+      "native_log_reuse_messages": [],
+      "native_start_messages": [],
+      "start_accepted": false,
+      "quality": {
+        "schema": 1,
+        "sequence": 5,
+        "kind": "native_quality",
+        "call": 1,
+        "native_status": 2,
+        "native_status_read_return_code": 0,
+        "optimize_return_code": 0,
+        "solution_count_read_return_code": 0,
+        "solution_count": 1,
+        "ObjVal": null,
+        "ObjBoundC": null,
+        "ConstrVio": null,
+        "BoundVio": null,
+        "IntVio": null,
+        "DualVio": null,
+        "t": 11.3597709
+      },
+      "optimize_s": 1.9172177,
+      "model_shape": [
+        47681,
+        20381,
+        393672
+      ],
+      "presolved_shape": [
+        39970,
+        20130,
+        364684
+      ],
+      "root_relaxation_s": null,
+      "presolve_s": 0.2,
+      "reported_peak_GB": null,
+      "memory_gb": 0.131152152,
+      "integer_domain_restored": "1",
+      "basis_reuse_status": "not_submitted_domain_transition_model_object_only"
+    },
+    {
+      "event": "request",
+      "process_s": 12.1823894,
+      "leaf": "L0.0",
+      "epoch": 0,
+      "U": 0.5651743435144083,
+      "cutoff": 0.5651743435144083,
+      "lo": 0,
+      "hi": 0.28258717175720416,
+      "kind": "LP",
+      "target": null,
+      "model_sha": "ae372d6994ef5ddd5222a540c80b2e10c2a99effd64529b77ea0df126e229b11",
+      "model_file": "L0.0_epoch_0_generation_2.lp",
+      "log": "L0.0_lp.gurobi.log",
+      "next_used": 0,
+      "selected_b": null,
+      "other_min": 0.1877365771584772,
+      "strict_higher": null,
+      "eligible_next": null,
+      "complete_L": 0.1877365771584772,
+      "scheduler_L": 0.1877365771584772,
+      "leaves": [
+        {
+          "id": "L0",
+          "lo": 0,
+          "hi": 0.5651743435144083,
+          "b": 0.1877365771584772,
+          "c": 0.5651743435144083,
+          "status": "open"
+        }
+      ],
+      "call": 2,
+      "attempted": 1,
+      "status": "OPTIMAL",
+      "rc": 0,
+      "reason": "none",
+      "ObjBoundC": 0.18843978559724636,
+      "lp_obj": 0.18843978559724636,
+      "qualified_return": 0.18843978559724636,
+      "verified_return_U": null,
+      "sec": 6.885999917984009,
+      "Work": 26.325653140106056,
+      "nodes": 0,
+      "target_seen": 0,
+      "termination_requested": 0,
+      "reused_model": 0,
+      "retention": "round29_same_leaf_model_retained_no_basis_claim",
+      "model_build_s": 0,
+      "model_read_s": 0.1219431,
+      "start_s": 0,
+      "start": "not_requested",
+      "start_submitted": 0,
+      "start_obj": 0,
+      "start_readback": 0,
+      "rows_valid": 0,
+      "objective_valid": 0,
+      "launch_s": 12.1823894,
+      "optimize_return_s": 19.2245631,
+      "native_quality_s": 19.2417037,
+      "qualified_return_s": 19.2422965,
+      "sol_count": 1,
+      "settings": {
+        "read_return_code": 0,
+        "Threads": 1,
+        "Seed": 0,
+        "Presolve": -1,
+        "MIPFocus": 0,
+        "Cuts": -1,
+        "MIPGap": 0,
+        "MIPGapAbs": 0,
+        "FeasibilityTol": 1e-06,
+        "IntFeasTol": 1e-05,
+        "OptimalityTol": 1e-06,
+        "expected": {
+          "Threads": 1,
+          "Seed": 0,
+          "Presolve": -1,
+          "MIPFocus": 0,
+          "Cuts": -1,
+          "MIPGap": 0,
+          "MIPGapAbs": 0,
+          "FeasibilityTol": 1e-06,
+          "IntFeasTol": 1e-05,
+          "OptimalityTol": 1e-06
+        },
+        "qualification_reason": ""
+      },
+      "model": {
+        "rows": 47681,
+        "columns": 20381,
+        "AB_rows": 100,
+        "scope": {
+          "saved_G_lower": 0,
+          "saved_G_upper": 0.28258717175720416,
+          "saved_objective_cutoff": 0.5651743435144083,
+          "true_G_cap_floor_checked": true,
+          "metadata_scope_is_actual_model_scope": true
+        }
+      },
+      "Start": null,
+      "supported_regional_floor": 0.18843978559724636,
+      "native_log_section": 1,
+      "native_fingerprints": [
+        "0xd349366e"
+      ],
+      "optimal_lp_native_log_objective": 0.1884397856,
+      "paid_local_journal_sequence": 10,
+      "native_log_reuse_messages": [],
+      "native_start_messages": [],
+      "start_accepted": false,
+      "quality": {
+        "schema": 1,
+        "sequence": 9,
+        "kind": "native_quality",
+        "call": 2,
+        "native_status": 2,
+        "native_status_read_return_code": 0,
+        "optimize_return_code": 0,
+        "solution_count_read_return_code": 0,
+        "solution_count": 1,
+        "ObjVal": null,
+        "ObjBoundC": null,
+        "ConstrVio": null,
+        "BoundVio": null,
+        "IntVio": null,
+        "DualVio": null,
+        "t": 19.2417037
+      },
+      "optimize_s": 12.3379704,
+      "model_shape": [
+        47681,
+        20381,
+        393672
+      ],
+      "presolved_shape": [
+        40113,
+        20130,
+        371834
+      ],
+      "root_relaxation_s": null,
+      "presolve_s": 0.2,
+      "reported_peak_GB": null,
+      "memory_gb": 0.140498933,
+      "integer_domain_restored": "1",
+      "basis_reuse_status": "not_submitted_domain_transition_model_object_only"
+    },
+    {
+      "event": "request",
+      "process_s": 20.0681868,
+      "leaf": "L0.1",
+      "epoch": 0,
+      "U": 0.5651743435144083,
+      "cutoff": 0.5651743435144083,
+      "lo": 0.28258717175720416,
+      "hi": 0.5651743435144083,
+      "kind": "LP",
+      "target": null,
+      "model_sha": "e336eac0cb540d87651c65cceb0e1f0e80d68a143bd1c6551398ab6c338abafe",
+      "model_file": "L0.1_epoch_0_generation_3.lp",
+      "log": "L0.1_lp.gurobi.log",
+      "next_used": 0,
+      "selected_b": null,
+      "other_min": 0.1877365771584772,
+      "strict_higher": null,
+      "eligible_next": null,
+      "complete_L": 0.1877365771584772,
+      "scheduler_L": 0.1877365771584772,
+      "leaves": [
+        {
+          "id": "L0",
+          "lo": 0,
+          "hi": 0.5651743435144083,
+          "b": 0.1877365771584772,
+          "c": 0.5651743435144083,
+          "status": "open"
+        }
+      ],
+      "call": 3,
+      "attempted": 1,
+      "status": "OPTIMAL",
+      "rc": 0,
+      "reason": "none",
+      "ObjBoundC": 0.3960135042710513,
+      "lp_obj": 0.3960135042710513,
+      "qualified_return": 0.3960135042710513,
+      "verified_return_U": null,
+      "sec": 4.711999893188477,
+      "Work": 18.700818304270392,
+      "nodes": 0,
+      "target_seen": 0,
+      "termination_requested": 0,
+      "reused_model": 0,
+      "retention": "round29_same_leaf_model_retained_no_basis_claim",
+      "model_build_s": 0,
+      "model_read_s": 0.1214652,
+      "start_s": 0,
+      "start": "not_requested",
+      "start_submitted": 0,
+      "start_obj": 0,
+      "start_readback": 0,
+      "rows_valid": 0,
+      "objective_valid": 0,
+      "launch_s": 20.0681868,
+      "optimize_return_s": 24.9362857,
+      "native_quality_s": 24.9534856,
+      "qualified_return_s": 24.953973,
+      "sol_count": 1,
+      "settings": {
+        "read_return_code": 0,
+        "Threads": 1,
+        "Seed": 0,
+        "Presolve": -1,
+        "MIPFocus": 0,
+        "Cuts": -1,
+        "MIPGap": 0,
+        "MIPGapAbs": 0,
+        "FeasibilityTol": 1e-06,
+        "IntFeasTol": 1e-05,
+        "OptimalityTol": 1e-06,
+        "expected": {
+          "Threads": 1,
+          "Seed": 0,
+          "Presolve": -1,
+          "MIPFocus": 0,
+          "Cuts": -1,
+          "MIPGap": 0,
+          "MIPGapAbs": 0,
+          "FeasibilityTol": 1e-06,
+          "IntFeasTol": 1e-05,
+          "OptimalityTol": 1e-06
+        },
+        "qualification_reason": ""
+      },
+      "model": {
+        "rows": 47681,
+        "columns": 20381,
+        "AB_rows": 100,
+        "scope": {
+          "saved_G_lower": 0.28258717175720416,
+          "saved_G_upper": 0.5651743435144083,
+          "saved_objective_cutoff": 0.5651743435144083,
+          "true_G_cap_floor_checked": true,
+          "metadata_scope_is_actual_model_scope": true
+        }
+      },
+      "Start": null,
+      "supported_regional_floor": 0.3960135042710513,
+      "native_log_section": 1,
+      "native_fingerprints": [
+        "0x150fb360"
+      ],
+      "optimal_lp_native_log_objective": 0.3960135043,
+      "paid_local_journal_sequence": 14,
+      "native_log_reuse_messages": [],
+      "native_start_messages": [],
+      "start_accepted": false,
+      "quality": {
+        "schema": 1,
+        "sequence": 13,
+        "kind": "native_quality",
+        "call": 3,
+        "native_status": 2,
+        "native_status_read_return_code": 0,
+        "optimize_return_code": 0,
+        "solution_count_read_return_code": 0,
+        "solution_count": 1,
+        "ObjVal": null,
+        "ObjBoundC": null,
+        "ConstrVio": null,
+        "BoundVio": null,
+        "IntVio": null,
+        "DualVio": null,
+        "t": 24.9534856
+      },
+      "optimize_s": 20.223638,
+      "model_shape": [
+        47681,
+        20381,
+        395098
+      ],
+      "presolved_shape": [
+        41347,
+        20130,
+        368811
+      ],
+      "root_relaxation_s": null,
+      "presolve_s": 0.2,
+      "reported_peak_GB": null,
+      "memory_gb": 0.149991252,
+      "integer_domain_restored": "1",
+      "basis_reuse_status": "not_submitted_domain_transition_model_object_only"
+    },
+    {
+      "event": "request",
+      "process_s": 24.9554947,
+      "leaf": "L0",
+      "epoch": 0,
+      "U": 0.5651743435144083,
+      "cutoff": 0.5651743435144083,
+      "lo": 0,
+      "hi": 0.5651743435144083,
+      "kind": "target",
+      "target": 0.18843978559724636,
+      "model_sha": "15097c8452ec1f49b681c5540aea34216746e056d0daa1b4bba7e3241aa5c7f5",
+      "model_file": "L0_epoch_0_generation_1.lp",
+      "log": "L0_c6_1_child_disjunction_target_mip.gurobi.log",
+      "next_used": 0,
+      "selected_b": 0.1877365771584772,
+      "other_min": null,
+      "strict_higher": null,
+      "eligible_next": null,
+      "complete_L": 0.1877365771584772,
+      "scheduler_L": 0.1877365771584772,
+      "leaves": [
+        {
+          "id": "L0",
+          "lo": 0,
+          "hi": 0.5651743435144083,
+          "b": 0.1877365771584772,
+          "c": 0.5651743435144083,
+          "status": "open"
+        }
+      ],
+      "call": 4,
+      "attempted": 1,
+      "status": "INTERRUPTED",
+      "rc": 0,
+      "reason": "none",
+      "ObjBoundC": 0.32479481066441485,
+      "lp_obj": null,
+      "qualified_return": 0.32479481066441485,
+      "verified_return_U": 0.549494176211446,
+      "sec": 19.686000108718872,
+      "Work": 54.34652692377163,
+      "nodes": 1,
+      "target_seen": 1,
+      "termination_requested": 1,
+      "reused_model": 1,
+      "retention": "round29_same_leaf_model_retained_no_basis_claim",
+      "model_build_s": 0,
+      "model_read_s": 0,
+      "start_s": 0.0253335,
+      "start": "accepted_by_native_log",
+      "start_submitted": 1,
+      "start_obj": 0.5651743435144083,
+      "start_readback": 1,
+      "rows_valid": 1,
+      "objective_valid": 1,
+      "launch_s": 24.9554947,
+      "optimize_return_s": 44.7016282,
+      "native_quality_s": 44.7109359,
+      "qualified_return_s": 44.7111616,
+      "sol_count": 4,
+      "settings": {
+        "read_return_code": 0,
+        "Threads": 1,
+        "Seed": 0,
+        "Presolve": -1,
+        "MIPFocus": 0,
+        "Cuts": -1,
+        "MIPGap": 0,
+        "MIPGapAbs": 0,
+        "FeasibilityTol": 1e-06,
+        "IntFeasTol": 1e-05,
+        "OptimalityTol": 1e-06,
+        "expected": {
+          "Threads": 1,
+          "Seed": 0,
+          "Presolve": -1,
+          "MIPFocus": 0,
+          "Cuts": -1,
+          "MIPGap": 0,
+          "MIPGapAbs": 0,
+          "FeasibilityTol": 1e-06,
+          "IntFeasTol": 1e-05,
+          "OptimalityTol": 1e-06
+        },
+        "qualification_reason": ""
+      },
+      "model": {
+        "rows": 47681,
+        "columns": 20381,
+        "AB_rows": 100,
+        "scope": {
+          "saved_G_lower": 0,
+          "saved_G_upper": 0.5651743435144083,
+          "saved_objective_cutoff": 0.5651743435144083,
+          "true_G_cap_floor_checked": true,
+          "metadata_scope_is_actual_model_scope": true
+        }
+      },
+      "Start": {
+        "source": "round68_existing_0",
+        "submitted": true,
+        "status": "accepted_by_native_log",
+        "row_count": 47681,
+        "objective": 0.5651743435144083,
+        "retained_model": true,
+        "readback": true,
+        "exact_vector_seen": true,
+        "vector": "cb7d4e45bcde437aac5632ce603d4589bc6f06e3d6cb336f1cde79bd2b0adf13",
+        "max_residual": 1.1554646128786317e-12
+      },
+      "supported_regional_floor": 0.32479481066441485,
+      "native_log_section": 1,
+      "native_fingerprints": [
+        "0x17647f23"
+      ],
+      "native_log_reuse_messages": [],
+      "native_start_messages": [
+        "Loaded user MIP start with objective 0.565174"
+      ],
+      "start_accepted": true,
+      "quality": {
+        "schema": 1,
+        "sequence": 24,
+        "kind": "native_quality",
+        "call": 4,
+        "native_status": 11,
+        "native_status_read_return_code": 0,
+        "optimize_return_code": 0,
+        "solution_count_read_return_code": 0,
+        "solution_count": 4,
+        "ObjVal": 0.5494941762114448,
+        "ObjBoundC": 0.32479481066441485,
+        "ConstrVio": 3.069544618483633e-12,
+        "BoundVio": 0,
+        "IntVio": 0,
+        "DualVio": null,
+        "t": 44.7109359
+      },
+      "optimize_s": 25.0147867,
+      "model_shape": [
+        47681,
+        20381,
+        393672
+      ],
+      "presolved_shape": [
+        39837,
+        20339,
+        451442
+      ],
+      "root_relaxation_s": 5.97,
+      "presolve_s": 0.58,
+      "reported_peak_GB": null,
+      "memory_gb": 0.25401778,
+      "integer_domain_restored": "0",
+      "basis_reuse_status": "not_requested"
+    },
+    {
+      "event": "request",
+      "process_s": 48.0405649,
+      "leaf": "L0",
+      "epoch": 1,
+      "U": 0.549494176211446,
+      "cutoff": 0.549494176211446,
+      "lo": 0,
+      "hi": 0.5651743435144083,
+      "kind": "terminal",
+      "target": null,
+      "model_sha": "fb82a5502594bbcb888266d8574ce78dac0354bc6b17694bc8ad7d9f69a33cf5",
+      "model_file": "L0_epoch_1_generation_4.lp",
+      "log": "L0_terminal_mip.gurobi.log",
+      "next_used": 0,
+      "selected_b": 0.32479481066441485,
+      "other_min": null,
+      "strict_higher": null,
+      "eligible_next": null,
+      "complete_L": 0.32479481066441485,
+      "scheduler_L": 0.32479481066441485,
+      "leaves": [
+        {
+          "id": "L0",
+          "lo": 0,
+          "hi": 0.5651743435144083,
+          "b": 0.32479481066441485,
+          "c": 0.549494176211446,
+          "status": "open"
+        }
+      ],
+      "call": 5,
+      "attempted": 1,
+      "status": "TIME_LIMIT",
+      "rc": 0,
+      "reason": "none",
+      "ObjBoundC": 0.3553897650640926,
+      "lp_obj": null,
+      "qualified_return": 0.3553897650640926,
+      "verified_return_U": 0.5411649199367208,
+      "sec": 1145.7870001792908,
+      "Work": 3760.3069714286294,
+      "nodes": 414,
+      "target_seen": 0,
+      "termination_requested": 0,
+      "reused_model": 0,
+      "retention": "paper_fresh_event_model",
+      "model_build_s": 0,
+      "model_read_s": 0.1217272,
+      "start_s": 0.0254588,
+      "start": "accepted_by_native_log",
+      "start_submitted": 1,
+      "start_obj": 0.549494176211446,
+      "start_readback": 1,
+      "rows_valid": 1,
+      "objective_valid": 1,
+      "launch_s": 48.0405649,
+      "optimize_return_s": 1194.0090717,
+      "native_quality_s": 1194.0187727,
+      "qualified_return_s": 1194.0309277,
+      "sol_count": 8,
+      "settings": {
+        "read_return_code": 0,
+        "Threads": 1,
+        "Seed": 0,
+        "Presolve": -1,
+        "MIPFocus": 0,
+        "Cuts": -1,
+        "MIPGap": 0,
+        "MIPGapAbs": 0,
+        "FeasibilityTol": 1e-06,
+        "IntFeasTol": 1e-05,
+        "OptimalityTol": 1e-06,
+        "expected": {
+          "Threads": 1,
+          "Seed": 0,
+          "Presolve": -1,
+          "MIPFocus": 0,
+          "Cuts": -1,
+          "MIPGap": 0,
+          "MIPGapAbs": 0,
+          "FeasibilityTol": 1e-06,
+          "IntFeasTol": 1e-05,
+          "OptimalityTol": 1e-06
+        },
+        "qualification_reason": ""
+      },
+      "model": {
+        "rows": 47681,
+        "columns": 20381,
+        "AB_rows": 100,
+        "scope": {
+          "saved_G_lower": 0,
+          "saved_G_upper": 0.5651743435144083,
+          "saved_objective_cutoff": 0.549494176211446,
+          "true_G_cap_floor_checked": true,
+          "metadata_scope_is_actual_model_scope": true
+        }
+      },
+      "Start": {
+        "source": "round68_existing_1",
+        "submitted": true,
+        "status": "accepted_by_native_log",
+        "row_count": 47681,
+        "objective": 0.549494176211446,
+        "retained_model": false,
+        "readback": true,
+        "exact_vector_seen": true,
+        "vector": "dd772e4a4c3a938afea19a9b55e6b2f3140fb75962573a1a6b264608cb3a575b",
+        "max_residual": 1.3724021918903873e-12
+      },
+      "supported_regional_floor": 0.3553897650640926,
+      "native_log_section": 1,
+      "native_fingerprints": [
+        "0xd5895137"
+      ],
+      "native_log_reuse_messages": [],
+      "native_start_messages": [
+        "Loaded user MIP start with objective 0.549494"
+      ],
+      "start_accepted": true,
+      "quality": {
+        "schema": 1,
+        "sequence": 74,
+        "kind": "native_quality",
+        "call": 5,
+        "native_status": 9,
+        "native_status_read_return_code": 0,
+        "optimize_return_code": 0,
+        "solution_count_read_return_code": 0,
+        "solution_count": 8,
+        "ObjVal": 0.5411649199367204,
+        "ObjBoundC": 0.3553897650640926,
+        "ConstrVio": 5.158096172408477e-13,
+        "BoundVio": 0,
+        "IntVio": 0,
+        "DualVio": null,
+        "t": 1194.0187727
+      },
+      "optimize_s": 48.2221303,
+      "model_shape": [
+        47681,
+        20381,
+        393672
+      ],
+      "presolved_shape": [
+        39837,
+        20339,
+        451442
+      ],
+      "root_relaxation_s": 6.89,
+      "presolve_s": 0.59,
+      "reported_peak_GB": null,
+      "memory_gb": 0.414585842,
+      "integer_domain_restored": "0",
+      "basis_reuse_status": "not_requested"
+    }
+  ],
+  "AM_finite": [
+    {
+      "decision_sequence": "1",
+      "K0": "1",
+      "tau": "0.080000000000000002",
+      "interval_id": "L0",
+      "parent_id": "",
+      "depth": "0",
+      "gamma_L": "0",
+      "gamma_U": "0.56517434351440832",
+      "B_p": "0.18773657715847719",
+      "B_L": "0.18843978559724636",
+      "B_R": "0.39601350427105131",
+      "U": "0.56517434351440832",
+      "proof_gap": "0.37743776635593113",
+      "g_L_raw": "0.0018631109588170662",
+      "g_R_raw": "0.5518179304721853",
+      "g_L": "0.0018631109588170662",
+      "g_R": "0.5518179304721853",
+      "eta": "0.0018631109588170662",
+      "mu": "0.27684052071550119",
+      "S_AM": "0.00051578460798967329",
+      "adaptive_rho_I": "0.28897503802275049",
+      "score_tolerance": "2.6494434737501778e-07",
+      "selected_action": "native-target",
+      "native_target": "0.18843978559724636",
+      "deterministic_reason": "adaptive_mass_score_below_tau_native_target",
+      "coverage_update": "parent_coverage_retained"
+    }
+  ],
+  "accepted_splits": [],
+  "retains": [
+    {
+      "event": "am_retain",
+      "process_s": 24.9552998,
+      "leaf": "L0",
+      "before": 0.1877365771584772,
+      "U": 0.5651743435144083,
+      "old_target": 0.18843978559724636,
+      "score": 0.0005157846079896733,
+      "registered": 0,
+      "floor": 0.1877365771584772,
+      "next_used": 0,
+      "parent": {
+        "leaf": "L0",
+        "call": 1,
+        "sha": "15097c8452ec1f49b681c5540aea34216746e056d0daa1b4bba7e3241aa5c7f5",
+        "epoch": 0,
+        "generation": 1,
+        "lo": 0,
+        "hi": 0.5651743435144083,
+        "cutoff": 0.5651743435144083,
+        "raw": 0.1877365771584772,
+        "qualified": 0.1877365771584772,
+        "valid": 1
+      },
+      "left": {
+        "leaf": "L0.0",
+        "call": 2,
+        "sha": "ae372d6994ef5ddd5222a540c80b2e10c2a99effd64529b77ea0df126e229b11",
+        "epoch": 0,
+        "generation": 2,
+        "lo": 0,
+        "hi": 0.28258717175720416,
+        "cutoff": 0.5651743435144083,
+        "raw": 0.18843978559724636,
+        "qualified": 0.18843978559724636,
+        "valid": 1
+      },
+      "right": {
+        "leaf": "L0.1",
+        "call": 3,
+        "sha": "e336eac0cb540d87651c65cceb0e1f0e80d68a143bd1c6551398ab6c338abafe",
+        "epoch": 0,
+        "generation": 3,
+        "lo": 0.28258717175720416,
+        "hi": 0.5651743435144083,
+        "cutoff": 0.5651743435144083,
+        "raw": 0.3960135042710513,
+        "qualified": 0.3960135042710513,
+        "valid": 1
+      },
+      "selected_b": 0.1877365771584772,
+      "other_min": null,
+      "strict_higher": null,
+      "eligible_next": null,
+      "complete_L": 0.1877365771584772,
+      "scheduler_L": 0.1877365771584772,
+      "leaves": [
+        {
+          "id": "L0",
+          "lo": 0,
+          "hi": 0.5651743435144083,
+          "b": 0.1877365771584772,
+          "c": 0.5651743435144083,
+          "status": "open"
+        }
+      ],
+      "computed_credit": 0.18843978559724636,
+      "full_cover_L": 0.1877365771584772,
+      "schedulable": [
+        "L0"
+      ],
+      "next_actual_leaf": "L0",
+      "next_kind": "target",
+      "next_call": 4
+    }
+  ],
+  "markers": [
+    {
+      "launch": {
+        "event": "target_launch",
+        "call": 4,
+        "process_s": 25.0149794,
+        "target": 0.18843978559724636,
+        "shadow": 0,
+        "read_rc": 0,
+        "BestBdStop": 1e+100,
+        "BestObjStop": -1e+100,
+        "Cutoff": 1e+100,
+        "TimeLimit": 1168.9851331
+      },
+      "cross": {
+        "event": "crossing",
+        "call": 4,
+        "process_s": 44.6928683,
+        "native_s": 19.6778642,
+        "raw_bound": 0.32479481066441485,
+        "qualified_bound": 0.32479481066441485,
+        "Work": 54.34652692377163,
+        "nodes": 0,
+        "solution_count": 4,
+        "native_U": 0.549494176211444,
+        "physical_U": 0.549494176211446,
+        "termination_requested": 1
+      },
+      "return_status": "INTERRUPTED",
+      "return_s": 44.7111616,
+      "qualified_return": 0.32479481066441485,
+      "ObjBoundC": 0.32479481066441485,
+      "final_Work": 54.34652692377163,
+      "subsequent_verified_improvements": [],
+      "final_solution_count": 4,
+      "log": "L0_c6_1_child_disjunction_target_mip.gurobi.log.round174.jsonl"
+    }
+  ],
+  "stop_restart": [
+    {
+      "call": 4,
+      "shadow": 0,
+      "old_target": 0.18843978559724636,
+      "start_U": 0.5651743435144083,
+      "marker": {
+        "event": "crossing",
+        "call": 4,
+        "process_s": 44.6928683,
+        "native_s": 19.6778642,
+        "raw_bound": 0.32479481066441485,
+        "qualified_bound": 0.32479481066441485,
+        "Work": 54.34652692377163,
+        "nodes": 0,
+        "solution_count": 4,
+        "native_U": 0.549494176211444,
+        "physical_U": 0.549494176211446,
+        "termination_requested": 1
+      },
+      "return_U": 0.549494176211446,
+      "return_bound": 0.32479481066441485,
+      "return_status": "INTERRUPTED",
+      "return_s": 44.7111616,
+      "Work": 54.34652692377163,
+      "later_verified_improvements": 0,
+      "next_call": 5,
+      "next_leaf": "L0",
+      "next_U": 0.549494176211446,
+      "next_epoch": 1,
+      "next_model": "fb82a5502594bbcb888266d8574ce78dac0354bc6b17694bc8ad7d9f69a33cf5",
+      "same_model_bytes": false,
+      "next_reused_native_model": 0,
+      "reentry_to_request_s": 3.3294033000000027
+    }
+  ],
+  "native_targets": [
+    {
+      "phase_index": "1",
+      "leaf_id": "L0",
+      "target_kind": "child_disjunction",
+      "current_bound": "0.18773657715847719",
+      "target_bound": "0.18843978559724636",
+      "other_open_min_bound": "inf",
+      "verified_cutoff": "0.54949417621144603",
+      "status": "target_reached_requeue",
+      "native_status": "INTERRUPTED",
+      "native_bound": "0.32479481066441485",
+      "target_reached": "1",
+      "exact_closure": "0",
+      "requeued": "1",
+      "solver_runtime": "19.686000108718872",
+      "work": "54.346526923771627",
+      "nodes": "1",
+      "event_source": "c6_child_bound_reached_parent_requeued_no_forced_split"
+    }
+  ],
+  "qualified_final_cover": {
+    "L": 0.3553897650640926,
+    "pieces": [
+      {
+        "id": "L0",
+        "lo": 0.0,
+        "hi": 0.5651743435144083,
+        "b": 0.3553897650640926,
+        "c": 0.5411649199367208,
+        "status": "open",
+        "support": 0.3553897650640926,
+        "closure": "",
+        "sources": "objective_nonnegative_penalty_G_floor;optimal_complete_lp_relaxation;valid_child_target_native_bound;native_terminal_mip_bound"
+      }
+    ],
+    "closed": false
+  },
+  "witnesses": [
+    {
+      "t": 0.9318756,
+      "call": 0,
+      "F": 0.5651743435144083,
+      "G": 0.28296831428856084,
+      "source": "same_run_verified_startup",
+      "improving": 1,
+      "fleet": "e16278cb54ccd2c6d28172bc547e50e70b5cdafd38caa6e5dfc25717b9e228ef"
+    },
+    {
+      "t": 25.0195085,
+      "call": 4,
+      "F": 0.5651743435144083,
+      "G": 0.28296831428856084,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 0,
+      "fleet": "e16278cb54ccd2c6d28172bc547e50e70b5cdafd38caa6e5dfc25717b9e228ef"
+    },
+    {
+      "t": 32.0233402,
+      "call": 4,
+      "F": 0.5574833636898568,
+      "G": 0.2814682835037186,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "ab0b8bbded551ed849142341648ba7a16e299febde1202fa27628d7ff4beff52"
+    },
+    {
+      "t": 32.0341283,
+      "call": 4,
+      "F": 0.5572710084433479,
+      "G": 0.28097019051079647,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "39dadc999b8e1c40997813853a455e231d7361918e9dc6632163c35fa259d9ba"
+    },
+    {
+      "t": 32.052373,
+      "call": 4,
+      "F": 0.549494176211446,
+      "G": 0.27928906140313264,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "4ecde9da23d8afe14468b803c9b61326c9caf4d2e9a2bf3ed2eb7d536ec56aff"
+    },
+    {
+      "t": 48.2267457,
+      "call": 5,
+      "F": 0.549494176211446,
+      "G": 0.27928906140313264,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 0,
+      "fleet": "4ecde9da23d8afe14468b803c9b61326c9caf4d2e9a2bf3ed2eb7d536ec56aff"
+    },
+    {
+      "t": 177.0067262,
+      "call": 5,
+      "F": 0.5494112984988042,
+      "G": 0.27920618369049083,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "0ef67c043c9ad0054459572c09d544a1a4a7dc0c7c046ffaa32ed09224bee638"
+    },
+    {
+      "t": 241.2163271,
+      "call": 5,
+      "F": 0.5493401096333805,
+      "G": 0.28051415098185495,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "63df3d4ccc45acc163c64c67da6193fc7c154880c10ee2c841182c8a76b2ccf6"
+    },
+    {
+      "t": 336.0724547,
+      "call": 5,
+      "F": 0.5460592544675069,
+      "G": 0.2896232188422138,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "6bd97d0f2f3e95cd4ac99e9c595c637d27fe4aa34ae64f8f81344565d18c245a"
+    },
+    {
+      "t": 369.3517869,
+      "call": 5,
+      "F": 0.5424613254243054,
+      "G": 0.2879302110834124,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "af50ff9294c68d7210e28b5f7bc50820e109684fdbd6fbadd2d61c67e51d554c"
+    },
+    {
+      "t": 375.6947315,
+      "call": 5,
+      "F": 0.5424471863533827,
+      "G": 0.2878208260970188,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "8c8992edcd892dee0b602176dbebf6cfd8cecf1986ed8785a007a163e5d20219"
+    },
+    {
+      "t": 415.5848537,
+      "call": 5,
+      "F": 0.5412118172893337,
+      "G": 0.28371794293621944,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "dc981cdfd9850d80918be48acd703866199af07ac3294fe5b2e95a663f5700b5"
+    },
+    {
+      "t": 976.972205,
+      "call": 5,
+      "F": 0.5411649199367208,
+      "G": 0.28348055375266457,
+      "source": "native_MIPSOL_verified_original_routes",
+      "improving": 1,
+      "fleet": "b2e55e09dad4731b075a6b3b27e9125813fcca68fdca2b6d0cfa37a31303ef3a"
+    }
+  ],
+  "checkpoints": [
+    {
+      "percent": 25,
+      "cap_time": 300.0,
+      "U": 0.5493401096333805,
+      "L": 0.32479481066441485,
+      "completed": false,
+      "L_source": "qualified_native_return",
+      "L_time": 44.7111616,
+      "U_time": 241.2163271,
+      "provisional_journal_L": 0.3530158551524188,
+      "provisional_journal_time": 298.7289308,
+      "target_launched_not_yet_crossed": 0,
+      "target_termination_waiting_return": 0,
+      "signed_gap": 0.2245452989689657,
+      "abs_gap": 0.2245452989689657,
+      "rel_gap": 0.40875460398990904
+    },
+    {
+      "percent": 50,
+      "cap_time": 600.0,
+      "U": 0.5412118172893337,
+      "L": 0.32479481066441485,
+      "completed": false,
+      "L_source": "qualified_native_return",
+      "L_time": 44.7111616,
+      "U_time": 415.5848537,
+      "provisional_journal_L": 0.3553897650640926,
+      "provisional_journal_time": 459.3361691,
+      "target_launched_not_yet_crossed": 0,
+      "target_termination_waiting_return": 0,
+      "signed_gap": 0.2164170066249188,
+      "abs_gap": 0.2164170066249188,
+      "rel_gap": 0.3998748728526405
+    },
+    {
+      "percent": 75,
+      "cap_time": 900.0,
+      "U": 0.5412118172893337,
+      "L": 0.32479481066441485,
+      "completed": false,
+      "L_source": "qualified_native_return",
+      "L_time": 44.7111616,
+      "U_time": 415.5848537,
+      "provisional_journal_L": 0.3553897650640926,
+      "provisional_journal_time": 459.3361691,
+      "target_launched_not_yet_crossed": 0,
+      "target_termination_waiting_return": 0,
+      "signed_gap": 0.2164170066249188,
+      "abs_gap": 0.2164170066249188,
+      "rel_gap": 0.3998748728526405
+    },
+    {
+      "percent": 100,
+      "cap_time": 1200.0,
+      "U": 0.5411649199367212,
+      "L": 0.3553897650640926,
+      "completed": true,
+      "L_source": "completed_producer",
+      "L_time": 1194.0756296003237,
+      "U_time": 1194.0756296003237,
+      "provisional_journal_L": 0.3553897650640926,
+      "provisional_journal_time": 459.3361691,
+      "target_launched_not_yet_crossed": 0,
+      "target_termination_waiting_return": 0,
+      "signed_gap": 0.18577515487262863,
+      "abs_gap": 0.18577515487262863,
+      "rel_gap": 0.3432875044715601
+    }
+  ],
+  "journal_events": 74,
+  "first_actual_native": 1.760761,
+  "independent_read_s": 5.095987499691546,
+  "decisions": [
+    {
+      "event": "select",
+      "process_s": 0.9360695,
+      "leaf": "L0",
+      "epoch": 0,
+      "generation": -1,
+      "U": 0.5651743435144083,
+      "cutoff": 0.5651743435144083,
+      "depth": 0,
+      "next_used": 0,
+      "lp_ready": 0,
+      "lp_epoch": -1,
+      "retained_generation": -1,
+      "selected_b": 0,
+      "other_min": null,
+      "strict_higher": null,
+      "eligible_next": null,
+      "complete_L": 0,
+      "scheduler_L": 0,
+      "leaves": [
+        {
+          "id": "L0",
+          "lo": 0,
+          "hi": 0.5651743435144083,
+          "b": 0,
+          "c": 0.5651743435144083,
+          "status": "open"
+        }
+      ],
+      "eligible_ids": [
+        "L0"
+      ],
+      "requeue": false,
+      "exact_ties": 1,
+      "plateau": 1,
+      "near_ties": 0,
+      "next_actual_call": 1,
+      "next_actual_leaf": "L0"
+    },
+    {
+      "event": "request",
+      "process_s": 1.760761,
+      "leaf": "L0",
+      "epoch": 0,
+      "U": 0.5651743435144083,
+      "cutoff": 0.5651743435144083,
+      "lo": 0,
+      "hi": 0.5651743435144083,
+      "kind": "LP",
+      "target": null,
+      "model_sha": "15097c8452ec1f49b681c5540aea34216746e056d0daa1b4bba7e3241aa5c7f5",
+      "model_file": "L0_epoch_0_generation_1.lp",
+      "log": "L0_lp.gurobi.log",
+      "next_used": 0,
+      "selected_b": 0,
+      "other_min": null,
+      "strict_higher": null,
+      "eligible_next": null,
+      "complete_L": 0,
+      "scheduler_L": 0,
+      "leaves": [
+        {
+          "id": "L0",
+          "lo": 0,
+          "hi": 0.5651743435144083,
+          "b": 0,
+          "c": 0.5651743435144083,
+          "status": "open"
+        }
+      ],
+      "eligible_ids": [
+        "L0"
+      ],
+      "requeue": false,
+      "exact_ties": 1,
+      "plateau": 1,
+      "near_ties": 0,
+      "next_actual_call": 1,
+      "next_actual_leaf": "L0"
+    },
+    {
+      "event": "frontier",
+      "process_s": 11.3615342,
+      "leaf": "L0",
+      "epoch": 0,
+      "generation": 1,
+      "U": 0.5651743435144083,
+      "cutoff": 0.5651743435144083,
+      "depth": 0,
+      "next_used": 0,
+      "lp_ready": 1,
+      "lp_epoch": 0,
+      "retained_generation": -1,
+      "selected_b": 0.1877365771584772,
+      "other_min": null,
+      "strict_higher": null,
+      "eligible_next": null,
+      "complete_L": 0.1877365771584772,
+      "scheduler_L": 0.1877365771584772,
+      "leaves": [
+        {
+          "id": "L0",
+          "lo": 0,
+          "hi": 0.5651743435144083,
+          "b": 0.1877365771584772,
+          "c": 0.5651743435144083,
+          "status": "open"
+        }
+      ],
+      "eligible_ids": [
+        "L0"
+      ],
+      "requeue": false,
+      "exact_ties": 1,
+      "plateau": 1,
+      "near_ties": 0,
+      "next_actual_call": 2,
+      "next_actual_leaf": "L0.0"
+    },
+    {
+      "event": "request",
+      "process_s": 12.1823894,
+      "leaf": "L0.0",
+      "epoch": 0,
+      "U": 0.5651743435144083,
+      "cutoff": 0.5651743435144083,
+      "lo": 0,
+      "hi": 0.28258717175720416,
+      "kind": "LP",
+      "target": null,
+      "model_sha": "ae372d6994ef5ddd5222a540c80b2e10c2a99effd64529b77ea0df126e229b11",
+      "model_file": "L0.0_epoch_0_generation_2.lp",
+      "log": "L0.0_lp.gurobi.log",
+      "next_used": 0,
+      "selected_b": null,
+      "other_min": 0.1877365771584772,
+      "strict_higher": null,
+      "eligible_next": null,
+      "complete_L": 0.1877365771584772,
+      "scheduler_L": 0.1877365771584772,
+      "leaves": [
+        {
+          "id": "L0",
+          "lo": 0,
+          "hi": 0.5651743435144083,
+          "b": 0.1877365771584772,
+          "c": 0.5651743435144083,
+          "status": "open"
+        }
+      ],
+      "eligible_ids": [
+        "L0"
+      ],
+      "requeue": false,
+      "exact_ties": 1,
+      "plateau": 1,
+      "near_ties": 0,
+      "next_actual_call": 2,
+      "next_actual_leaf": "L0.0"
+    },
+    {
+      "event": "request",
+      "process_s": 20.0681868,
+      "leaf": "L0.1",
+      "epoch": 0,
+      "U": 0.5651743435144083,
+      "cutoff": 0.5651743435144083,
+      "lo": 0.28258717175720416,
+      "hi": 0.5651743435144083,
+      "kind": "LP",
+      "target": null,
+      "model_sha": "e336eac0cb540d87651c65cceb0e1f0e80d68a143bd1c6551398ab6c338abafe",
+      "model_file": "L0.1_epoch_0_generation_3.lp",
+      "log": "L0.1_lp.gurobi.log",
+      "next_used": 0,
+      "selected_b": null,
+      "other_min": 0.1877365771584772,
+      "strict_higher": null,
+      "eligible_next": null,
+      "complete_L": 0.1877365771584772,
+      "scheduler_L": 0.1877365771584772,
+      "leaves": [
+        {
+          "id": "L0",
+          "lo": 0,
+          "hi": 0.5651743435144083,
+          "b": 0.1877365771584772,
+          "c": 0.5651743435144083,
+          "status": "open"
+        }
+      ],
+      "eligible_ids": [
+        "L0"
+      ],
+      "requeue": false,
+      "exact_ties": 1,
+      "plateau": 1,
+      "near_ties": 0,
+      "next_actual_call": 3,
+      "next_actual_leaf": "L0.1"
+    },
+    {
+      "event": "am_retain",
+      "process_s": 24.9552998,
+      "leaf": "L0",
+      "before": 0.1877365771584772,
+      "U": 0.5651743435144083,
+      "old_target": 0.18843978559724636,
+      "score": 0.0005157846079896733,
+      "registered": 0,
+      "floor": 0.1877365771584772,
+      "next_used": 0,
+      "parent": {
+        "leaf": "L0",
+        "call": 1,
+        "sha": "15097c8452ec1f49b681c5540aea34216746e056d0daa1b4bba7e3241aa5c7f5",
+        "epoch": 0,
+        "generation": 1,
+        "lo": 0,
+        "hi": 0.5651743435144083,
+        "cutoff": 0.5651743435144083,
+        "raw": 0.1877365771584772,
+        "qualified": 0.1877365771584772,
+        "valid": 1
+      },
+      "left": {
+        "leaf": "L0.0",
+        "call": 2,
+        "sha": "ae372d6994ef5ddd5222a540c80b2e10c2a99effd64529b77ea0df126e229b11",
+        "epoch": 0,
+        "generation": 2,
+        "lo": 0,
+        "hi": 0.28258717175720416,
+        "cutoff": 0.5651743435144083,
+        "raw": 0.18843978559724636,
+        "qualified": 0.18843978559724636,
+        "valid": 1
+      },
+      "right": {
+        "leaf": "L0.1",
+        "call": 3,
+        "sha": "e336eac0cb540d87651c65cceb0e1f0e80d68a143bd1c6551398ab6c338abafe",
+        "epoch": 0,
+        "generation": 3,
+        "lo": 0.28258717175720416,
+        "hi": 0.5651743435144083,
+        "cutoff": 0.5651743435144083,
+        "raw": 0.3960135042710513,
+        "qualified": 0.3960135042710513,
+        "valid": 1
+      },
+      "selected_b": 0.1877365771584772,
+      "other_min": null,
+      "strict_higher": null,
+      "eligible_next": null,
+      "complete_L": 0.1877365771584772,
+      "scheduler_L": 0.1877365771584772,
+      "leaves": [
+        {
+          "id": "L0",
+          "lo": 0,
+          "hi": 0.5651743435144083,
+          "b": 0.1877365771584772,
+          "c": 0.5651743435144083,
+          "status": "open"
+        }
+      ],
+      "eligible_ids": [
+        "L0"
+      ],
+      "requeue": false,
+      "exact_ties": 1,
+      "plateau": 1,
+      "near_ties": 0,
+      "next_actual_call": 4,
+      "next_actual_leaf": "L0"
+    },
+    {
+      "event": "request",
+      "process_s": 24.9554947,
+      "leaf": "L0",
+      "epoch": 0,
+      "U": 0.5651743435144083,
+      "cutoff": 0.5651743435144083,
+      "lo": 0,
+      "hi": 0.5651743435144083,
+      "kind": "target",
+      "target": 0.18843978559724636,
+      "model_sha": "15097c8452ec1f49b681c5540aea34216746e056d0daa1b4bba7e3241aa5c7f5",
+      "model_file": "L0_epoch_0_generation_1.lp",
+      "log": "L0_c6_1_child_disjunction_target_mip.gurobi.log",
+      "next_used": 0,
+      "selected_b": 0.1877365771584772,
+      "other_min": null,
+      "strict_higher": null,
+      "eligible_next": null,
+      "complete_L": 0.1877365771584772,
+      "scheduler_L": 0.1877365771584772,
+      "leaves": [
+        {
+          "id": "L0",
+          "lo": 0,
+          "hi": 0.5651743435144083,
+          "b": 0.1877365771584772,
+          "c": 0.5651743435144083,
+          "status": "open"
+        }
+      ],
+      "eligible_ids": [
+        "L0"
+      ],
+      "requeue": false,
+      "exact_ties": 1,
+      "plateau": 1,
+      "near_ties": 0,
+      "next_actual_call": 4,
+      "next_actual_leaf": "L0"
+    },
+    {
+      "event": "select",
+      "process_s": 44.7113933,
+      "leaf": "L0",
+      "epoch": 1,
+      "generation": 1,
+      "U": 0.549494176211446,
+      "cutoff": 0.549494176211446,
+      "depth": 0,
+      "next_used": 0,
+      "lp_ready": 1,
+      "lp_epoch": 0,
+      "retained_generation": -1,
+      "selected_b": 0.32479481066441485,
+      "other_min": null,
+      "strict_higher": null,
+      "eligible_next": null,
+      "complete_L": 0.32479481066441485,
+      "scheduler_L": 0.32479481066441485,
+      "leaves": [
+        {
+          "id": "L0",
+          "lo": 0,
+          "hi": 0.5651743435144083,
+          "b": 0.32479481066441485,
+          "c": 0.549494176211446,
+          "status": "open"
+        }
+      ],
+      "eligible_ids": [
+        "L0"
+      ],
+      "requeue": false,
+      "exact_ties": 1,
+      "plateau": 1,
+      "near_ties": 0,
+      "next_actual_call": 5,
+      "next_actual_leaf": "L0"
+    },
+    {
+      "event": "frontier",
+      "process_s": 48.040275,
+      "leaf": "L0",
+      "epoch": 1,
+      "generation": 4,
+      "U": 0.549494176211446,
+      "cutoff": 0.549494176211446,
+      "depth": 0,
+      "next_used": 0,
+      "lp_ready": 0,
+      "lp_epoch": -1,
+      "retained_generation": -1,
+      "selected_b": 0.32479481066441485,
+      "other_min": null,
+      "strict_higher": null,
+      "eligible_next": null,
+      "complete_L": 0.32479481066441485,
+      "scheduler_L": 0.32479481066441485,
+      "leaves": [
+        {
+          "id": "L0",
+          "lo": 0,
+          "hi": 0.5651743435144083,
+          "b": 0.32479481066441485,
+          "c": 0.549494176211446,
+          "status": "open"
+        }
+      ],
+      "eligible_ids": [
+        "L0"
+      ],
+      "requeue": false,
+      "exact_ties": 1,
+      "plateau": 1,
+      "near_ties": 0,
+      "next_actual_call": 5,
+      "next_actual_leaf": "L0"
+    },
+    {
+      "event": "request",
+      "process_s": 48.0405649,
+      "leaf": "L0",
+      "epoch": 1,
+      "U": 0.549494176211446,
+      "cutoff": 0.549494176211446,
+      "lo": 0,
+      "hi": 0.5651743435144083,
+      "kind": "terminal",
+      "target": null,
+      "model_sha": "fb82a5502594bbcb888266d8574ce78dac0354bc6b17694bc8ad7d9f69a33cf5",
+      "model_file": "L0_epoch_1_generation_4.lp",
+      "log": "L0_terminal_mip.gurobi.log",
+      "next_used": 0,
+      "selected_b": 0.32479481066441485,
+      "other_min": null,
+      "strict_higher": null,
+      "eligible_next": null,
+      "complete_L": 0.32479481066441485,
+      "scheduler_L": 0.32479481066441485,
+      "leaves": [
+        {
+          "id": "L0",
+          "lo": 0,
+          "hi": 0.5651743435144083,
+          "b": 0.32479481066441485,
+          "c": 0.549494176211446,
+          "status": "open"
+        }
+      ],
+      "eligible_ids": [
+        "L0"
+      ],
+      "requeue": false,
+      "exact_ties": 1,
+      "plateau": 1,
+      "near_ties": 0,
+      "next_actual_call": 5,
+      "next_actual_leaf": "L0"
+    }
+  ],
+  "shadow": [
+    {
+      "leaf": "L0",
+      "old_b": 0.1877365771584772,
+      "joint": 0.18843978559724636,
+      "increment": 0.0007032084387691706,
+      "old_L": 0.1877365771584772,
+      "available_L": 0.18843978559724636,
+      "proof_ready_s": 24.953973,
+      "decision_s": 24.9552998,
+      "registered": false,
+      "prunable": false,
+      "weaker_rival": false,
+      "caught_at_return_s": 44.7111616,
+      "caught_by_call": 4
+    }
+  ],
+  "AM_replay": [
+    {
+      "decision_sequence": "1",
+      "K0": "1",
+      "tau": "0.080000000000000002",
+      "interval_id": "L0",
+      "parent_id": "",
+      "depth": "0",
+      "gamma_L": "0",
+      "gamma_U": "0.56517434351440832",
+      "B_p": "0.18773657715847719",
+      "B_L": "0.18843978559724636",
+      "B_R": "0.39601350427105131",
+      "U": "0.56517434351440832",
+      "proof_gap": "0.37743776635593113",
+      "g_L_raw": "0.0018631109588170662",
+      "g_R_raw": "0.5518179304721853",
+      "g_L": "0.0018631109588170662",
+      "g_R": "0.5518179304721853",
+      "eta": "0.0018631109588170662",
+      "mu": "0.27684052071550119",
+      "S_AM": "0.00051578460798967329",
+      "adaptive_rho_I": "0.28897503802275049",
+      "score_tolerance": "2.6494434737501778e-07",
+      "selected_action": "native-target",
+      "native_target": "0.18843978559724636",
+      "deterministic_reason": "adaptive_mass_score_below_tau_native_target",
+      "coverage_update": "parent_coverage_retained",
+      "margin": -0.07948421539201032,
+      "decisions": [
+        "retain",
+        "retain",
+        "retain"
+      ],
+      "can_change": false
+    }
+  ],
+  "schedule": {
+    "prices": {
+      "run": "IVfollow_001_R171-C50-S-R_S0_reuse",
+      "role": "R171-C50-S-R",
+      "arm": "reuse",
+      "seed": 0,
+      "cap": 1200,
+      "state": "OPEN",
+      "U": 0.5411649199367212,
+      "L": 0.3553897650640926,
+      "H_F": 0.5651743435144083,
+      "H_total_s": 0.9223895,
+      "model_build_s": 4.949652,
+      "model_read_s": 0.4873782,
+      "start_mapping_s": 0.0507923,
+      "LP": 3,
+      "LP_s": 21.013999700546265,
+      "MIP": 2,
+      "MIP_s": 1165.4730002880096,
+      "Work": 3896.104928725384,
+      "nodes": 415,
+      "registered": 0,
+      "next_requests": 0,
+      "accepted_splits": 0,
+      "last_verified_improvement_s": null,
+      "tail_s": null,
+      "cert_s": null,
+      "process_s": 1194.0756296003237,
+      "root": 0.1877365771584772,
+      "root_shape": [
+        47681,
+        20381,
+        393672
+      ],
+      "root_presolved": [
+        39970,
+        20130,
+        364684
+      ],
+      "first_MIP": [
+        47681,
+        20381,
+        393672
+      ],
+      "first_MIP_presolved": [
+        39837,
+        20339,
+        451442
+      ],
+      "mip_root_s": [
+        5.97,
+        6.89
+      ],
+      "mip_presolve_s": [
+        0.58,
+        0.59
+      ],
+      "trial_LP_s": 11.597999811172485,
+      "trial_LP": 2,
+      "mip_Work": 3814.653498352401,
+      "lp_Work": 81.45143037298308,
+      "improvements": [
+        [
+          0.9318756,
+          0.5651743435144083
+        ],
+        [
+          32.0233402,
+          0.5574833636898568
+        ],
+        [
+          32.0341283,
+          0.5572710084433479
+        ],
+        [
+          32.052373,
+          0.549494176211446
+        ],
+        [
+          177.0067262,
+          0.5494112984988042
+        ],
+        [
+          241.2163271,
+          0.5493401096333805
+        ],
+        [
+          336.0724547,
+          0.5460592544675069
+        ],
+        [
+          369.3517869,
+          0.5424613254243054
+        ],
+        [
+          375.6947315,
+          0.5424471863533827
+        ],
+        [
+          415.5848537,
+          0.5412118172893337
+        ],
+        [
+          976.972205,
+          0.5411649199367208
+        ]
+      ],
+      "AM": [
+        [
+          "L0",
+          "0.00051578460798967329",
+          "native-target"
+        ]
+      ],
+      "phase_end": null,
+      "partition_s": null,
+      "dispatches": 2,
+      "exact_ties": 0,
+      "plateau_ties": 0,
+      "near_ties": 0,
+      "distinct_paid": 0,
+      "depth_stop": 0,
+      "width_stop": 0,
+      "logical": 0,
+      "finite_split": 0,
+      "no_gain": 0,
+      "AM_flips": 0,
+      "next_success": 0,
+      "repeated_next": 0,
+      "deferred": 0,
+      "multi_credit": 0,
+      "first_MIP_s": 24.9554947,
+      "switches": 0,
+      "first_switch_s": null,
+      "revisits": 0,
+      "mip_leaves": 1,
+      "max_mip_fraction": 1.0,
+      "post_start_improvements": 10,
+      "first_new_U_s": 32.0233402,
+      "final_U_s": 976.972205,
+      "final_U_call": 5,
+      "last_outer_L_snapshot_before_final_U": 0.32479481066441485,
+      "remaining_L_difference": 0.030594954399677743,
+      "tail_wall_s": 217.1034246003237,
+      "tail_fraction": 0.18181714727147702,
+      "old_epoch_checks": 1,
+      "skipped_trios": 1
+    },
+    "roots": {
+      "H_trace": "92f8b8b54c7d657e6c0cb474b4f24f9c1e2672d1fb193f9f9488561635522fdd",
+      "H_fleet": "61d26e1aa3defee632c5dd462c9dea1fb87c2f09c0b5ca56d86bcc0b1fb283f2",
+      "H_G": 0.28296831428856084,
+      "H_F": 0.5651743435144083,
+      "lo": 0,
+      "hi": 0.5651743435144083,
+      "cutoff": 0.5651743435144083,
+      "root_sha": "15097c8452ec1f49b681c5540aea34216746e056d0daa1b4bba7e3241aa5c7f5",
+      "shape": [
+        47681,
+        20381,
+        393672
+      ],
+      "lp_fp": [
+        "0xef5d4986"
+      ],
+      "root_LP": 0.1877365771584772,
+      "root_sec": 9.41599988937378,
+      "root_LP_Work": 36.42495892860664,
+      "precheck_s": 0,
+      "LP_validation_only": false
+    },
+    "dispatch": [
+      {
+        "time": 0.9360695,
+        "leaf": "L0",
+        "current": 0,
+        "epoch": 0,
+        "phase": "scheduler",
+        "live": 1,
+        "weakest": 0,
+        "order": [
+          "L0"
+        ],
+        "cursor": 0,
+        "exact": 1,
+        "plateau": 1,
+        "near": [],
+        "paid": [],
+        "distinct_evidence": false,
+        "depth": 0,
+        "lp_cached": 0,
+        "next_used": 0,
+        "strict_higher": null
+      },
+      {
+        "time": 44.7113933,
+        "leaf": "L0",
+        "current": 0.32479481066441485,
+        "epoch": 1,
+        "phase": "scheduler",
+        "live": 1,
+        "weakest": 0.32479481066441485,
+        "order": [
+          "L0"
+        ],
+        "cursor": 0,
+        "exact": 1,
+        "plateau": 1,
+        "near": [],
+        "paid": [],
+        "distinct_evidence": false,
+        "depth": 0,
+        "lp_cached": false,
+        "next_used": 0,
+        "strict_higher": null
+      }
+    ],
+    "competition": [],
+    "partitions": [],
+    "epoch_checks": [
+      {
+        "event": "primal_check",
+        "leaf": "L0",
+        "epoch": 1,
+        "c": 0.549494176211446,
+        "process_s": 45.8989064,
+        "old_call": 1,
+        "point_sha": "f7c26e0f8a2deb5851e0f5730967bc30b45d71fb213a473bcca4d74433c78858",
+        "new_sha": "fb82a5502594bbcb888266d8574ce78dac0354bc6b17694bc8ad7d9f69a33cf5",
+        "new_file": "L0_epoch_1_generation_4.lp",
+        "ok": 1,
+        "residual": 2.880362615087506e-12,
+        "objective": 0.18773657715847716,
+        "rows": 47681,
+        "columns": 20381,
+        "old_lp_residual": 2.7284841053187847e-12,
+        "new_lp_residual": 2.7284841053187847e-12,
+        "old_objective": 0.18773657715847716,
+        "new_objective": 0.18773657715847716,
+        "old_model": "15097c8452ec1f49b681c5540aea34216746e056d0daa1b4bba7e3241aa5c7f5",
+        "old_cutoff": 0.5651743435144083
+      },
+      {
+        "event": "primal_check",
+        "leaf": "L0.0",
+        "epoch": 1,
+        "c": 0.549494176211446,
+        "process_s": 46.9644993,
+        "old_call": 2,
+        "point_sha": "304324ab9d1294a4def0bead72a666d12a80c767f8ef1e71269e176c79c88291",
+        "new_sha": "76011cb46b22cadcbcefa82f2e9940c95495774db4e88c53e87df2d6cfa8f5da",
+        "new_file": "L0.0_epoch_1_generation_5.lp",
+        "ok": 1,
+        "residual": 4.122813201945519e-13,
+        "objective": 0.18843978559724633,
+        "rows": 47681,
+        "columns": 20381,
+        "old_lp_residual": 4.122813201945519e-13,
+        "new_lp_residual": 4.122813201945519e-13,
+        "old_objective": 0.18843978559724633,
+        "new_objective": 0.18843978559724633,
+        "old_model": "ae372d6994ef5ddd5222a540c80b2e10c2a99effd64529b77ea0df126e229b11",
+        "old_cutoff": 0.5651743435144083
+      },
+      {
+        "event": "primal_check",
+        "leaf": "L0.1",
+        "epoch": 1,
+        "c": 0.549494176211446,
+        "process_s": 48.0402228,
+        "old_call": 3,
+        "point_sha": "3da9e4ae439f878b3cdb36f04c212341370560a1bbe8d527048d853247b72574",
+        "new_sha": "2465809157ff6f5045cc95a289efe1593e53cfab5643af0b94e9274e0dcdab43",
+        "new_file": "L0.1_epoch_1_generation_6.lp",
+        "ok": 1,
+        "residual": 7.978522356677509e-13,
+        "objective": 0.3960135042710512,
+        "rows": 47681,
+        "columns": 20381,
+        "old_lp_residual": 7.944200852705308e-13,
+        "new_lp_residual": 7.944200852705308e-13,
+        "old_objective": 0.3960135042710512,
+        "new_objective": 0.3960135042710512,
+        "old_model": "e336eac0cb540d87651c65cceb0e1f0e80d68a143bd1c6551398ab6c338abafe",
+        "old_cutoff": 0.5651743435144083
+      },
+      {
+        "event": "epoch_check",
+        "leaf": "L0",
+        "process_s": 48.0402422,
+        "trusted": 1,
+        "b": 0.32479481066441485,
+        "skip": 1,
+        "seconds": 3.3288389
+      }
+    ],
+    "trial_pairs": [
+      {
+        "sequence": 1,
+        "leaf": "L0",
+        "depth": 0,
+        "epoch": 0,
+        "lo": 0,
+        "mid": 0.28258717175720416,
+        "hi": 0.5651743435144083,
+        "b": 0.1877365771584772,
+        "c": 0.5651743435144083,
+        "left": 0.18843978559724636,
+        "right": 0.3960135042710513,
+        "empty": 0,
+        "left_call": 2,
+        "right_call": 3,
+        "cached": false,
+        "left_s": 6.885999917984009,
+        "right_s": 4.711999893188477,
+        "left_Work": 26.325653140106056,
+        "right_Work": 18.700818304270392,
+        "extra_LP_s": 11.597999811172485,
+        "first_available_s": 24.953973,
+        "decision": "retain",
+        "registered": false,
+        "score": 0.0005157846079896733,
+        "tolerance": 2.649443473750178e-07,
+        "margin": -0.07948421539201032,
+        "actions": [
+          "retain",
+          "retain",
+          "retain"
+        ],
+        "changes": false
+      }
+    ],
+    "phases": [
+      {
+        "leaf": "L0",
+        "epoch": 0,
+        "call": 4,
+        "kind": "child_disjunction",
+        "dispatch": 24.9554947,
+        "optimize": 25.0147867,
+        "qualified": 44.7111616,
+        "status": "INTERRUPTED",
+        "switch": false,
+        "returning": false,
+        "previous_visits": 0,
+        "work": 54.34652692377163,
+        "nodes": 1,
+        "sec": 19.686000108718872,
+        "b": 0.1877365771584772,
+        "competing": null,
+        "strict_higher": null,
+        "global_before": 0.1877365771584772,
+        "target": 0.18843978559724636,
+        "target_status": "target_reached_requeue",
+        "success": true,
+        "callback": {
+          "event": "crossing",
+          "call": 4,
+          "process_s": 44.6928683,
+          "native_s": 19.6778642,
+          "raw_bound": 0.32479481066441485,
+          "qualified_bound": 0.32479481066441485,
+          "Work": 54.34652692377163,
+          "nodes": 0,
+          "solution_count": 4,
+          "native_U": 0.549494176211444,
+          "physical_U": 0.549494176211446,
+          "termination_requested": 1
+        },
+        "termination_requested": 1,
+        "return_L": 0.32479481066441485,
+        "return_U": 0.549494176211446,
+        "c": 0.5651743435144083,
+        "U_steps": [
+          [
+            32.0233402,
+            0.5574833636898568
+          ],
+          [
+            32.0341283,
+            0.5572710084433479
+          ],
+          [
+            32.052373,
+            0.549494176211446
+          ]
+        ],
+        "new_U": true,
+        "post_cutoff": 0.549494176211446,
+        "next_actual": 5,
+        "next_mip": 5,
+        "next_mip_leaf": "L0",
+        "later_probes": 0
+      },
+      {
+        "leaf": "L0",
+        "epoch": 1,
+        "call": 5,
+        "kind": "terminal",
+        "dispatch": 48.0405649,
+        "optimize": 48.2221303,
+        "qualified": 1194.0309277,
+        "status": "TIME_LIMIT",
+        "switch": false,
+        "returning": false,
+        "previous_visits": 1,
+        "work": 3760.3069714286294,
+        "nodes": 414,
+        "sec": 1145.7870001792908,
+        "b": 0.32479481066441485,
+        "competing": null,
+        "strict_higher": null,
+        "global_before": 0.32479481066441485,
+        "target": null,
+        "target_status": null,
+        "success": false,
+        "callback": null,
+        "termination_requested": 0,
+        "return_L": 0.3553897650640926,
+        "return_U": 0.5411649199367208,
+        "c": 0.549494176211446,
+        "U_steps": [
+          [
+            177.0067262,
+            0.5494112984988042
+          ],
+          [
+            241.2163271,
+            0.5493401096333805
+          ],
+          [
+            336.0724547,
+            0.5460592544675069
+          ],
+          [
+            369.3517869,
+            0.5424613254243054
+          ],
+          [
+            375.6947315,
+            0.5424471863533827
+          ],
+          [
+            415.5848537,
+            0.5412118172893337
+          ],
+          [
+            976.972205,
+            0.5411649199367208
+          ]
+        ],
+        "new_U": true,
+        "post_cutoff": null,
+        "next_actual": null,
+        "next_mip": null,
+        "next_mip_leaf": null,
+        "later_probes": 0
+      }
+    ],
+    "allocation": [
+      {
+        "leaf": "L0",
+        "calls": [
+          1,
+          4,
+          5
+        ],
+        "mip_calls": [
+          4,
+          5
+        ],
+        "mips": 2,
+        "mip_s": 1165.4730002880096,
+        "mip_Work": 3814.653498352401,
+        "mip_share": 1.0,
+        "total_Work": 3851.0784572810076,
+        "total_share": 0.9884432087256164
+      },
+      {
+        "leaf": "L0.0",
+        "calls": [
+          2
+        ],
+        "mip_calls": [],
+        "mips": 0,
+        "mip_s": 0,
+        "mip_Work": 0,
+        "mip_share": 0.0,
+        "total_Work": 26.325653140106056,
+        "total_share": 0.006756915848444187
+      },
+      {
+        "leaf": "L0.1",
+        "calls": [
+          3
+        ],
+        "mip_calls": [],
+        "mips": 0,
+        "mip_s": 0,
+        "mip_Work": 0,
+        "mip_share": 0.0,
+        "total_Work": 18.700818304270392,
+        "total_share": 0.004799875425939411
+      }
+    ]
+  }
+}

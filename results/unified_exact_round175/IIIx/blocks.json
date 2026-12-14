@@ -1,0 +1,51 @@
+[
+  {
+    "block": 9,
+    "role": "R171-X50-S-R",
+    "seed": 1,
+    "cap": 1200,
+    "order": [
+      "C",
+      "G1",
+      "Q1",
+      "G1+Q1"
+    ],
+    "expected": "largest adverse U changes and conditional LP effect"
+  },
+  {
+    "block": 10,
+    "role": "X-20-S",
+    "seed": 1,
+    "cap": 1200,
+    "order": [
+      "G1",
+      "Q1",
+      "G1+Q1",
+      "C"
+    ],
+    "expected": "largest production certificate time gain"
+  },
+  {
+    "block": 5,
+    "role": "R171-X50-S-C",
+    "seed": 0,
+    "cap": 1200,
+    "order": [
+      "G1+Q1"
+    ],
+    "expected": "complete same-release block 5 from III, material Q gain and G harm"
+  },
+  {
+    "block": 11,
+    "role": "R171-X50-S-C",
+    "seed": 1,
+    "cap": 1200,
+    "order": [
+      "Q1",
+      "G1+Q1",
+      "C",
+      "G1"
+    ],
+    "expected": "cross-seed check of opposite U effects"
+  }
+]

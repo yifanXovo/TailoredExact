@@ -1,0 +1,33 @@
+{
+  "source": "bbc0efbe015b82866835f81ba8eaf5cd452c841f",
+  "base": "c8461e46693335bee0221301b4596cc340bbc932",
+  "PE": "E:\\codes\\ExactEBRP-work\\build-cache\\round175\\IV\\ExactEBRP.exe",
+  "pe_sha": "a150905606c6ce0e4053777a7cfcd08b2b996dc13b2be08a4617c82631331d8e",
+  "dll": "D:\\gurobi1302\\win64\\bin\\gurobi130.dll",
+  "dll_sha": "9b5fccef82043cc9a0f052d31fa9c12b6d59cec999ad0cc19ca1b68ed6d18a88",
+  "build_argv": [
+    "pwsh",
+    "-NoProfile",
+    "-File",
+    "scripts/round175_build.ps1",
+    "-Build",
+    "E:\\codes\\ExactEBRP-work\\build-cache\\round175\\IV"
+  ],
+  "build_log_sha": "664c5581e40a674cd2e8c57749f354c98372e57302c592a6d9da897e849853ce",
+  "release": "IV",
+  "cmake_cache_sha": "e9a033c5a019ea697d3efd9d1aff355e6839d426fe6fa07ad69e94938417320a",
+  "version": "Gurobi 13.0.2",
+  "compiler": "g++.exe (Rev2, Built by MSYS2 project) 14.2.0",
+  "host": "{\r\n    \"Name\":  \"12th Gen Intel(R) Core(TM) i7-12700KF\",\r\n    \"NumberOfCores\":  12,\r\n    \"NumberOfLogicalProcessors\":  20\r\n}",
+  "source_trees": {
+    "src": "68ea6be864e5cee6d56a287813218319ef978bb0",
+    "include": "25407d4092ae4a1690b02128ccbab59ef8592db2",
+    "tests": "245a9b41e06f054fae3a7ff7168dfeb702a72b4a",
+    "CMakeLists.txt": "ed0a155594a108c54b0647e8df3fcf62ae787aee"
+  },
+  "references_sha": "b9d1ad8427e72b79cf16734157847736a2102b74bf838cd0219687f664576189",
+  "fixture_sha": "4f48e081ab0e52d73f92bd08169e2b5f4af41f933df7a73214c06e5c8005b815",
+  "utc": "2026-12-14T08:44:16.787695+00:00",
+  "runner_sha": "ccd7fd9aa5262466555ec52d782561977cb990a034f770c1790dbdb44e7f663f",
+  "launcher_source": "9fbe5cde2a880705cc863862d79969766c1ea86851a213a17c736892da82861b"
+}

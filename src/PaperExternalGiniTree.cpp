@@ -8,6 +8,9 @@
 #include "ConnectivityFlow.hpp"
 #include "ControllingLeafScheduler.hpp"
 #include "Round174Trace.hpp"
+#include "Round175Frontier.hpp"
+#include "Round175Schedule.hpp"
+#include "Round175Epoch.hpp"
 #include "Evaluator.hpp"
 #include "FileSha256.hpp"
 #include "GiniFrontierGeometry.hpp"
@@ -144,6 +147,8 @@ void copyLpPrimalDualEvidence(const FixedIntervalMipOutcome& outcome,
 
 struct PaperLeafRuntime {
     PaidIntervalLp paid_lp;
+    r175::Milestones milestones;
+    std::string primal_digest;
     long long retained_am_generation = -1;
     bool round65_core_due = false;
     bool artifact_ready = false;
@@ -3092,7 +3097,9 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
         return result;
     }
 
-    const bool observe_parent = options.round174_am_parent != "off";
+    const auto schedule175=r175::research().mode;
+    r175::BuildPhase build175(schedule175);
+    const bool observe_parent = options.round174_am_parent != "off" || schedule175==r175::Schedule::root;
     std::ofstream parent_trace;
     if (observe_parent) {
         parent_trace.open(artifact_dir / "round174_events.jsonl");
@@ -3441,14 +3448,7 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
     };
 
     auto isSchedulableRelevant = [&scheduler](const ControllingLeaf& leaf) {
-        return leaf.status != ControllingLeafStatus::Replaced &&
-            leaf.status != ControllingLeafStatus::Coalesced &&
-            !leaf.parent_replaced &&
-            leaf.gamma_L < leaf.cutoff - scheduler.certificateTolerance() &&
-            (leaf.status == ControllingLeafStatus::Open ||
-             leaf.status == ControllingLeafStatus::Invalid) &&
-            leaf.lower_bound <
-                leaf.cutoff - scheduler.certificateTolerance();
+        return liveCompetitor(leaf, scheduler.certificateTolerance());
     };
     auto writeSiblingCoverage = [&] (
             const std::string& pair_key,
@@ -3542,6 +3542,31 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
         }
         return bounds;
     };
+    auto traceChoice = [&](const char* event, const ControllingLeaf& selected,
+                            const PaperLeafRuntime& state) {
+        if (!observe_parent) return;
+        parent_trace << "{\"event\":" << std::quoted(event)
+                     << ",\"process_s\":" << processElapsedSeconds(options)
+                     << ",\"leaf\":" << std::quoted(selected.id) << ",\"epoch\":" << incumbent_epoch
+                     << ",\"generation\":" << state.artifact_generation << ",\"U\":" << verified_ub
+                     << ",\"cutoff\":" << selected.cutoff << ",\"depth\":" << selected.split_depth
+                     << ",\"next_used\":" << state.c6_frontier_milestone_reached
+                     << ",\"lp_ready\":" << state.lp_complete
+                     << ",\"lp_epoch\":" << state.lp_incumbent_epoch
+                     << ",\"retained_generation\":" << state.retained_am_generation;
+        if (schedule175!=r175::Schedule::original) {
+            parent_trace << ",\"building\":" << build175.building
+                         << ",\"milestones\":" << state.milestones.count
+                         << ",\"last_progress\":" << state.milestones.progress
+                         << ",\"previous_target\":";
+            if (state.milestones.count) parent_trace<<state.milestones.last;
+            else parent_trace<<"null";
+        }
+        writeFrontier(parent_trace, observeFrontier(scheduler, selected.id, verified_ub,
+                                                   state.c6_frontier_milestone_reached));
+        writeRound174Cover(parent_trace, scheduler);
+        parent_trace << "}\n" << std::flush;
+    };
     auto writeGlobalTrace = [&](double process_seconds,
                                 double exact_seconds,
                                 const std::string& event_type,
@@ -3556,7 +3581,9 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
             process_seconds=processElapsedSeconds(options);
             exact_seconds=elapsedTelemetry();
         }
-        double global_bound = std::min(active_bound, other_bound);
+        double global_bound = event_type == "paid_child_cover"
+            ? observeFrontier(scheduler, active_leaf, verified_ub, true).complete
+            : std::min(active_bound, other_bound);
         if (!std::isfinite(global_bound)) {
             global_bound = scheduler.globalLowerBound();
         }
@@ -3843,6 +3870,8 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
                          << ",\"model_file\":" << std::quoted(request.canonical_model_path.filename().string())
                          << ",\"log\":" << std::quoted(request.native_log_path.filename().string())
                          << ",\"next_used\":" << runtime.at(request.leaf_id).c6_frontier_milestone_reached;
+            writeFrontier(parent_trace, observeFrontier(scheduler, request.leaf_id, verified_ub,
+                runtime.at(request.leaf_id).c6_frontier_milestone_reached));
             writeRound174Cover(parent_trace, scheduler);
             parent_trace << "}\n" << std::flush;
         }
@@ -3855,6 +3884,10 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
                 if (request.solve_kind == FixedIntervalSolveKind::PaperLpRelaxation) {
                     auto& state = runtime.at(request.leaf_id);
                     auto& lp = state.paid_lp;
+                    if (r175::research().epoch_reuse) {
+                        const auto point=r175::vectorPath(request.canonical_model_path);
+                        state.primal_digest=std::filesystem::exists(point) ? fileSha256(point) : "";
+                    }
                     lp.call = out.native_evidence_call;
                     lp.epoch = incumbent_epoch;
                     lp.generation = state.artifact_generation;
@@ -4743,8 +4776,9 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
         request.retain_model_after_solve = true;
         request.native_bound_target_enabled = true;
         request.native_bound_target = target;
-        request.round174_trace_target = observe_parent && target_kind == "child_disjunction";
-        request.round174_shadow_target = request.round174_trace_target && options.round174_am_parent == "e" &&
+        request.round174_trace_target = observe_parent;
+        request.round174_shadow_target = observe_parent && target_kind == "child_disjunction" &&
+            options.round174_am_parent == "e" &&
             isSchedulableRelevant(bounded) && otherRelevantBounds(bounded.id).empty();
         request.native_bound_target_tolerance =
             scheduler.certificateTolerance();
@@ -4935,6 +4969,7 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
             if (target_kind == "next_leaf") {
                 ++result.external_gini_tree_next_leaf_target_reached_count;
                 state.c6_frontier_milestone_reached = true;
+                state.milestones.earned(target,bounded.lower_bound,outcome.native_bound);
             } else {
                 ++result.external_gini_tree_child_bound_target_reached_count;
                 ++result.external_gini_tree_forced_split_avoided_count;
@@ -5112,7 +5147,19 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
         }
         const double global_before = scheduler.globalLowerBound();
         ControllingLeafSelection selection =
-            scheduler.selectNextByBoundOnly();
+            build175.building ? ControllingLeafSelection{} : scheduler.selectNextByBoundOnly();
+        if (build175.building) {
+            selection.selected_leaf_id=build175.next(scheduler);
+            selection.available=!selection.selected_leaf_id.empty();
+            if (!selection.available) {
+                build175.building=false;
+                parent_trace<<"{\"event\":\"partition_frozen\",\"process_s\":"<<processElapsedSeconds(options)
+                            <<",\"U\":"<<verified_ub;
+                writeRound174Cover(parent_trace,scheduler);
+                parent_trace<<"}\n"<<std::flush;
+                continue;
+            }
+        }
         if (round128_requires_chain && !selection.available &&
             !runtime.at("L0").terminal_mip_started) {
             // A numerical relevance threshold cannot waive MD-R's paid chain.
@@ -5169,7 +5216,74 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
         }
         const ControllingLeaf selected = *selected_ptr;
         PaperLeafRuntime& selected_state = runtime[selected.id];
-        if (!solveLp(selected, selected_state)) {
+        traceChoice("select", selected, selected_state);
+        // A tighter cutoff always invalidates native models and cached LP evidence.
+        // Three rechecked primal points may justify going directly to the full MIP.
+        bool skip_epoch_lp=false;
+        if (r175::research().epoch_reuse && selected_state.artifact_ready &&
+            selected_state.artifact_incumbent_epoch+1==incumbent_epoch &&
+            selected_state.c6_children_ready && selected_state.c6_cached_children.size()==2 &&
+            otherRelevantBounds(selected.id).empty() && native_evidence && native_evidence->proofUsable()) {
+            const auto started175=PaperClock::now();
+            const auto children175=selected_state.c6_cached_children;
+            std::array<ControllingLeaf,3> cells={selected,children175[0],children175[1]};
+            std::array<PaidIntervalLp,3> paid;
+            std::array<std::filesystem::path,3> paths;
+            std::array<std::string,3> digests;
+            std::array<r175::FeasiblePoint,3> tests{};
+            bool trusted=true;
+            for (int j=0;j<3 && trusted;++j) {
+                const auto& cell=cells[j];
+                const auto it=runtime.find(cell.id);
+                if (it==runtime.end()) {trusted=false; break;}
+                const auto& state=it->second;
+                paid[j]=state.paid_lp;
+                paths[j]=r175::vectorPath(state.artifact.path);
+                digests[j]=state.primal_digest;
+                const auto local=native_evidence->localBound(paid[j].call,paid[j].raw);
+                trusted=paid[j].cutoff>verified_ub && state.artifact_ready && state.lp_complete &&
+                    state.lp_incumbent_epoch==incumbent_epoch-1 &&
+                    state.artifact_incumbent_epoch==incumbent_epoch-1 &&
+                    currentPaidLp(paid[j],cell.id,cell.gamma_L,cell.gamma_U,paid[0].cutoff,
+                        incumbent_epoch-1,state.artifact_generation,state.artifact.sha256) &&
+                    state.lp_gamma_L==cell.gamma_L && state.lp_gamma_U==cell.gamma_U &&
+                    state.artifact.gamma_L==cell.gamma_L && state.artifact.gamma_U==cell.gamma_U &&
+                    state.lp.lower_bound==paid[j].qualified &&
+                    state.lp_artifact_sha256==paid[j].model_sha && local.available &&
+                    local.value==paid[j].qualified && fileSha256(state.artifact.path)==paid[j].model_sha;
+            }
+            double unused=0;
+            trusted=trusted && paidCoverFloor(paid[0],paid[1],paid[2],selected.lower_bound,unused);
+            if (trusted) {
+                for (int j=0;j<3;++j) {
+                    auto& state=runtime.at(cells[j].id);
+                    if (!ensureArtifact(cells[j],state)) {
+                        if (!global_deadline_stop) hard_failure=true;
+                        break;
+                    }
+                    if (state.artifact_incumbent_epoch!=incumbent_epoch ||
+                        state.artifact.gamma_L!=paid[j].lower || state.artifact.gamma_U!=paid[j].upper ||
+                        fileSha256(state.artifact.path)!=state.artifact.sha256) break;
+                    tests[j]=r175::replay(state.artifact.path,paths[j],digests[j],paid[j].raw,
+                                          scheduler.certificateTolerance());
+                    parent_trace<<"{\"event\":\"primal_check\",\"leaf\":"<<std::quoted(cells[j].id)
+                        <<",\"epoch\":"<<incumbent_epoch<<",\"c\":"<<verified_ub
+                        <<",\"process_s\":"<<processElapsedSeconds(options)<<",\"old_call\":"<<paid[j].call
+                        <<",\"point_sha\":"<<std::quoted(digests[j])<<",\"new_sha\":"<<std::quoted(state.artifact.sha256)
+                        <<",\"new_file\":"<<std::quoted(state.artifact.path.filename().string())
+                        <<",\"ok\":"<<tests[j].ok<<",\"residual\":"<<tests[j].residual
+                        <<",\"objective\":"<<tests[j].objective<<",\"rows\":"<<tests[j].rows
+                        <<",\"columns\":"<<tests[j].columns<<"}\n"<<std::flush;
+                }
+                if (hard_failure || global_deadline_stop) break;
+                skip_epoch_lp=r175::noGain(tests,selected.lower_bound,scheduler.certificateTolerance());
+            }
+            parent_trace<<"{\"event\":\"epoch_check\",\"leaf\":"<<std::quoted(selected.id)
+                <<",\"process_s\":"<<processElapsedSeconds(options)<<",\"trusted\":"<<trusted
+                <<",\"b\":"<<selected.lower_bound<<",\"skip\":"<<skip_epoch_lp
+                <<",\"seconds\":"<<std::chrono::duration<double>(PaperClock::now()-started175).count()<<"}\n"<<std::flush;
+        }
+        if (!skip_epoch_lp && !solveLp(selected, selected_state)) {
             if (!global_deadline_stop) hard_failure = true;
             break;
         }
@@ -6932,17 +7046,23 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
                     : refinement.reason) << '\n';
         }
 
+        const bool retained175 = options.round174_am_parent == "s" &&
+            r175::retainAm(selected_state.retained_am_generation,selected_state.artifact_generation,
+                selected_state.artifact_incumbent_epoch,incumbent_epoch,
+                selected_state.artifact.gamma_L==bounded.gamma_L && selected_state.artifact.gamma_U==bounded.gamma_U);
+        bool defer175=false;
         const bool round37_force_prefinement =
             round37_pilot_prefinement_pending &&
             bounded.id == round37_pilot_selection.leaf_id;
         if (!round127Md() && !(options.round65_budget && selected_state.round65_core_due) && !options.round59_single_mip && c6_nonblocking && !round43_active && !round44_active &&
-            !round37_force_prefinement) {
+            !round37_force_prefinement && !build175.building && !r175::rootOnly(schedule175)) {
+            traceChoice("frontier", bounded, selected_state);
             const C6FrontierDecision frontier =
                 evaluateC6FrontierDecision(
                     bounded.lower_bound,
                     otherRelevantBounds(bounded.id),
                     scheduler.certificateTolerance(),
-                    selected_state.c6_frontier_milestone_reached);
+                    schedule175==r175::Schedule::repeat ? false : selected_state.c6_frontier_milestone_reached);
             if (!frontier.valid) {
                 hard_failure = true;
                 result.external_gini_tree_failure_reason =
@@ -6964,7 +7084,21 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
                     "c6_selected_leaf_no_longer_controlling");
                 continue;
             }
-            if (frontier.run_native_target) {
+            bool launch175=frontier.run_native_target;
+            if (launch175 && schedule175!=r175::Schedule::original) {
+                const bool can_probe=!retained175 && !build175.frozen() &&
+                    legacyAdaptiveSplitEligible(bounded.gamma_L,bounded.gamma_U,bounded.split_depth,
+                                                controller_maximum_split_depth,controller_minimum_interval_width);
+                launch175=r175::permitNext(schedule175,can_probe,selected_state.milestones,
+                                           frontier.native_bound_target,scheduler.certificateTolerance());
+                defer175=!launch175 && schedule175==r175::Schedule::am_first;
+                parent_trace<<"{\"event\":\"competition\",\"process_s\":"<<processElapsedSeconds(options)
+                            <<",\"leaf\":"<<std::quoted(bounded.id)<<",\"epoch\":"<<incumbent_epoch
+                            <<",\"target\":"<<frontier.native_bound_target<<",\"can_probe\":"<<can_probe
+                            <<",\"launch\":"<<launch175<<",\"defer\":"<<defer175
+                            <<",\"successes\":"<<selected_state.milestones.count<<"}\n"<<std::flush;
+            }
+            if (launch175) {
                 const C6TargetDisposition disposition =
                     runC6NativeTarget(
                         bounded, selected_state,
@@ -6977,7 +7111,7 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
                 if (disposition == C6TargetDisposition::Deadline) break;
                 continue;
             }
-            if (!frontier.allow_child_lookahead) {
+            if (!frontier.allow_child_lookahead && !frontier.run_native_target) {
                 hard_failure = true;
                 result.external_gini_tree_failure_reason =
                     "c6_frontier_decision_has_no_action";
@@ -7027,11 +7161,7 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
                 "c5_parent_native_target_reached_delayed_atomic_split");
             continue;
         }
-        const bool current_am_retained = options.round174_am_parent == "s" &&
-            selected_state.retained_am_generation >= 0 &&
-            selected_state.retained_am_generation == selected_state.artifact_generation &&
-            selected_state.artifact_incumbent_epoch == incumbent_epoch &&
-            selected_state.artifact.gamma_L == bounded.gamma_L && selected_state.artifact.gamma_U == bounded.gamma_U;
+        const bool current_am_retained = retained175 || build175.frozen() || skip_epoch_lp || schedule175==r175::Schedule::flat;
         const bool eligible = !current_am_retained && !round127Md() && !(options.round65_budget && selected_state.round65_core_due) &&
             !options.round59_single_mip && !round43_active && !round44_active &&
             ((!round40_coarse_start ||
@@ -8384,13 +8514,16 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
                     writePaidIntervalLp(parent_trace, selected_state.paid_lp);
                     parent_trace << ",\"left\":"; writePaidIntervalLp(parent_trace, left.paid_lp);
                     parent_trace << ",\"right\":"; writePaidIntervalLp(parent_trace, right.paid_lp);
+                    writeFrontier(parent_trace, observeFrontier(scheduler, bounded.id, verified_ub,
+                        selected_state.c6_frontier_milestone_reached));
                     writeRound174Cover(parent_trace, scheduler);
                     parent_trace << "}\n" << std::flush;
                     if (register_credit) {
                         writeGlobalTrace(processElapsedSeconds(options), elapsedTelemetry(), "paid_child_cover",
-                                         bounded.id, scheduler.globalLowerBound(), scheduler.globalLowerBound(),
+                                         bounded.id, scheduler.findLeaf(bounded.id)->lower_bound, otherRelevantMinimum(bounded.id),
                                          "qualified_complete_child_cover_outer_registration");
-                        continue; // Original scheduler: prune/reselect, then NEXT before any fresh lookahead.
+                        if (build175.building) build175.terminal.insert(bounded.id);
+                        continue; // Prune and reselect from the registered cover.
                     }
                 }
                 const C6TargetDisposition disposition =
@@ -8631,7 +8764,7 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
                 ++result.external_gini_tree_declined_split_count;
                 backend->discardLeaf(children[0].id);
                 backend->discardLeaf(children[1].id);
-                if (c6_nonblocking) {
+                if (c6_nonblocking && !defer175) {
                     selected_state.c6_children_ready = false;
                     selected_state.c6_cached_children.clear();
                 }
@@ -8653,6 +8786,18 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
         }
         if (hard_failure || global_deadline_stop || split_parent) continue;
 
+        if (build175.building) {
+            build175.terminal.insert(bounded.id);
+            traceChoice("terminal_in_partition",bounded,selected_state);
+            continue;
+        }
+        if (defer175) {
+            // If the gain was not strict, increasing b cannot turn it strict
+            // on this same pair. A cutoff change clears the generation.
+            selected_state.retained_am_generation=selected_state.artifact_generation;
+            traceChoice("deferred_next_after_no_gain",bounded,selected_state);
+            continue;
+        }
         PaperLeafRuntime& terminal_state = runtime[bounded.id];
         terminal_state.terminal_ready = true;
         if (round44_active &&
@@ -9729,6 +9874,15 @@ SolveResult solvePaperExternalGiniTree(const Instance& instance,
         }
     }
 
+    if (build175.building) {
+        const bool closed=!hard_failure && !global_deadline_stop && scheduler.everyRelevantLeafClosed();
+        parent_trace<<"{\"event\":\""<<(closed ? "partition_closed" : "partition_incomplete")
+                    <<"\",\"process_s\":"<<processElapsedSeconds(options)
+                    <<",\"U\":"<<verified_ub<<",\"deadline\":"<<global_deadline_stop
+                    <<",\"failure\":"<<hard_failure;
+        writeRound174Cover(parent_trace,scheduler);
+        parent_trace<<"}\n"<<std::flush;
+    }
     const bool source_state_abandoned=native_evidence && !native_evidence->proofUsable();
     if(source_state_abandoned) {
         // Do not retain a monotone max, closed leaf or contracted half that

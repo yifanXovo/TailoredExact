@@ -1,0 +1,129 @@
+{
+  "utc": "2026-12-13T20:43:20.125105+00:00",
+  "version": "III",
+  "matrix_sha": "7e2cfb9c019b125172b1046d0fe952f8ffac4e29a60a682dea8920b5cc55d930",
+  "layout": "block-local deterministic tar.xz. Copy a same-sha payload only within this block.",
+  "index_sha": "42f5277d27e0cd491ae7f32ceebfd6b4ab51359f854b70a137b8c2e937d45066",
+  "members": 202442,
+  "bytes": 894080617,
+  "packs": [
+    {
+      "name": "block_01.tar.xz",
+      "bytes": 4105020,
+      "sha256": "379ce4d2fcfb6bc3a25bea4737538d82a8756f544a7bd8c76e47b4d2b7b3d068",
+      "unique_payloads": 70978,
+      "runs": [
+        "III_001_K-15-S_S0_C",
+        "III_002_K-15-S_S0_G1",
+        "III_003_K-15-S_S0_Q1",
+        "III_004_K-15-S_S0_J2",
+        "III_005_K-15-S_S0_trim"
+      ]
+    },
+    {
+      "name": "block_02.tar.xz",
+      "bytes": 311780,
+      "sha256": "a01bbbf3d89a982b45dd4c987ac08a0c7756ad1880fd39389c19adafe4c380c9",
+      "unique_payloads": 548,
+      "runs": [
+        "III_006_UC-B20-B_S0_G1",
+        "III_007_UC-B20-B_S0_Q1",
+        "III_008_UC-B20-B_S0_J2",
+        "III_009_UC-B20-B_S0_C"
+      ]
+    },
+    {
+      "name": "block_03.tar.xz",
+      "bytes": 6768052,
+      "sha256": "5612d955002646c9aa0dbed5b5dfb68fec7fbdc2d84cf844bb347e6635e09dcf",
+      "unique_payloads": 111542,
+      "runs": [
+        "III_010_X-20-S_S0_Q1",
+        "III_011_X-20-S_S0_J2",
+        "III_012_X-20-S_S0_trim",
+        "III_013_X-20-S_S0_C",
+        "III_014_X-20-S_S0_G1"
+      ]
+    },
+    {
+      "name": "block_04.tar.xz",
+      "bytes": 3692892,
+      "sha256": "9b7b39e10c1e0d7cd1e5c23c2049cb7ad50ea1f11b3a639a1d6964793b689249",
+      "unique_payloads": 717,
+      "runs": [
+        "III_015_R171-B50-S-C_S0_J2",
+        "III_016_R171-B50-S-C_S0_C",
+        "III_017_R171-B50-S-C_S0_G1",
+        "III_018_R171-B50-S-C_S0_Q1"
+      ]
+    },
+    {
+      "name": "block_05.tar.xz",
+      "bytes": 4479912,
+      "sha256": "6e3aabe34719f02c902cc9bba677419ff80dc441d9f88c6676054831da97e663",
+      "unique_payloads": 1373,
+      "runs": [
+        "III_019_R171-X50-S-C_S0_trim",
+        "III_020_R171-X50-S-C_S0_C",
+        "III_021_R171-X50-S-C_S0_G1",
+        "III_022_R171-X50-S-C_S0_Q1",
+        "III_023_R171-X50-S-C_S0_J2"
+      ]
+    },
+    {
+      "name": "block_06.tar.xz",
+      "bytes": 3451380,
+      "sha256": "f9150b7dbf414da5e808de2255fbad99cc6111d37caa6ee2dfd3751c39daf04d",
+      "unique_payloads": 818,
+      "runs": [
+        "III_024_R171-X50-S-R_S0_G1",
+        "III_025_R171-X50-S-R_S0_Q1",
+        "III_026_R171-X50-S-R_S0_J2",
+        "III_027_R171-X50-S-R_S0_C"
+      ]
+    },
+    {
+      "name": "block_07.tar.xz",
+      "bytes": 3936004,
+      "sha256": "c661f82d587036285ce8a1ed440b48a81508c1be089320cbc7ebdb3f4ababe87",
+      "unique_payloads": 803,
+      "runs": [
+        "III_028_R171-C50-S-C_S0_Q1",
+        "III_029_R171-C50-S-C_S0_J2",
+        "III_030_R171-C50-S-C_S0_C",
+        "III_031_R171-C50-S-C_S0_G1"
+      ]
+    },
+    {
+      "name": "block_08.tar.xz",
+      "bytes": 12206124,
+      "sha256": "1e7a49f0a0451888352e5a03065f6f0000c77731ba61338500b8d7a3be3ca709",
+      "unique_payloads": 683,
+      "runs": [
+        "III_032_PB-C50-S_S0_Q1",
+        "III_033_PB-C50-S_S0_J2",
+        "III_034_PB-C50-S_S0_trim",
+        "III_035_PB-C50-S_S0_C",
+        "III_036_PB-C50-S_S0_G1"
+      ]
+    },
+    {
+      "name": "reference.tar.xz",
+      "bytes": 1035000,
+      "sha256": "9cddbab09c3fa092f0b2b4b3bc074fb901f9d77c8116e00f60a2de556b4c30b6",
+      "unique_payloads": 50,
+      "runs": [
+        "ref_K-15-S",
+        "ref_UC-B20-B",
+        "ref_X-20-S",
+        "ref_R171-B50-S-C",
+        "ref_R171-X50-S-C",
+        "ref_R171-X50-S-R",
+        "ref_R171-C50-S-C",
+        "ref_PB-C50-S"
+      ]
+    }
+  ],
+  "package_s": 98.2856978001073,
+  "packed_bytes": 49447634
+}

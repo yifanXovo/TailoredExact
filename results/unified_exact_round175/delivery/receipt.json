@@ -1,0 +1,145 @@
+{
+  "utc": "2026-12-14T19:28:43.290120+00:00",
+  "scientific_commit": "0354fb59153f7ab860cd2b2d31baf466b6368683",
+  "content_commit": "bc42e3e2ff5ce354c931cfcec6bc4ef957a38ee4",
+  "frozen_data": "a97d4c9621d2eb9e92a32d34ec92aa3c2c8308f1",
+  "pinned_metadata": "26df770dfeaa8f7be191bfb31697fe68f4fbe3d6",
+  "measured_sources": {
+    "I": "dc5389905c95aa4c8547a4b5740c64f305fd46dc",
+    "II": "ed20866cb94217a2d01ef5e72b2a0d733685bab2",
+    "III": "ed20866cb94217a2d01ef5e72b2a0d733685bab2",
+    "IIIx": "ed20866cb94217a2d01ef5e72b2a0d733685bab2",
+    "IIdual": "e1872c2aa3980d45c50266cd719eb87d07db7b97",
+    "IV": "bbc0efbe015b82866835f81ba8eaf5cd452c841f",
+    "IVfollow": "bbc0efbe015b82866835f81ba8eaf5cd452c841f",
+    "IVguard": "bbc0efbe015b82866835f81ba8eaf5cd452c841f",
+    "IVscreen": "bbc0efbe015b82866835f81ba8eaf5cd452c841f",
+    "V": "bbc0efbe015b82866835f81ba8eaf5cd452c841f",
+    "VI": "bbc0efbe015b82866835f81ba8eaf5cd452c841f"
+  },
+  "input_goal_sha": "8df43967f1a326163350eb284b9d457dd9afaf64453f7146c4c50b5cf69132f2",
+  "capsule_index_sha": "1f476351746a892882d1658897cc1848e5487788e898bc828ba7c20c755da178",
+  "capsule_sha": "a1c174a9aea078f733ef2c8511965d2b2196b162e70074c1677d08dd37dfed2b",
+  "pr_at_science": {
+    "number": 237,
+    "url": "https://github.com/yifanXovo/TailoredExact/pull/237",
+    "draft": true,
+    "state": "open",
+    "base": "codex/round174-am-parent-credit",
+    "base_sha": "c8461e46693335bee0221301b4596cc340bbc932",
+    "head": "codex/round175-gi-tbc-stage-optimization",
+    "head_sha": "0354fb59153f7ab860cd2b2d31baf466b6368683",
+    "merged": false,
+    "created_at": "2026-12-14T18:16:36Z"
+  },
+  "total": {
+    "positions": 196,
+    "nominal_s": 204960,
+    "actual_s": 158847.94046810456,
+    "LP": 1459,
+    "MIP": 204,
+    "uncommitted_s": 47040,
+    "full_runs": 180,
+    "pairs": 161,
+    "checkpoints": 720,
+    "paired_snapshots": 644,
+    "status": {
+      "CERT": 54,
+      "OPEN": 126
+    },
+    "stages": {
+      "I": {
+        "positions": 64,
+        "nominal_s": 64320,
+        "actual_s": 54847.36937469896,
+        "LP": 166,
+        "MIP": 76,
+        "CERT": 20,
+        "OPEN": 44,
+        "limit_s": 64800,
+        "uncommitted_s": 480
+      },
+      "II": {
+        "positions": 16,
+        "nominal_s": 19440,
+        "actual_s": 4690.064020397142,
+        "LP": 791,
+        "MIP": 0,
+        "LP diagnostics": 16,
+        "limit_s": 21600,
+        "uncommitted_s": 2160
+      },
+      "III": {
+        "positions": 49,
+        "nominal_s": 50400,
+        "actual_s": 39043.786777001806,
+        "LP": 191,
+        "MIP": 49,
+        "CERT": 18,
+        "OPEN": 31,
+        "limit_s": 50400,
+        "uncommitted_s": 0
+      },
+      "IV": {
+        "positions": 42,
+        "nominal_s": 41400,
+        "actual_s": 36002.794291002676,
+        "LP": 246,
+        "MIP": 46,
+        "CERT": 9,
+        "OPEN": 33,
+        "limit_s": 43200,
+        "uncommitted_s": 1800
+      },
+      "V": {
+        "positions": 21,
+        "nominal_s": 27000,
+        "actual_s": 21887.63796510361,
+        "LP": 53,
+        "MIP": 27,
+        "CERT": 7,
+        "OPEN": 14,
+        "limit_s": 36000,
+        "uncommitted_s": 9000
+      },
+      "VI": {
+        "positions": 4,
+        "nominal_s": 2400,
+        "actual_s": 2376.2880399003625,
+        "LP": 12,
+        "MIP": 6,
+        "OPEN": 4,
+        "limit_s": 28800,
+        "uncommitted_s": 26400
+      },
+      "QA": {
+        "limit_s": 7200,
+        "uncommitted_s": 7200
+      }
+    },
+    "versions": [
+      "I",
+      "II",
+      "IIdual",
+      "III",
+      "IIIx",
+      "IV",
+      "IVscreen",
+      "IVguard",
+      "IVfollow",
+      "V",
+      "VI"
+    ]
+  },
+  "start": "2026-12-12T20:18:00+00:00",
+  "end_including_public_replay": "2026-12-14T19:28:08.250520+00:00",
+  "conservative_upper_s": 169808.25052,
+  "limit_s": 345600,
+  "recovery": "All public objects fetched directly by scientific Git identity with no local payload fallback. All member lengths and hashes verified. Reconstructed four I, three IV and 21 V controllers, all V pairs and six II scopes. Zero further Optimize calls.",
+  "public_recovery_sha": "72c1cce996f5740fc28a39a33fdb1acf44be952e46d6c5f31b35411d94cc1362",
+  "original_raw_check_sha": "8a4bd9a6cef35ab4b8a2c751b97ed20279a0aebc283b6000d00a2c8cbb44117a",
+  "master_sha": "3528bea18b15f0ae67fe99a057ea4ceefb78b3ef43c1b59be2abdf7f2b0a440d",
+  "review_1": "37d7eb49d4c1a504bba1da01d735f0ec0ada8cfb8bc91032fc67a4145b7812af",
+  "review_2": "4fb59e4f435731b10e1a1436344478955f894774f97d94d4f2f6a05980ac0d1f",
+  "protected_unchanged_before_cleanup": true
+}

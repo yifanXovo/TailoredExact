@@ -1,0 +1,81 @@
+{
+  "exporter_sha": "053c4c418be49670b61720214230a5f0f299051cae040119bfd74584f9b0d419",
+  "pe_sha": "a150905606c6ce0e4053777a7cfcd08b2b996dc13b2be08a4617c82631331d8e",
+  "utc": "2026-12-14T09:11:12.979558+00:00",
+  "inputs": {
+    "K-15-S": {
+      "model": {
+        "optimizer_calls": 0,
+        "canonical_sha256": "f93e47b49db8b8e04fc93e2d92324b94f7a0caad924e5b70ef2079f0fd7e8ca9",
+        "rows": 2199,
+        "columns": 976,
+        "nonzeros": 9570,
+        "fingerprint": 986651534
+      },
+      "facts": {
+        "path": "raw/round175/reference/IVguard/K-15-S/original.lp",
+        "SHA": "f93e47b49db8b8e04fc93e2d92324b94f7a0caad924e5b70ef2079f0fd7e8ca9",
+        "rows": 2199,
+        "columns": 976,
+        "quantity_columns": 60,
+        "quantity_type": "I",
+        "direction_columns": 30,
+        "frozen_A_B_rows_checked": 0,
+        "route_load_Y_integer": true,
+        "state_assignment_direction_binary": true
+      },
+      "paid_to_science_s": 0.14521490037441254,
+      "matched_native_rows_columns": true,
+      "input_sha": "fc50f41438436f7771197a40616e0557fb53865bb0d7117f304bd8e281af402f",
+      "dual_parsers": true,
+      "members": {
+        "build.json": "0348d6820cb81c7e221fc4a6506e9c6c90298e3a19b8da45c15312e5238dde83",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "native_columns.csv": "ae5a978ee950ce12680e8bd50b8f7dfbd4c59db7cff44abcbc45028f5074825d",
+        "native_metadata.json": "d8681af3b47077d27b177f5d79f88a138c32227d5bbeb2dd00dc28a0201573df",
+        "native_rows.csv": "7d7451c562c41ca68444dd845ed842cc6db6178bbc332833c5e31232caaf0550",
+        "native_version.json": "390282e92074291696af4ce91427d14f0a536f18bad2c1c0521c6a35a33153dc",
+        "original.lp": "f93e47b49db8b8e04fc93e2d92324b94f7a0caad924e5b70ef2079f0fd7e8ca9",
+        "receipt.json": "294cc6d447064e1fd832002613cf0de66dd805d1131ca106603c7d93d5ae60b9"
+      }
+    },
+    "R171-X50-S-C": {
+      "model": {
+        "optimizer_calls": 0,
+        "canonical_sha256": "cf82acede3592444e47722085af14f8da3617286a501c0935a745d9ecb7420a3",
+        "rows": 27314,
+        "columns": 10310,
+        "nonzeros": 134520,
+        "fingerprint": 271686030
+      },
+      "facts": {
+        "path": "raw/round175/reference/IVguard/R171-X50-S-C/original.lp",
+        "SHA": "cf82acede3592444e47722085af14f8da3617286a501c0935a745d9ecb7420a3",
+        "rows": 27314,
+        "columns": 10310,
+        "quantity_columns": 300,
+        "quantity_type": "I",
+        "direction_columns": 150,
+        "frozen_A_B_rows_checked": 0,
+        "route_load_Y_integer": true,
+        "state_assignment_direction_binary": true
+      },
+      "paid_to_science_s": 0.25766259990632534,
+      "matched_native_rows_columns": true,
+      "input_sha": "36db3e2c649d38312ee23c9281895a28bce0dc06afa38598e261afbd01d012f5",
+      "dual_parsers": true,
+      "members": {
+        "build.json": "ed8a9b3a2f179ce9b1c7a47605968ed2312a70dd65a4fb710107f084580c4bef",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "native_columns.csv": "e7c7d1362e38e8df86951fc3265835b94b7b3103b875760a78d5fbaa78537118",
+        "native_metadata.json": "1f67296b1e7933be22fcadac4e94ff254468189e9e0c6bb6ee881656d94f81c6",
+        "native_rows.csv": "f4b451fca49ac02fc21117f8a24f1ff231f027530d87a1ab2f288cd5b2c4aa65",
+        "native_version.json": "390282e92074291696af4ce91427d14f0a536f18bad2c1c0521c6a35a33153dc",
+        "original.lp": "cf82acede3592444e47722085af14f8da3617286a501c0935a745d9ecb7420a3",
+        "receipt.json": "b87517d561da19bd26b9eb6cb87d271be85904c179ee28bd7a4129baf50b50ca"
+      }
+    }
+  },
+  "session_seconds": 0.7536625862121582,
+  "Optimize": 0
+}

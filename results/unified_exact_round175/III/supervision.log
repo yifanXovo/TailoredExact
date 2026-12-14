@@ -1,0 +1,260 @@
+BLOCK 1 III through 5 2026-12-13T13:23:08.351441+00:00
+START III_001_K-15-S_S0_C 2026-12-13T13:23:08.956994+00:00
+RETURN III_001_K-15-S_S0_C 110.09472239948809 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+START III_002_K-15-S_S0_G1 2026-12-13T13:24:59.264948+00:00
+RETURN III_002_K-15-S_S0_G1 98.3410614002496 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648818555662, 'gap': 6.762452051469507e-10, 'strict_certified_original_problem': True}
+START III_003_K-15-S_S0_Q1 2026-12-13T13:26:37.822510+00:00
+RETURN III_003_K-15-S_S0_Q1 163.61874870024621 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648779802525, 'gap': 7.219455604211583e-09, 'strict_certified_original_problem': True}
+START III_004_K-15-S_S0_J2 2026-12-13T13:29:21.655545+00:00
+RETURN III_004_K-15-S_S0_J2 96.24477950017899 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648822560816, 'gap': 1.4996303956379033e-15, 'strict_certified_original_problem': True}
+START III_005_K-15-S_S0_trim 2026-12-13T13:30:58.118453+00:00
+RETURN III_005_K-15-S_S0_trim 109.78203610051423 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648822560815, 'gap': 1.687084195092641e-15, 'strict_certified_original_problem': True}
+REVIEWED III_001_K-15-S_S0_C CERT
+REVIEWED III_002_K-15-S_S0_G1 CERT
+REVIEWED III_003_K-15-S_S0_Q1 CERT
+REVIEWED III_004_K-15-S_S0_J2 CERT
+REVIEWED III_005_K-15-S_S0_trim CERT
+III 5 full solves 4 comparisons 15 policies and matrices checked
+CHECKED III 1 5 2026-12-13T13:32:52.376852+00:00
+BLOCK 2 III through 9 2026-12-13T13:32:52.376852+00:00
+RETURN III_001_K-15-S_S0_C 110.09472239948809 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN III_002_K-15-S_S0_G1 98.3410614002496 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648818555662, 'gap': 6.762452051469507e-10, 'strict_certified_original_problem': True}
+RETURN III_003_K-15-S_S0_Q1 163.61874870024621 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648779802525, 'gap': 7.219455604211583e-09, 'strict_certified_original_problem': True}
+RETURN III_004_K-15-S_S0_J2 96.24477950017899 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648822560816, 'gap': 1.4996303956379033e-15, 'strict_certified_original_problem': True}
+RETURN III_005_K-15-S_S0_trim 109.78203610051423 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648822560815, 'gap': 1.687084195092641e-15, 'strict_certified_original_problem': True}
+START III_006_UC-B20-B_S0_G1 2026-12-13T13:32:53.191222+00:00
+RETURN III_006_UC-B20-B_S0_G1 1.5072421999648213 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+START III_007_UC-B20-B_S0_Q1 2026-12-13T13:32:54.911286+00:00
+RETURN III_007_UC-B20-B_S0_Q1 1.4378361999988556 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+START III_008_UC-B20-B_S0_J2 2026-12-13T13:32:56.559846+00:00
+RETURN III_008_UC-B20-B_S0_J2 1.436863699927926 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+START III_009_UC-B20-B_S0_C 2026-12-13T13:32:58.209991+00:00
+RETURN III_009_UC-B20-B_S0_C 1.4540824005380273 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+REVIEWED III_006_UC-B20-B_S0_G1 CERT
+REVIEWED III_007_UC-B20-B_S0_Q1 CERT
+REVIEWED III_008_UC-B20-B_S0_J2 CERT
+REVIEWED III_009_UC-B20-B_S0_C CERT
+III 9 full solves 7 comparisons 51 policies and matrices checked
+CHECKED III 2 9 2026-12-13T13:33:03.282676+00:00
+BLOCK 3 III through 14 2026-12-13T13:33:03.282676+00:00
+RETURN III_001_K-15-S_S0_C 110.09472239948809 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN III_002_K-15-S_S0_G1 98.3410614002496 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648818555662, 'gap': 6.762452051469507e-10, 'strict_certified_original_problem': True}
+RETURN III_003_K-15-S_S0_Q1 163.61874870024621 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648779802525, 'gap': 7.219455604211583e-09, 'strict_certified_original_problem': True}
+RETURN III_004_K-15-S_S0_J2 96.24477950017899 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648822560816, 'gap': 1.4996303956379033e-15, 'strict_certified_original_problem': True}
+RETURN III_005_K-15-S_S0_trim 109.78203610051423 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648822560815, 'gap': 1.687084195092641e-15, 'strict_certified_original_problem': True}
+RETURN III_006_UC-B20-B_S0_G1 1.5072421999648213 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN III_007_UC-B20-B_S0_Q1 1.4378361999988556 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN III_008_UC-B20-B_S0_J2 1.436863699927926 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN III_009_UC-B20-B_S0_C 1.4540824005380273 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+START III_010_X-20-S_S0_Q1 2026-12-13T13:33:04.266226+00:00
+RETURN III_010_X-20-S_S0_Q1 477.7731579001993 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034299474523, 'gap': 2.3915213485840095e-09, 'strict_certified_original_problem': True}
+START III_011_X-20-S_S0_J2 2026-12-13T13:41:02.257386+00:00
+RETURN III_011_X-20-S_S0_J2 480.5697579998523 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+START III_012_X-20-S_S0_trim 2026-12-13T13:49:03.044035+00:00
+RETURN III_012_X-20-S_S0_trim 503.2684114007279 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034309760536, 'gap': 6.453232784644821e-16, 'strict_certified_original_problem': True}
+START III_013_X-20-S_S0_C 2026-12-13T13:57:26.543897+00:00
+RETURN III_013_X-20-S_S0_C 482.72221389971673 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+START III_014_X-20-S_S0_G1 2026-12-13T14:05:29.488873+00:00
+RETURN III_014_X-20-S_S0_G1 346.5062362002209 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034286132059, 'gap': 5.493673852995008e-09, 'strict_certified_original_problem': True}
+REVIEWED III_010_X-20-S_S0_Q1 CERT
+REVIEWED III_011_X-20-S_S0_J2 CERT
+REVIEWED III_012_X-20-S_S0_trim CERT
+REVIEWED III_013_X-20-S_S0_C CERT
+REVIEWED III_014_X-20-S_S0_G1 CERT
+III 14 full solves 11 comparisons 66 policies and matrices checked
+CHECKED III 3 14 2026-12-13T14:11:24.804820+00:00
+BLOCK 4 III through 18 2026-12-13T14:11:24.804820+00:00
+RETURN III_001_K-15-S_S0_C 110.09472239948809 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN III_002_K-15-S_S0_G1 98.3410614002496 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648818555662, 'gap': 6.762452051469507e-10, 'strict_certified_original_problem': True}
+RETURN III_003_K-15-S_S0_Q1 163.61874870024621 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648779802525, 'gap': 7.219455604211583e-09, 'strict_certified_original_problem': True}
+RETURN III_004_K-15-S_S0_J2 96.24477950017899 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648822560816, 'gap': 1.4996303956379033e-15, 'strict_certified_original_problem': True}
+RETURN III_005_K-15-S_S0_trim 109.78203610051423 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648822560815, 'gap': 1.687084195092641e-15, 'strict_certified_original_problem': True}
+RETURN III_006_UC-B20-B_S0_G1 1.5072421999648213 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN III_007_UC-B20-B_S0_Q1 1.4378361999988556 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN III_008_UC-B20-B_S0_J2 1.436863699927926 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN III_009_UC-B20-B_S0_C 1.4540824005380273 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN III_010_X-20-S_S0_Q1 477.7731579001993 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034299474523, 'gap': 2.3915213485840095e-09, 'strict_certified_original_problem': True}
+RETURN III_011_X-20-S_S0_J2 480.5697579998523 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN III_012_X-20-S_S0_trim 503.2684114007279 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034309760536, 'gap': 6.453232784644821e-16, 'strict_certified_original_problem': True}
+RETURN III_013_X-20-S_S0_C 482.72221389971673 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN III_014_X-20-S_S0_G1 346.5062362002209 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034286132059, 'gap': 5.493673852995008e-09, 'strict_certified_original_problem': True}
+START III_015_R171-B50-S-C_S0_J2 2026-12-13T14:11:26.074718+00:00
+RETURN III_015_R171-B50-S-C_S0_J2 1194.1316994000226 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.4341063785103965, 'gap': 0.3355544374446241, 'strict_certified_original_problem': False}
+START III_016_R171-B50-S-C_S0_C 2026-12-13T14:31:20.428078+00:00
+RETURN III_016_R171-B50-S-C_S0_C 1194.1207618992776 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43229027340756565, 'gap': 0.338334177702878, 'strict_certified_original_problem': False}
+START III_017_R171-B50-S-C_S0_G1 2026-12-13T14:51:14.765454+00:00
+RETURN III_017_R171-B50-S-C_S0_G1 1194.1185921998695 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6540687550046793, 'lower_bound': 0.43870541559418536, 'gap': 0.3292671263725986, 'strict_certified_original_problem': False}
+START III_018_R171-B50-S-C_S0_Q1 2026-12-13T15:11:09.104785+00:00
+RETURN III_018_R171-B50-S-C_S0_Q1 1194.098000000231 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.632120769180581, 'lower_bound': 0.41023894516279846, 'gap': 0.3510117604669251, 'strict_certified_original_problem': False}
+REVIEWED III_015_R171-B50-S-C_S0_J2 OPEN
+REVIEWED III_016_R171-B50-S-C_S0_C OPEN
+REVIEWED III_017_R171-B50-S-C_S0_G1 OPEN
+REVIEWED III_018_R171-B50-S-C_S0_Q1 OPEN
+III 18 full solves 14 comparisons 78 policies and matrices checked
+CHECKED III 4 18 2026-12-13T15:31:19.390790+00:00
+BLOCK 5 III through 23 2026-12-13T15:31:19.390790+00:00
+RETURN III_001_K-15-S_S0_C 110.09472239948809 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN III_002_K-15-S_S0_G1 98.3410614002496 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648818555662, 'gap': 6.762452051469507e-10, 'strict_certified_original_problem': True}
+RETURN III_003_K-15-S_S0_Q1 163.61874870024621 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648779802525, 'gap': 7.219455604211583e-09, 'strict_certified_original_problem': True}
+RETURN III_004_K-15-S_S0_J2 96.24477950017899 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648822560816, 'gap': 1.4996303956379033e-15, 'strict_certified_original_problem': True}
+RETURN III_005_K-15-S_S0_trim 109.78203610051423 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648822560815, 'gap': 1.687084195092641e-15, 'strict_certified_original_problem': True}
+RETURN III_006_UC-B20-B_S0_G1 1.5072421999648213 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN III_007_UC-B20-B_S0_Q1 1.4378361999988556 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN III_008_UC-B20-B_S0_J2 1.436863699927926 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN III_009_UC-B20-B_S0_C 1.4540824005380273 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN III_010_X-20-S_S0_Q1 477.7731579001993 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034299474523, 'gap': 2.3915213485840095e-09, 'strict_certified_original_problem': True}
+RETURN III_011_X-20-S_S0_J2 480.5697579998523 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN III_012_X-20-S_S0_trim 503.2684114007279 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034309760536, 'gap': 6.453232784644821e-16, 'strict_certified_original_problem': True}
+RETURN III_013_X-20-S_S0_C 482.72221389971673 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN III_014_X-20-S_S0_G1 346.5062362002209 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034286132059, 'gap': 5.493673852995008e-09, 'strict_certified_original_problem': True}
+RETURN III_015_R171-B50-S-C_S0_J2 1194.1316994000226 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.4341063785103965, 'gap': 0.3355544374446241, 'strict_certified_original_problem': False}
+RETURN III_016_R171-B50-S-C_S0_C 1194.1207618992776 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43229027340756565, 'gap': 0.338334177702878, 'strict_certified_original_problem': False}
+RETURN III_017_R171-B50-S-C_S0_G1 1194.1185921998695 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6540687550046793, 'lower_bound': 0.43870541559418536, 'gap': 0.3292671263725986, 'strict_certified_original_problem': False}
+RETURN III_018_R171-B50-S-C_S0_Q1 1194.098000000231 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.632120769180581, 'lower_bound': 0.41023894516279846, 'gap': 0.3510117604669251, 'strict_certified_original_problem': False}
+START III_019_R171-X50-S-C_S0_trim 2026-12-13T15:31:20.894812+00:00
+RETURN III_019_R171-X50-S-C_S0_trim 1194.1062767999247 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6375846185088443, 'lower_bound': 0.4440524146588532, 'gap': 0.30353963729961986, 'strict_certified_original_problem': False}
+START III_020_R171-X50-S-C_S0_C 2026-12-13T15:51:15.224642+00:00
+RETURN III_020_R171-X50-S-C_S0_C 1194.0941282995045 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+START III_021_R171-X50-S-C_S0_G1 2026-12-13T16:11:09.543906+00:00
+RETURN III_021_R171-X50-S-C_S0_G1 1194.1048434004188 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6530777457402245, 'lower_bound': 0.44450170805799655, 'gap': 0.319373978125406, 'strict_certified_original_problem': False}
+START III_022_R171-X50-S-C_S0_Q1 2026-12-13T16:31:03.870209+00:00
+RETURN III_022_R171-X50-S-C_S0_Q1 1194.0925970999524 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6206608837031053, 'lower_bound': 0.44516380006243644, 'gap': 0.2827584084139228, 'strict_certified_original_problem': False}
+START III_023_R171-X50-S-C_S0_J2 2026-12-13T16:50:58.182897+00:00
+RETURN III_023_R171-X50-S-C_S0_J2 1194.0979319000617 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6623013552858186, 'lower_bound': 0.43865134229609376, 'gap': 0.33768617745498625, 'strict_certified_original_problem': False}
+REVIEWED III_019_R171-X50-S-C_S0_trim OPEN
+REVIEWED III_020_R171-X50-S-C_S0_C OPEN
+REVIEWED III_021_R171-X50-S-C_S0_G1 OPEN
+REVIEWED III_022_R171-X50-S-C_S0_Q1 OPEN
+REVIEWED III_023_R171-X50-S-C_S0_J2 OPEN
+III 23 full solves 18 comparisons 93 policies and matrices checked
+CHECKED III 5 23 2026-12-13T17:11:12.146555+00:00
+BLOCK 6 III through 27 2026-12-13T17:11:12.146555+00:00
+RETURN III_001_K-15-S_S0_C 110.09472239948809 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN III_002_K-15-S_S0_G1 98.3410614002496 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648818555662, 'gap': 6.762452051469507e-10, 'strict_certified_original_problem': True}
+RETURN III_003_K-15-S_S0_Q1 163.61874870024621 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648779802525, 'gap': 7.219455604211583e-09, 'strict_certified_original_problem': True}
+RETURN III_004_K-15-S_S0_J2 96.24477950017899 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648822560816, 'gap': 1.4996303956379033e-15, 'strict_certified_original_problem': True}
+RETURN III_005_K-15-S_S0_trim 109.78203610051423 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648822560815, 'gap': 1.687084195092641e-15, 'strict_certified_original_problem': True}
+RETURN III_006_UC-B20-B_S0_G1 1.5072421999648213 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN III_007_UC-B20-B_S0_Q1 1.4378361999988556 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN III_008_UC-B20-B_S0_J2 1.436863699927926 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN III_009_UC-B20-B_S0_C 1.4540824005380273 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN III_010_X-20-S_S0_Q1 477.7731579001993 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034299474523, 'gap': 2.3915213485840095e-09, 'strict_certified_original_problem': True}
+RETURN III_011_X-20-S_S0_J2 480.5697579998523 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN III_012_X-20-S_S0_trim 503.2684114007279 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034309760536, 'gap': 6.453232784644821e-16, 'strict_certified_original_problem': True}
+RETURN III_013_X-20-S_S0_C 482.72221389971673 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN III_014_X-20-S_S0_G1 346.5062362002209 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034286132059, 'gap': 5.493673852995008e-09, 'strict_certified_original_problem': True}
+RETURN III_015_R171-B50-S-C_S0_J2 1194.1316994000226 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.4341063785103965, 'gap': 0.3355544374446241, 'strict_certified_original_problem': False}
+RETURN III_016_R171-B50-S-C_S0_C 1194.1207618992776 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43229027340756565, 'gap': 0.338334177702878, 'strict_certified_original_problem': False}
+RETURN III_017_R171-B50-S-C_S0_G1 1194.1185921998695 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6540687550046793, 'lower_bound': 0.43870541559418536, 'gap': 0.3292671263725986, 'strict_certified_original_problem': False}
+RETURN III_018_R171-B50-S-C_S0_Q1 1194.098000000231 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.632120769180581, 'lower_bound': 0.41023894516279846, 'gap': 0.3510117604669251, 'strict_certified_original_problem': False}
+RETURN III_019_R171-X50-S-C_S0_trim 1194.1062767999247 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6375846185088443, 'lower_bound': 0.4440524146588532, 'gap': 0.30353963729961986, 'strict_certified_original_problem': False}
+RETURN III_020_R171-X50-S-C_S0_C 1194.0941282995045 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN III_021_R171-X50-S-C_S0_G1 1194.1048434004188 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6530777457402245, 'lower_bound': 0.44450170805799655, 'gap': 0.319373978125406, 'strict_certified_original_problem': False}
+RETURN III_022_R171-X50-S-C_S0_Q1 1194.0925970999524 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6206608837031053, 'lower_bound': 0.44516380006243644, 'gap': 0.2827584084139228, 'strict_certified_original_problem': False}
+RETURN III_023_R171-X50-S-C_S0_J2 1194.0979319000617 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6623013552858186, 'lower_bound': 0.43865134229609376, 'gap': 0.33768617745498625, 'strict_certified_original_problem': False}
+START III_024_R171-X50-S-R_S0_G1 2026-12-13T17:11:13.905246+00:00
+RETURN III_024_R171-X50-S-R_S0_G1 1194.0929447999224 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8646564985229496, 'lower_bound': 0.5902445048493039, 'gap': 0.3173653284771586, 'strict_certified_original_problem': False}
+START III_025_R171-X50-S-R_S0_Q1 2026-12-13T17:31:08.221617+00:00
+RETURN III_025_R171-X50-S-R_S0_Q1 1194.0912370001897 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8690694637670672, 'lower_bound': 0.5574808295087914, 'gap': 0.35853133408653454, 'strict_certified_original_problem': False}
+START III_026_R171-X50-S-R_S0_J2 2026-12-13T17:51:02.542327+00:00
+RETURN III_026_R171-X50-S-R_S0_J2 1194.0916432999074 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8632347158892839, 'lower_bound': 0.5499576396846971, 'gap': 0.3629106550491962, 'strict_certified_original_problem': False}
+START III_027_R171-X50-S-R_S0_C 2026-12-13T18:10:56.860222+00:00
+RETURN III_027_R171-X50-S-R_S0_C 1194.0880077993497 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5513537786926727, 'gap': 0.3465001527786051, 'strict_certified_original_problem': False}
+REVIEWED III_024_R171-X50-S-R_S0_G1 OPEN
+REVIEWED III_025_R171-X50-S-R_S0_Q1 OPEN
+REVIEWED III_026_R171-X50-S-R_S0_J2 OPEN
+REVIEWED III_027_R171-X50-S-R_S0_C OPEN
+III 27 full solves 21 comparisons 105 policies and matrices checked
+CHECKED III 6 27 2026-12-13T18:31:08.853014+00:00
+BLOCK 7 III through 31 2026-12-13T18:31:08.853014+00:00
+RETURN III_001_K-15-S_S0_C 110.09472239948809 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN III_002_K-15-S_S0_G1 98.3410614002496 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648818555662, 'gap': 6.762452051469507e-10, 'strict_certified_original_problem': True}
+RETURN III_003_K-15-S_S0_Q1 163.61874870024621 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648779802525, 'gap': 7.219455604211583e-09, 'strict_certified_original_problem': True}
+RETURN III_004_K-15-S_S0_J2 96.24477950017899 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648822560816, 'gap': 1.4996303956379033e-15, 'strict_certified_original_problem': True}
+RETURN III_005_K-15-S_S0_trim 109.78203610051423 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648822560815, 'gap': 1.687084195092641e-15, 'strict_certified_original_problem': True}
+RETURN III_006_UC-B20-B_S0_G1 1.5072421999648213 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN III_007_UC-B20-B_S0_Q1 1.4378361999988556 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN III_008_UC-B20-B_S0_J2 1.436863699927926 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN III_009_UC-B20-B_S0_C 1.4540824005380273 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN III_010_X-20-S_S0_Q1 477.7731579001993 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034299474523, 'gap': 2.3915213485840095e-09, 'strict_certified_original_problem': True}
+RETURN III_011_X-20-S_S0_J2 480.5697579998523 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN III_012_X-20-S_S0_trim 503.2684114007279 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034309760536, 'gap': 6.453232784644821e-16, 'strict_certified_original_problem': True}
+RETURN III_013_X-20-S_S0_C 482.72221389971673 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN III_014_X-20-S_S0_G1 346.5062362002209 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034286132059, 'gap': 5.493673852995008e-09, 'strict_certified_original_problem': True}
+RETURN III_015_R171-B50-S-C_S0_J2 1194.1316994000226 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.4341063785103965, 'gap': 0.3355544374446241, 'strict_certified_original_problem': False}
+RETURN III_016_R171-B50-S-C_S0_C 1194.1207618992776 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43229027340756565, 'gap': 0.338334177702878, 'strict_certified_original_problem': False}
+RETURN III_017_R171-B50-S-C_S0_G1 1194.1185921998695 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6540687550046793, 'lower_bound': 0.43870541559418536, 'gap': 0.3292671263725986, 'strict_certified_original_problem': False}
+RETURN III_018_R171-B50-S-C_S0_Q1 1194.098000000231 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.632120769180581, 'lower_bound': 0.41023894516279846, 'gap': 0.3510117604669251, 'strict_certified_original_problem': False}
+RETURN III_019_R171-X50-S-C_S0_trim 1194.1062767999247 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6375846185088443, 'lower_bound': 0.4440524146588532, 'gap': 0.30353963729961986, 'strict_certified_original_problem': False}
+RETURN III_020_R171-X50-S-C_S0_C 1194.0941282995045 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN III_021_R171-X50-S-C_S0_G1 1194.1048434004188 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6530777457402245, 'lower_bound': 0.44450170805799655, 'gap': 0.319373978125406, 'strict_certified_original_problem': False}
+RETURN III_022_R171-X50-S-C_S0_Q1 1194.0925970999524 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6206608837031053, 'lower_bound': 0.44516380006243644, 'gap': 0.2827584084139228, 'strict_certified_original_problem': False}
+RETURN III_023_R171-X50-S-C_S0_J2 1194.0979319000617 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6623013552858186, 'lower_bound': 0.43865134229609376, 'gap': 0.33768617745498625, 'strict_certified_original_problem': False}
+RETURN III_024_R171-X50-S-R_S0_G1 1194.0929447999224 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8646564985229496, 'lower_bound': 0.5902445048493039, 'gap': 0.3173653284771586, 'strict_certified_original_problem': False}
+RETURN III_025_R171-X50-S-R_S0_Q1 1194.0912370001897 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8690694637670672, 'lower_bound': 0.5574808295087914, 'gap': 0.35853133408653454, 'strict_certified_original_problem': False}
+RETURN III_026_R171-X50-S-R_S0_J2 1194.0916432999074 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8632347158892839, 'lower_bound': 0.5499576396846971, 'gap': 0.3629106550491962, 'strict_certified_original_problem': False}
+RETURN III_027_R171-X50-S-R_S0_C 1194.0880077993497 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5513537786926727, 'gap': 0.3465001527786051, 'strict_certified_original_problem': False}
+START III_028_R171-C50-S-C_S0_Q1 2026-12-13T18:31:10.819270+00:00
+RETURN III_028_R171-C50-S-C_S0_Q1 1194.0884456001222 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.5515323553636257, 'lower_bound': 0.34548059013424787, 'gap': 0.37359868958826126, 'strict_certified_original_problem': False}
+START III_029_R171-C50-S-C_S0_J2 2026-12-13T18:51:05.135878+00:00
+RETURN III_029_R171-C50-S-C_S0_J2 1194.1031785998493 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.536922587001196, 'lower_bound': 0.35723396568385823, 'gap': 0.33466392673277034, 'strict_certified_original_problem': False}
+START III_030_R171-C50-S-C_S0_C 2026-12-13T19:10:59.463549+00:00
+RETURN III_030_R171-C50-S-C_S0_C 1194.09482640028 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.536922587001196, 'lower_bound': 0.35723396568385823, 'gap': 0.33466392673277034, 'strict_certified_original_problem': False}
+START III_031_R171-C50-S-C_S0_G1 2026-12-13T19:30:53.789671+00:00
+RETURN III_031_R171-C50-S-C_S0_G1 1194.1116297999397 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.5510027422371184, 'lower_bound': 0.3619024494250309, 'gap': 0.3431930157812357, 'strict_certified_original_problem': False}
+REVIEWED III_028_R171-C50-S-C_S0_Q1 OPEN
+REVIEWED III_029_R171-C50-S-C_S0_J2 OPEN
+REVIEWED III_030_R171-C50-S-C_S0_C OPEN
+REVIEWED III_031_R171-C50-S-C_S0_G1 OPEN
+III 31 full solves 24 comparisons 117 policies and matrices checked
+CHECKED III 7 31 2026-12-13T19:51:08.321590+00:00
+BLOCK 8 III through 36 2026-12-13T19:51:08.321590+00:00
+RETURN III_001_K-15-S_S0_C 110.09472239948809 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648792385111, 'gap': 5.094969337824449e-09, 'strict_certified_original_problem': True}
+RETURN III_002_K-15-S_S0_G1 98.3410614002496 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648818555662, 'gap': 6.762452051469507e-10, 'strict_certified_original_problem': True}
+RETURN III_003_K-15-S_S0_Q1 163.61874870024621 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648779802525, 'gap': 7.219455604211583e-09, 'strict_certified_original_problem': True}
+RETURN III_004_K-15-S_S0_J2 96.24477950017899 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648822560816, 'gap': 1.4996303956379033e-15, 'strict_certified_original_problem': True}
+RETURN III_005_K-15-S_S0_trim 109.78203610051423 {'status': 'optimal', 'upper_bound': 0.5922648822560825, 'lower_bound': 0.5922648822560815, 'gap': 1.687084195092641e-15, 'strict_certified_original_problem': True}
+RETURN III_006_UC-B20-B_S0_G1 1.5072421999648213 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN III_007_UC-B20-B_S0_Q1 1.4378361999988556 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN III_008_UC-B20-B_S0_J2 1.436863699927926 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702925, 'gap': 3.84603994599611e-16, 'strict_certified_original_problem': True}
+RETURN III_009_UC-B20-B_S0_C 1.4540824005380273 {'status': 'optimal', 'upper_bound': 0.5773330699702928, 'lower_bound': 0.5773330699702927, 'gap': 1.923019972998055e-16, 'strict_certified_original_problem': True}
+RETURN III_010_X-20-S_S0_Q1 477.7731579001993 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034299474523, 'gap': 2.3915213485840095e-09, 'strict_certified_original_problem': True}
+RETURN III_011_X-20-S_S0_J2 480.5697579998523 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN III_012_X-20-S_S0_trim 503.2684114007279 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034309760536, 'gap': 6.453232784644821e-16, 'strict_certified_original_problem': True}
+RETURN III_013_X-20-S_S0_C 482.72221389971673 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.43010342791005834, 'gap': 7.128507452432674e-09, 'strict_certified_original_problem': True}
+RETURN III_014_X-20-S_S0_G1 346.5062362002209 {'status': 'optimal', 'upper_bound': 0.43010343097605386, 'lower_bound': 0.4301034286132059, 'gap': 5.493673852995008e-09, 'strict_certified_original_problem': True}
+RETURN III_015_R171-B50-S-C_S0_J2 1194.1316994000226 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.4341063785103965, 'gap': 0.3355544374446241, 'strict_certified_original_problem': False}
+RETURN III_016_R171-B50-S-C_S0_C 1194.1207618992776 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6533362595437868, 'lower_bound': 0.43229027340756565, 'gap': 0.338334177702878, 'strict_certified_original_problem': False}
+RETURN III_017_R171-B50-S-C_S0_G1 1194.1185921998695 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6540687550046793, 'lower_bound': 0.43870541559418536, 'gap': 0.3292671263725986, 'strict_certified_original_problem': False}
+RETURN III_018_R171-B50-S-C_S0_Q1 1194.098000000231 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.632120769180581, 'lower_bound': 0.41023894516279846, 'gap': 0.3510117604669251, 'strict_certified_original_problem': False}
+RETURN III_019_R171-X50-S-C_S0_trim 1194.1062767999247 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6375846185088443, 'lower_bound': 0.4440524146588532, 'gap': 0.30353963729961986, 'strict_certified_original_problem': False}
+RETURN III_020_R171-X50-S-C_S0_C 1194.0941282995045 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6459245670944662, 'lower_bound': 0.43976393243704964, 'gap': 0.3191713787645201, 'strict_certified_original_problem': False}
+RETURN III_021_R171-X50-S-C_S0_G1 1194.1048434004188 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6530777457402245, 'lower_bound': 0.44450170805799655, 'gap': 0.319373978125406, 'strict_certified_original_problem': False}
+RETURN III_022_R171-X50-S-C_S0_Q1 1194.0925970999524 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6206608837031053, 'lower_bound': 0.44516380006243644, 'gap': 0.2827584084139228, 'strict_certified_original_problem': False}
+RETURN III_023_R171-X50-S-C_S0_J2 1194.0979319000617 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.6623013552858186, 'lower_bound': 0.43865134229609376, 'gap': 0.33768617745498625, 'strict_certified_original_problem': False}
+RETURN III_024_R171-X50-S-R_S0_G1 1194.0929447999224 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8646564985229496, 'lower_bound': 0.5902445048493039, 'gap': 0.3173653284771586, 'strict_certified_original_problem': False}
+RETURN III_025_R171-X50-S-R_S0_Q1 1194.0912370001897 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8690694637670672, 'lower_bound': 0.5574808295087914, 'gap': 0.35853133408653454, 'strict_certified_original_problem': False}
+RETURN III_026_R171-X50-S-R_S0_J2 1194.0916432999074 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8632347158892839, 'lower_bound': 0.5499576396846971, 'gap': 0.3629106550491962, 'strict_certified_original_problem': False}
+RETURN III_027_R171-X50-S-R_S0_C 1194.0880077993497 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.8436938142173477, 'lower_bound': 0.5513537786926727, 'gap': 0.3465001527786051, 'strict_certified_original_problem': False}
+RETURN III_028_R171-C50-S-C_S0_Q1 1194.0884456001222 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.5515323553636257, 'lower_bound': 0.34548059013424787, 'gap': 0.37359868958826126, 'strict_certified_original_problem': False}
+RETURN III_029_R171-C50-S-C_S0_J2 1194.1031785998493 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.536922587001196, 'lower_bound': 0.35723396568385823, 'gap': 0.33466392673277034, 'strict_certified_original_problem': False}
+RETURN III_030_R171-C50-S-C_S0_C 1194.09482640028 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.536922587001196, 'lower_bound': 0.35723396568385823, 'gap': 0.33466392673277034, 'strict_certified_original_problem': False}
+RETURN III_031_R171-C50-S-C_S0_G1 1194.1116297999397 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.5510027422371184, 'lower_bound': 0.3619024494250309, 'gap': 0.3431930157812357, 'strict_certified_original_problem': False}
+START III_032_PB-C50-S_S0_Q1 2026-12-13T19:51:10.488108+00:00
+RETURN III_032_PB-C50-S_S0_Q1 594.0695671001449 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+START III_033_PB-C50-S_S0_J2 2026-12-13T20:01:04.778835+00:00
+RETURN III_033_PB-C50-S_S0_J2 594.0672098007053 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+START III_034_PB-C50-S_S0_trim 2026-12-13T20:10:59.070411+00:00
+RETURN III_034_PB-C50-S_S0_trim 594.0931117003784 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.3561614614112798, 'gap': 0.04345554313931394, 'strict_certified_original_problem': False}
+START III_035_PB-C50-S_S0_C 2026-12-13T20:20:53.389845+00:00
+RETURN III_035_PB-C50-S_S0_C 594.0788285005838 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3723417754990474, 'lower_bound': 0.35587359843872923, 'gap': 0.044228658033995706, 'strict_certified_original_problem': False}
+START III_036_PB-C50-S_S0_G1 2026-12-13T20:30:47.693701+00:00
+RETURN III_036_PB-C50-S_S0_G1 594.1009790999815 {'status': 'round31_c6_external_gini_tree_time_limit', 'upper_bound': 0.3719889089371803, 'lower_bound': 0.36299756847295594, 'gap': 0.024170990715593497, 'strict_certified_original_problem': False}
+REVIEWED III_032_PB-C50-S_S0_Q1 OPEN
+REVIEWED III_033_PB-C50-S_S0_J2 OPEN
+REVIEWED III_034_PB-C50-S_S0_trim OPEN
+REVIEWED III_035_PB-C50-S_S0_C OPEN
+REVIEWED III_036_PB-C50-S_S0_G1 OPEN
+III 36 full solves 28 comparisons 152 policies and matrices checked
+CHECKED III 8 36 2026-12-13T20:41:33.903932+00:00
+DONE III 2026-12-13T20:41:33.906932+00:00

@@ -9,6 +9,7 @@
 #include "Round64SharedResource.hpp"
 #include "Round98StateService.hpp"
 #include "Round166Research.hpp"
+#include "Round175Cuts.hpp"
 #include "CanonicalCompactModel.hpp"
 #include "ConnectivityFlow.hpp"
 #include "IntervalRowFactory.hpp"
@@ -1129,6 +1130,16 @@ void writeCompactLp(const Instance& instance,
     if (!out) throw std::runtime_error("Cannot write CPLEX LP: " + lp_path.string());
     out << std::setprecision(std::numeric_limits<double>::max_digits10);
     out << "\\ ExactEBRP compact MILP generated from C++ command-line runner\n";
+    const auto& policy175=r175::cuts();
+    r175::Reports reports175;
+    if (policy175.active()) {
+        if (!use_shared_interval_rows || !station_state_vdp || round166Breakpoint() ||
+            options.round98_state_service!="m-binary" || !round127EmitCR() || !round127EmitCG() ||
+            !options.compact_bc_pairwise_transfer_compatibility)
+            throw std::runtime_error("Round175 requires the complete pair-only VD-P factory");
+        // Also bind a zero-row policy to the serialized SHA and row signature.
+        out << "\\ R175 " << policy175.signature() << "\n";
+    }
     out << "Minimize\n obj: G";
     for (int i = 1; i <= V; ++i) {
         const double coef = options.lambda * instance.weights[i];
@@ -1158,6 +1169,10 @@ void writeCompactLp(const Instance& instance,
     }
     if (use_shared_interval_rows) {
         for (const CanonicalLinearRow& row : shared_interval_rows.rows) {
+            if (policy175.removes(row.family)) {
+                ++reports175[row.family].removed;
+                continue;
+            }
             if (station_state_value_disaggregated &&
                 row.family == "interval_tight_mccormick_G_bit") {
                 continue;
@@ -1197,6 +1212,7 @@ void writeCompactLp(const Instance& instance,
         }
         if (stats != nullptr) {
             for (const std::string& family : shared_interval_rows.active_families) {
+                if (policy175.removes(family)) continue;
                 stats->enabled_families.push_back(family);
             }
             stats->penalty_lb = shared_interval_rows.domain.penalty_lower;
@@ -3567,6 +3583,16 @@ void writeCompactLp(const Instance& instance,
         for(const auto& term:rn.columns)vars.add(term.first,term.second.first,term.second.second,"C");
         for(const auto& row:rn.rows)out<<round143_detail::emit(row);
         if(stats)stats->enabled_families.push_back(rn.applicable?"round143_RN":"round143_RN_inapplicable");
+    }
+    if (policy175.active()) {
+        const auto tick=r175::Time::now();
+        const int first=cid;
+        if (!domain_infeasible) {
+            for (const auto& cut:r175::generate(instance,y_lb,y_ub,policy175,reports175))
+                writeConstraint(out,cid,cut.terms,"<=",cut.rhs);
+        } else reports175["infeasible_domain"];
+        r175::record(lp_path,first,reports175,r175::elapsed(tick));
+        if (stats) stats->enabled_families.push_back("round175_"+policy175.signature());
     }
     out << "Bounds\n";
     for (const auto& kv : vars.bounds) {

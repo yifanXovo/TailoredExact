@@ -1,0 +1,72 @@
+{
+  "reference": "c8461e466:results/unified_exact_round174/audits/01.json",
+  "run": "I_001_K-15-S_S0_B",
+  "scope": "Explicit B, new research interventions absent, K-15-S Seed 0. Exact model bytes include column/row order. Independent wall times.",
+  "matched_calls": 5,
+  "matched_fields": [
+    "leaf",
+    "model_sha",
+    "settings",
+    "native_fingerprints",
+    "Start",
+    "Work",
+    "lp_obj",
+    "status",
+    "target",
+    "nodes",
+    "verified_return_U",
+    "lo",
+    "hi",
+    "leaves",
+    "cutoff",
+    "next_used"
+  ],
+  "matched_H": [
+    "F",
+    "G",
+    "P",
+    "seed",
+    "fleet",
+    "orders",
+    "seeds",
+    "trace_sha",
+    "decoded",
+    "work"
+  ],
+  "models": [
+    "93886ec613f0de3c139abf26607ecb38a2fb2ed0baff50d2b84dffd119692fed",
+    "590ae612c7d11f0e071340379c053e47d91349c1ecbe25af88683eca855541aa",
+    "cc9205110487daaf951c9b24ad310ca9398ece88edb1e2c39645f108f3f078bf",
+    "93886ec613f0de3c139abf26607ecb38a2fb2ed0baff50d2b84dffd119692fed",
+    "93886ec613f0de3c139abf26607ecb38a2fb2ed0baff50d2b84dffd119692fed"
+  ],
+  "settings": {
+    "read_return_code": 0,
+    "Threads": 1,
+    "Seed": 0,
+    "Presolve": -1,
+    "MIPFocus": 0,
+    "Cuts": -1,
+    "MIPGap": 0,
+    "MIPGapAbs": 0,
+    "FeasibilityTol": 1e-06,
+    "IntFeasTol": 1e-05,
+    "OptimalityTol": 1e-06,
+    "expected": {
+      "Threads": 1,
+      "Seed": 0,
+      "Presolve": -1,
+      "MIPFocus": 0,
+      "Cuts": -1,
+      "MIPGap": 0,
+      "MIPGapAbs": 0,
+      "FeasibilityTol": 1e-06,
+      "IntFeasTol": 1e-05,
+      "OptimalityTol": 1e-06
+    },
+    "qualification_reason": ""
+  },
+  "physical": 0.5922648822560825,
+  "new_PE": "f8a6f0aa1604c2a6a92c81b0b4fb8e1b2ad8f41dd09e2dc6bd99ec49a554184e",
+  "previous_PE": "9bb27174e508cd792111898fc2760bea82f4676481188c6e3ccf4f15ee261558"
+}
