@@ -209,13 +209,17 @@ def replay():
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
-    parser.add_argument('mode',choices=['fetch','review','replay'])
+    parser.add_argument('mode',choices=['all','fetch','review','replay'])
     parser.add_argument('--commit')
     parser.add_argument('--empty',type=Path)
     parser.add_argument('--resume',action='store_true')
     args=parser.parse_args()
     if args.mode=='replay':replay()
     else:
+        if args.empty is None:parser.error('Choose a dedicated --empty restore directory')
         dest=args.empty.resolve()
-        if args.mode=='fetch':fetch(args.commit,dest,args.resume)
-        else:launch(dest)
+        if args.mode in ('all','fetch'):
+            commit=args.commit or git('log','-1','--diff-filter=A','--format=%H','--',PUB+'index.json').decode().strip()
+            if len(commit)!=40:parser.error('Supply --commit with the published scientific SHA')
+            fetch(commit,dest,args.resume)
+        if args.mode in ('all','review'):launch(dest)
