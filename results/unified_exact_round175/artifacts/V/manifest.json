@@ -1,0 +1,105 @@
+{
+  "utc": "2026-12-14T16:43:44.757202+00:00",
+  "version": "V",
+  "matrix_sha": "7e1c990fef7b4418180ec64cc54202f0195c045645ee0a4e955683d3d0fe1181",
+  "layout": "block-local deterministic tar.xz. Copy a same-sha payload only within this block.",
+  "index_sha": "cd7742ff0248d5478e611525827a914e4c1a91799e6e0b8b16ca542e77669c91",
+  "members": 92550,
+  "bytes": 282018219,
+  "packs": [
+    {
+      "name": "block_01.tar.xz",
+      "bytes": 803360,
+      "sha256": "9febc7ecd36b5df4f9f69a57f95f728855d790d73602ac09a054e8ecd51c11fd",
+      "unique_payloads": 12942,
+      "runs": [
+        "V_001_R163-X20-S_S0_B",
+        "V_002_R163-X20-S_S0_S",
+        "V_003_R163-X20-S_S0_P"
+      ]
+    },
+    {
+      "name": "block_02.tar.xz",
+      "bytes": 460892,
+      "sha256": "ac8d5da9effbbadeef05572adf8b818d710096a52c2ef2c9158cc52b72195c1c",
+      "unique_payloads": 7018,
+      "runs": [
+        "V_004_R163-B20-B_S0_S",
+        "V_005_R163-B20-B_S0_P",
+        "V_006_R163-B20-B_S0_B"
+      ]
+    },
+    {
+      "name": "block_03.tar.xz",
+      "bytes": 706848,
+      "sha256": "a11ba2ea9d1b968b1cbc9d9c78dc7a713f6b1ecb825101189665637749a64e53",
+      "unique_payloads": 923,
+      "runs": [
+        "V_007_N-B35-S_S0_P",
+        "V_008_N-B35-S_S0_B",
+        "V_009_N-B35-S_S0_S"
+      ]
+    },
+    {
+      "name": "block_04.tar.xz",
+      "bytes": 1127012,
+      "sha256": "2a5cca158a3ce27c5d3a480840af62fe8da841f80abec06d1a3107b0f9deaf6c",
+      "unique_payloads": 908,
+      "runs": [
+        "V_010_R171-B50-S-R_S1_B",
+        "V_011_R171-B50-S-R_S1_S",
+        "V_012_R171-B50-S-R_S1_P"
+      ]
+    },
+    {
+      "name": "block_05.tar.xz",
+      "bytes": 3714384,
+      "sha256": "f12887a113b7e2f1c1f3315376a8778d940b7c1b0f7c2ffb0d0f1aed9afd76d0",
+      "unique_payloads": 68390,
+      "runs": [
+        "V_013_X-20-S_S2_B",
+        "V_014_X-20-S_S2_S",
+        "V_015_X-20-S_S2_P"
+      ]
+    },
+    {
+      "name": "block_06.tar.xz",
+      "bytes": 2021012,
+      "sha256": "d5824f1405e85c9fd40dc5fbd22b03ee506f4cfa9c65b2d9e10ee2eb267ffe19",
+      "unique_payloads": 1114,
+      "runs": [
+        "V_016_R171-X50-S-C_S2_S",
+        "V_017_R171-X50-S-C_S2_P",
+        "V_018_R171-X50-S-C_S2_B"
+      ]
+    },
+    {
+      "name": "block_07.tar.xz",
+      "bytes": 1233252,
+      "sha256": "409851f4652241a7f289dc4195ff9e3d3be424934fe51d22444615f9e162d77a",
+      "unique_payloads": 800,
+      "runs": [
+        "V_019_R171-C50-S-R_S2_P",
+        "V_020_R171-C50-S-R_S2_B",
+        "V_021_R171-C50-S-R_S2_S"
+      ]
+    },
+    {
+      "name": "reference.tar.xz",
+      "bytes": 733992,
+      "sha256": "03df4e798f721a76e218d0034ceacda58ed72e7c824c4bbefb36c4a094640bf0",
+      "unique_payloads": 44,
+      "runs": [
+        "ref_R163-X20-S",
+        "ref_R163-B20-B",
+        "ref_N-B35-S",
+        "ref_R171-B50-S-R",
+        "ref_X-20-S",
+        "ref_R171-X50-S-C",
+        "ref_R171-C50-S-R"
+      ]
+    }
+  ],
+  "package_s": 39.35099910013378,
+  "packed_bytes": 15121962
+}
