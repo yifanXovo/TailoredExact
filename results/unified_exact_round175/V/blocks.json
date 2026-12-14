@@ -1,0 +1,86 @@
+[
+  {
+    "block": 1,
+    "role": "R163-X20-S",
+    "seed": 0,
+    "cap": 1200,
+    "order": [
+      "B",
+      "S",
+      "P"
+    ],
+    "expected": "protected configuration"
+  },
+  {
+    "block": 2,
+    "role": "R163-B20-B",
+    "seed": 0,
+    "cap": 600,
+    "order": [
+      "S",
+      "P",
+      "B"
+    ],
+    "expected": "protected configuration"
+  },
+  {
+    "block": 3,
+    "role": "N-B35-S",
+    "seed": 0,
+    "cap": 2400,
+    "order": [
+      "P",
+      "B",
+      "S"
+    ],
+    "expected": "protected configuration"
+  },
+  {
+    "block": 4,
+    "role": "R171-B50-S-R",
+    "seed": 1,
+    "cap": 1200,
+    "order": [
+      "B",
+      "S",
+      "P"
+    ],
+    "expected": "protected configuration"
+  },
+  {
+    "block": 5,
+    "role": "X-20-S",
+    "seed": 2,
+    "cap": 1200,
+    "order": [
+      "B",
+      "S",
+      "P"
+    ],
+    "expected": "fresh Native seed"
+  },
+  {
+    "block": 6,
+    "role": "R171-X50-S-C",
+    "seed": 2,
+    "cap": 1200,
+    "order": [
+      "S",
+      "P",
+      "B"
+    ],
+    "expected": "fresh Native seed"
+  },
+  {
+    "block": 7,
+    "role": "R171-C50-S-R",
+    "seed": 2,
+    "cap": 1200,
+    "order": [
+      "P",
+      "B",
+      "S"
+    ],
+    "expected": "fresh Native seed"
+  }
+]
