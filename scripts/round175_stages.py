@@ -144,6 +144,15 @@ def freeze(stage,version,release,source):
             required.extend([OUT/'IVscreen/queue.json',OUT/'IVscreen/matrix.json',OUT/'IVscreen/build.json'])
             required.extend(sorted((OUT/'IVscreen/tables/audits').glob('*.json')))
     if stage=='V':required.append(OUT/'candidate_lock.json')
+    if stage=='VI':
+        assert version==stage and release=='IV' and total==2400 and len(positions)==4
+        assert build['pe_sha']==read(OUT/'V/build.json')['pe_sha']==read(OUT/'IVscreen/build.json')['pe_sha']
+        core=read(OUT/'core_lock.json')
+        assert core['positions']==192 and all(sha(OUT/path)==val for path,val in core['sha256'].items())
+        assert sha(folder/'extra_inputs.json')==sha(OUT/'IVscreen/extra_inputs.json')
+        required.extend([OUT/'extension_protocol.md',OUT/'core_lock.json',OUT/'IVscreen/matrix.json',
+            OUT/'candidate_lock.json',ROOT/'scripts/round175_read.py',ROOT/'scripts/round175_steps.py',
+            ROOT/'scripts/round175_stages.py'])
     if (folder/'extra_inputs.json').exists():required.append(folder/'extra_inputs.json')
     m=dict(stage=stage,version=version,utc=utc(),source=source,positions=positions,nominal_s=total,
         design_sha=sha(OUT/'research_design.md'),protocol_sha=sha(OUT/'goal.md'),physical_sha=sha(OUT/'physical.json'),
