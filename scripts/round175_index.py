@@ -77,7 +77,7 @@ def index(versions,dest,raw,with_carriers=True):
                 assert key not in points and key[1] in [25,50,75,100]
                 points[key]=dict(stage=phase,version=v,**q)
             paths.extend([src/'arms.csv',src/'checkpoints.csv',src/'native_calls.csv'])
-            if phase in ('I','V'):
+            if phase in ('I','V','VI'):
                 pairs.extend(records(src/'pairs.csv'))
                 migration.extend(dict(stage=phase,**r) for r in records(src/'migration.csv'))
                 paths.extend([src/'pairs.csv',src/'migration.csv'])
@@ -179,6 +179,23 @@ if __name__=='__main__':
     parser.add_argument('--raw',type=Path,default=RAW)
     parser.add_argument('--out',type=Path,default=OUT)
     parser.add_argument('--preview',action='store_true')
+    parser.add_argument('--finalize',action='store_true',help='verify sealed core and publish VI addendum only')
     args=parser.parse_args()
     assert not args.preview or args.out!=OUT
-    index(args.versions,args.out,args.raw,not args.preview)
+    if args.finalize:
+        assert args.out!=OUT and not args.preview and args.versions==ORDER
+        lock=read(OUT/'core_lock.json')
+        assert all(sha(OUT/k)==v for k,v in lock['sha256'].items())
+        index(ORDER+['VI'],args.out,args.raw)
+        for name in ['positions','pairs','checkpoints','paired_checkpoints','arms','evidence_files']:
+            core=records(OUT/(name+'.csv'))
+            full=records(args.out/(name+'.csv'))
+            assert core==full[:len(core)]
+            if name in ['positions','paired_checkpoints','evidence_files']:
+                table(OUT/'VI'/(name+'.csv'),full[len(core):])
+        for name in ['B-P','S-P','S-B','migration']:
+            assert sha(OUT/(name+'.csv'))==sha(args.out/(name+'.csv'))
+        write(OUT/'all_costs.json',read(args.out/'costs.json'))
+    else:
+        assert args.out!=OUT or (args.versions==ORDER and not (OUT/'core_lock.json').exists())
+        index(args.versions,args.out,args.raw,not args.preview)
