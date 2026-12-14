@@ -1,0 +1,41 @@
+{
+  "utc": "2026-12-14T09:10:58.370282+00:00",
+  "cases": {
+    "12": {
+      "run": "IVscreen_001_moderate_seed3301_S0_B",
+      "role": "moderate_seed3301",
+      "sha": "c69460480c7c57cf54af60dcc26c047ab50dfc3763d10c532db6e440c251a885",
+      "multiple": false,
+      "strict": false,
+      "requeue": false,
+      "repeat": false,
+      "actionable": false
+    },
+    "13": {
+      "run": "IVscreen_002_high_imbalance_seed3201_S0_B",
+      "role": "high_imbalance_seed3201",
+      "sha": "2b8d856fd270bec710c740a41a0f7ac2512bc9b1fc673c08cbe105b77e4fa6df",
+      "multiple": false,
+      "strict": false,
+      "requeue": false,
+      "repeat": false,
+      "actionable": false
+    }
+  },
+  "offers": [],
+  "blocks": [
+    {
+      "block": 15,
+      "role": "R171-C50-S-R",
+      "seed": 0,
+      "cap": 1200,
+      "order": [
+        "reuse",
+        "B"
+      ],
+      "expected": "second independently identified change of cutoff, predeclared reverse order of XC"
+    }
+  ],
+  "nominal": 2400,
+  "expires": 1800
+}

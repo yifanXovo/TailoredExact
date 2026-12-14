@@ -1,0 +1,41 @@
+{
+  "utc": "2026-12-14T09:11:04.401737+00:00",
+  "version": "IVscreen",
+  "matrix_sha": "84fa40238635f47fe9ff78e827677af863746347e69eb4ae4fba02b693fdcb9f",
+  "layout": "block-local deterministic tar.xz. Copy a same-sha payload only within this block.",
+  "index_sha": "9d034d9f2aaed55f9c0fe292e03332bad18b546acfa90432e1093b0e47399bc2",
+  "members": 1692,
+  "bytes": 8183842,
+  "packs": [
+    {
+      "name": "block_12.tar.xz",
+      "bytes": 167948,
+      "sha256": "79bc594766680038de7653a1c51003af753b4fe3e5c3f42c0c60d26662f78ba5",
+      "unique_payloads": 414,
+      "runs": [
+        "IVscreen_001_moderate_seed3301_S0_B"
+      ]
+    },
+    {
+      "name": "block_13.tar.xz",
+      "bytes": 198772,
+      "sha256": "1bb75fbcfd7e32d1b4746df173639f452921d3c08400c250b5fea4f445314711",
+      "unique_payloads": 1256,
+      "runs": [
+        "IVscreen_002_high_imbalance_seed3201_S0_B"
+      ]
+    },
+    {
+      "name": "reference.tar.xz",
+      "bytes": 56208,
+      "sha256": "977c4294a0e9ff32a04ba05081d50673516a725a4ec982a29af91d048e5239d6",
+      "unique_payloads": 14,
+      "runs": [
+        "ref_moderate_seed3301",
+        "ref_high_imbalance_seed3201"
+      ]
+    }
+  ],
+  "package_s": 0.8709223000332713,
+  "packed_bytes": 503674
+}
