@@ -4,7 +4,7 @@ Use this entry point for the scientific core **and** the 28 compact progress fil
 
 ## Recover from one fixed commit
 
-Use CPython 3.12 with assertions, HTTPS and a full Git history of the delivered branch. From the repository root, choose a new empty destination. The program selects the first commit adding [this manifest](manifest.json). The separate delivery receipt and the Draft PR identify that commit by its full SHA. Use `--commit <40-hex-SHA>` to supply it explicitly.
+Use CPython 3.12 with assertions, HTTPS and a full Git history of the delivered branch. From the repository root, choose a new empty destination. The program selects the first commit adding the [selective recovery correction](recovery_fix.json). The separate delivery receipt and the Draft PR identify that commit by its full SHA. Use `--commit <40-hex-SHA>` to supply it explicitly.
 
 ```powershell
 python -B scripts/round175_release.py all --empty E:\codes\ExactEBRP-work\restore\round175-reader-complete
@@ -12,7 +12,7 @@ python -B scripts/round175_release.py all --empty E:\codes\ExactEBRP-work\restor
 
 The [reader](../../../scripts/round175_release.py) checks the Git tree against the unchanged [core commit](https://github.com/yifanXovo/TailoredExact/commit/0354fb59153f7ab860cd2b2d31baf466b6368683). It permits only the recovery entry, this directory and separate delivery records to be added. It retrieves all public payloads directly by Git identity into the new root, with no local producer fallback. Use `--resume` with the same directory for interrupted transfers. The individual steps are `fetch` and `review`. The second runs the newly downloaded code. Both default and full checks require zero Optimize calls.
 
-Every payload and alias is checked by SHA-256 and length. By default the verifier materializes the run bindings for all 196 positions and the raw evidence needed for the K B/S/P/E block, XC LP diagnostics, PB C/N/A, every V comparison and all 28 compact progress files. The remaining raw members are verified while streaming. To write every raw member, add `--full` to the command, allowing for 10.35 GB of file contents plus filesystem allocation and source materials. See `release_recovery.json` for the end-to-end counts, download record and offline checks. The source archive supports 11 measured configurations. See the [guide](../README.md) for rebuilds, provenance and launching a separate paid reproduction.
+Every payload and alias is checked by SHA-256 and length. By default the verifier materializes the run bindings for all 196 positions and the production root LP vectors and the raw evidence needed for the K B/S/P/E block, XC LP diagnostics, PB C/N/A, every V comparison and all 28 compact progress files. The remaining raw members are verified while streaming. The initial selective read missed a cross-stage vector needed for XC. It was present in the public archive and fully expanded core. This version includes that dependency. To write every raw member, add `--full` to the command, allowing for 10.35 GB of file contents plus filesystem allocation and source materials. See `release_recovery.json` for the end-to-end counts, download record and offline checks. The source archive supports 11 measured configurations. See the [guide](../README.md) for rebuilds, provenance and launching a separate paid reproduction.
 
 ## Scope and clock
 

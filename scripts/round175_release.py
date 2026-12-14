@@ -210,7 +210,8 @@ def stream(version,raw,full):
                     for r in aliases:
                         assert len(data)==entry.size==int(r['bytes']) and key==r['sha256']
                         name=r['path']
-                        if not (full or r['run'] in runs or name.endswith(('/invocation.json','/result.json','/completion.json'))):
+                        if not (full or r['run'] in runs or name.endswith(('/invocation.json','/result.json','/completion.json',
+                                '/external/round127_root_lp.csv'))):
                             continue
                         parent,leaf=name.rsplit('/',1)
                         if parent not in dirs:
@@ -272,7 +273,7 @@ if __name__=='__main__':
         if not args.empty:parser.error('Choose a new empty restore directory')
         root=args.empty.resolve()
         if args.mode in ('all','fetch'):
-            ref=args.commit or git('log','-1','--diff-filter=A','--format=%H','--',ADDITIONS+'manifest.json').decode().strip()
+            ref=args.commit or git('log','-1','--diff-filter=A','--format=%H','--',ADDITIONS+'recovery_fix.json').decode().strip()
             fetch_release(ref,root,args.resume)
         if args.mode in ('all','review'):
             env=os.environ.copy()

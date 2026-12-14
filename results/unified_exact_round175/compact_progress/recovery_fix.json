@@ -1,0 +1,25 @@
+{
+  "observed": "2026-12-14T20:11:29.346507+00:00",
+  "attempt": "98d0f26b19733d3099b7b4178018d58ee8bfc2f2",
+  "phase": "Public selective extraction, offline XC LP cross-check",
+  "error": "FileNotFoundError. The reduced extraction omitted the source root vector used by round175_lp_read.scope_replay.",
+  "member": {
+    "run": "I_030_R171-X50-S-C_S0_S",
+    "pack": "block_08.tar.xz",
+    "path": "I/I_030_R171-X50-S-C_S0_S/external/round127_root_lp.csv",
+    "bytes": "291417",
+    "sha256": "8ea634bb25bd3fff7461cb13d2e8f55d9189e2b5bc071612e6eb63e197824bbb",
+    "payload": "I/I_027_R171-X50-S-C_S0_E/external/round127_root_lp.csv"
+  },
+  "positions_bound": 196,
+  "core_members_verified": 1010268,
+  "Optimize": 0,
+  "transfer_wall_s": 25.149789900518954,
+  "downloaded": 229435204,
+  "downloads": 116,
+  "started": "2026-12-14T19:59:26.093130+00:00",
+  "public_end": "2026-12-14T19:59:51.243263+00:00",
+  "resolution": "Keep all external round127_root_lp.csv vectors when selecting audit inputs. The core fully expanded recovery already contained this member. No change to payloads, solvers, numerical tests or outcomes. Repeat in a fresh empty root.",
+  "failed_log_sha": "f0834788ce9a887dbc91e16697a8fb148341b248b497ae77d981e949b2f04f12",
+  "bindings_sha": "19fadfda0b16cd69034d107100ddc668d93c920b6cd66977f6e301e1a857c10a"
+}
