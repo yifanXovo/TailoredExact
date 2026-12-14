@@ -1,0 +1,92 @@
+{
+  "positions": 192,
+  "nominal_s": 202560,
+  "actual_s": 156471.6524282042,
+  "LP": 1447,
+  "MIP": 198,
+  "uncommitted_s": 49440,
+  "full_runs": 176,
+  "pairs": 159,
+  "checkpoints": 704,
+  "paired_snapshots": 636,
+  "status": {
+    "CERT": 54,
+    "OPEN": 122
+  },
+  "stages": {
+    "I": {
+      "positions": 64,
+      "nominal_s": 64320,
+      "actual_s": 54847.36937469896,
+      "LP": 166,
+      "MIP": 76,
+      "CERT": 20,
+      "OPEN": 44,
+      "limit_s": 64800,
+      "uncommitted_s": 480
+    },
+    "II": {
+      "positions": 16,
+      "nominal_s": 19440,
+      "actual_s": 4690.064020397142,
+      "LP": 791,
+      "MIP": 0,
+      "LP diagnostics": 16,
+      "limit_s": 21600,
+      "uncommitted_s": 2160
+    },
+    "III": {
+      "positions": 49,
+      "nominal_s": 50400,
+      "actual_s": 39043.786777001806,
+      "LP": 191,
+      "MIP": 49,
+      "CERT": 18,
+      "OPEN": 31,
+      "limit_s": 50400,
+      "uncommitted_s": 0
+    },
+    "IV": {
+      "positions": 42,
+      "nominal_s": 41400,
+      "actual_s": 36002.794291002676,
+      "LP": 246,
+      "MIP": 46,
+      "CERT": 9,
+      "OPEN": 33,
+      "limit_s": 43200,
+      "uncommitted_s": 1800
+    },
+    "V": {
+      "positions": 21,
+      "nominal_s": 27000,
+      "actual_s": 21887.63796510361,
+      "LP": 53,
+      "MIP": 27,
+      "CERT": 7,
+      "OPEN": 14,
+      "limit_s": 36000,
+      "uncommitted_s": 9000
+    },
+    "VI": {
+      "limit_s": 28800,
+      "uncommitted_s": 28800
+    },
+    "QA": {
+      "limit_s": 7200,
+      "uncommitted_s": 7200
+    }
+  },
+  "versions": [
+    "I",
+    "II",
+    "IIdual",
+    "III",
+    "IIIx",
+    "IV",
+    "IVscreen",
+    "IVguard",
+    "IVfollow",
+    "V"
+  ]
+}
